@@ -1,0 +1,714 @@
+{
+ "covers": {
+  "cover_36_20_10_12_5_5": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    20,
+    10,
+    12
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     20
+    ],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     5
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "Comp(NO^-(6,2))",
+   "table_in_cert": 1,
+   "srg": [
+    36,
+    20,
+    10,
+    12
+   ],
+   "lam1": 5,
+   "lam2": 5,
+   "aut_cover_order_in_cert": 24
+  },
+  "cover_56_45_36_36_18_18": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    56,
+    45,
+    36,
+    36
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     45
+    ],
+    [
+     18
+    ],
+    [
+     18
+    ],
+    [
+     18
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "Comp(Gewirtz)",
+   "table_in_cert": 1,
+   "srg": [
+    56,
+    45,
+    36,
+    36
+   ],
+   "lam1": 18,
+   "lam2": 18,
+   "aut_cover_order_in_cert": 40320
+  },
+  "cover_40_27_18_18_12_6": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    40,
+    27,
+    18,
+    18
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     27
+    ],
+    [
+     12
+    ],
+    [
+     9
+    ],
+    [
+     6
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "Comp(Q(4,3))",
+   "table_in_cert": 2,
+   "srg": [
+    40,
+    27,
+    18,
+    18
+   ],
+   "lam1": 12,
+   "lam2": 6,
+   "aut_cover_order_in_cert": 103680
+  },
+  "cover_45_32_22_24_13_9": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    45,
+    32,
+    22,
+    24
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     32
+    ],
+    [
+     13
+    ],
+    [
+     12
+    ],
+    [
+     9
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "Comp(H(3,4)) = Comp(GQ(4,2))",
+   "table_in_cert": 2,
+   "srg": [
+    45,
+    32,
+    22,
+    24
+   ],
+   "lam1": 13,
+   "lam2": 9,
+   "aut_cover_order_in_cert": 432
+  },
+  "cover_56_45_36_36_20_16": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    56,
+    45,
+    36,
+    36
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     45
+    ],
+    [
+     20
+    ],
+    [
+     18
+    ],
+    [
+     16
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "Comp(Gewirtz)",
+   "table_in_cert": 2,
+   "srg": [
+    56,
+    45,
+    36,
+    36
+   ],
+   "lam1": 20,
+   "lam2": 16,
+   "aut_cover_order_in_cert": 161280
+  },
+  "cover_64_27_10_12_8_2": {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    64,
+    27,
+    10,
+    12
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     27
+    ],
+    [
+     8
+    ],
+    [
+     6
+    ],
+    [
+     2
+    ],
+    [
+     0
+    ]
+   ],
+   "name_in_cert": "VO^-(6,2)",
+   "table_in_cert": 2,
+   "srg": [
+    64,
+    27,
+    10,
+    12
+   ],
+   "lam1": 8,
+   "lam2": 2,
+   "aut_cover_order_in_cert": 165888
+  }
+ },
+ "l2_6": [
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 0,
+   "orbit_size_in_C6_set": 1
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 1,
+   "orbit_size_in_C6_set": 5
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 2,
+   "orbit_size_in_C6_set": 6
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 3,
+   "orbit_size_in_C6_set": 10
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 4,
+   "orbit_size_in_C6_set": 15
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 5,
+   "orbit_size_in_C6_set": 15
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 6,
+   "orbit_size_in_C6_set": 20
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 7,
+   "orbit_size_in_C6_set": 30
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 8,
+   "orbit_size_in_C6_set": 30
+  },
+  {
+   "shape_ok": true,
+   "entries_ok": true,
+   "symmetric": true,
+   "zero_diag": true,
+   "support_srg": [
+    36,
+    25,
+    16,
+    20
+   ],
+   "support_srg_ok": true,
+   "lam1_plus_lam2_eq_lam": true,
+   "S2_identity_ok": true,
+   "bose_mesner_closure": true,
+   "p_h_11": [
+    [
+     25
+    ],
+    [
+     8
+    ],
+    [
+     10
+    ],
+    [
+     8
+    ],
+    [
+     0
+    ]
+   ],
+   "C6_prime_is_symmetric_conference": true,
+   "orbit_index": 9,
+   "orbit_size_in_C6_set": 60
+  }
+ ],
+ "own_graphs": {
+  "own_NOminus62_complement": [
+   36,
+   20,
+   10,
+   12
+  ],
+  "own_VOminus62": [
+   64,
+   27,
+   10,
+   12
+  ],
+  "own_Q43_complement": [
+   40,
+   27,
+   18,
+   18
+  ],
+  "own_W3_complement": [
+   40,
+   27,
+   18,
+   18
+  ],
+  "own_H34_complement": [
+   45,
+   32,
+   22,
+   24
+  ],
+  "own_Gewirtz_complement": [
+   56,
+   45,
+   36,
+   36
+  ],
+  "f3cover_Q43": {
+   "support_srg": [
+    40,
+    27,
+    18,
+    18
+   ],
+   "symmetric": true,
+   "l": -6,
+   "S2_identity": true,
+   "lam1": 6,
+   "lam2": 12,
+   "scheme": true
+  },
+  "f3cover_Qplus33": {
+   "support_srg": [
+    16,
+    9,
+    4,
+    6
+   ],
+   "symmetric": true,
+   "l": 0,
+   "S2_identity": true,
+   "lam1": 2,
+   "lam2": 2,
+   "scheme": true
+  }
+ },
+ "conference6": {
+  "number_symmetric_conference_order6": 384,
+  "up_to_overall_sign": 192,
+  "monomial_automorphisms_of_paley6_including_minus_identity": 120,
+  "orbits_on_up_to_sign_classes_under_Aut_mon": [
+   1,
+   5,
+   6,
+   10,
+   15,
+   15,
+   20,
+   30,
+   30,
+   60
+  ],
+  "number_of_orbits": 10
+ }
+}

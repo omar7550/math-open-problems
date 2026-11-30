@@ -1,0 +1,4 @@
+support invariant under x -> x+b in the certificate labelling: True
+all 64 translations lift to the cover
+t_b^2 is constant and equals antipode^Q(b) for every b: True (order-4 lifts: 36 of 63)
+[t_b, t_c] is constant and equals antipode^B(b,c) for all b, c: True (non-commuting ordered pairs: 2016 )

@@ -1,0 +1,22 @@
+[18:12:12] kissat 4.0.4, cadical 3.1.0, drat-trim commit 2e3b2dc
+T8 L= 0 k= 12 vars 168 clauses 979776
+s UNSATISFIABLE
+[18:13:38] t8_33_mine kissat exit=20
+c 183125 of 979776 clauses in core                            
+c 754040 of 1092560 lemmas in core using 7450851 resolution steps
+c 0 RAT lemmas in core; 80269 redundant literals in core lemmas
+s VERIFIED
+c verification time: 180.609 seconds
+T8 L= 4 k= 12 vars 168 clauses 1280859
+[18:16:44] t8_51 first solve exit=10
+n 28 k 12 S symmetric True S^2 == kI + LS: True
+switching-equivalent to the ordered-pairs signing: True
+T8 L= 4 k= 12 vars 168 clauses 1280860
+s UNSATISFIABLE
+[18:16:50] t8_51 blocked kissat exit=20
+c 723 of 1280860 clauses in core                            
+c 1475 of 342806 lemmas in core using 7747 resolution steps
+c 24 RAT lemmas in core; 425 redundant literals in core lemmas
+s VERIFIED
+c verification time: 18.031 seconds
+[18:17:08] done A

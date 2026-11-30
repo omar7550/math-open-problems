@@ -1,0 +1,32 @@
+[18:12:12] kissat 4.0.4, cadical 3.1.0, drat-trim commit 2e3b2dc
+chang1 L= 0 k= 12 vars 168 clauses 979776
+s UNSATISFIABLE
+[18:12:56] chang1 L=0 kissat exit=20
+s VERIFIED
+c verification time: 65.729 seconds
+chang1 L= 4 k= 12 vars 168 clauses 1280832
+s UNSATISFIABLE
+[18:14:13] chang1 L=4 kissat exit=20
+s VERIFIED
+c verification time: 7.415 seconds
+chang2 L= 0 k= 12 vars 168 clauses 979776
+s UNSATISFIABLE
+[18:14:40] chang2 L=0 kissat exit=20
+s VERIFIED
+c verification time: 23.079 seconds
+chang2 L= 4 k= 12 vars 168 clauses 1280832
+s UNSATISFIABLE
+[18:15:14] chang2 L=4 kissat exit=20
+s VERIFIED
+c verification time: 7.327 seconds
+chang3 L= 0 k= 12 vars 168 clauses 979776
+s UNSATISFIABLE
+[18:15:31] chang3 L=0 kissat exit=20
+s VERIFIED
+c verification time: 7.419 seconds
+chang3 L= 4 k= 12 vars 168 clauses 1280832
+s UNSATISFIABLE
+[18:15:51] chang3 L=4 kissat exit=20
+s VERIFIED
+c verification time: 9.314 seconds
+[18:16:00] done B

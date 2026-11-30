@@ -1,0 +1,156 @@
+=== t8_33_notree ===
+5eaf00e884e06bff665aa8b3ef86e485024d7e4e2227731cc2840d8b4d81c6f0  certs/t8_33_notree.cnf
+bbc176b0abad748491c7a867982b83d9b0116f6d73fb4f2622ada19188733e06  certs/t8_33_notree.drat.gz
+70dc903e6bec56f518619d93d276d23abb8891e48afa08ca6620b473715e4089  certs/t8_33_notree.lrat.gz
+p cnf 2016 14112
+drat lines: 40155; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 2016 variables and 14112 clauses
+c finished parsing
+c 637 of 14112 clauses in core                            
+c 14347 of 23747 lemmas in core using 277915 resolution steps
+c 0 RAT lemmas in core; 2667 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.395 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.635 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 214326 20160
+c Added clauses = 37858.  Deleted clauses = 16409.  Max live clauses = 21449
+c verification time = 0.11 secs
+=== seidel11_k5_0 ===
+93c9d828d6b9d53d62242d5d412470d2be9ca41bdbeed403e23f142009737bda  certs/seidel11_k5_0.cnf
+744fa43fad1a6db41e0d15664bb7871d729c9f4938a49de622da21166e321961  certs/seidel11_k5_0.drat.gz
+e3b01a91700c384aa56f97ed416baef64d68ada68972e0cf68ea9a14c88d57eb  certs/seidel11_k5_0.lrat.gz
+p cnf 405 7373
+drat lines: 561; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 7373 clauses
+c finished parsing
+c 550 of 7373 clauses in core                            
+c 123 of 476 lemmas in core using 6560 resolution steps
+c 0 RAT lemmas in core; 79 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.077 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.105 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 49767 4050
+c Added clauses = 7848.  Deleted clauses = 86.  Max live clauses = 7762
+c verification time = 0.05 secs
+=== seidel11_k5_2 ===
+41b5a098a9a34db3da3738be28fa169f82ea9a2a1f6e830c5b00c9f4ac63faef  certs/seidel11_k5_2.cnf
+bd54f352a414a7d7db4ef014708ac876ba8a34c285e5788de3940f548af3a2ab  certs/seidel11_k5_2.drat.gz
+e16b1cabf3c505587f4eaa876d139f4901263912e86b5f0ef54a15c94199c608  certs/seidel11_k5_2.lrat.gz
+p cnf 405 7441
+drat lines: 5166; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 7441 clauses
+c finished parsing
+c 1205 of 7441 clauses in core                            
+c 406 of 1670 lemmas in core using 14207 resolution steps
+c 0 RAT lemmas in core; 88 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.088 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.092 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 75339 4050
+c Added clauses = 9110.  Deleted clauses = 3497.  Max live clauses = 7651
+c verification time = 0.03 secs
+=== seidel11_k5_4 ===
+d44aafa8242c36599cccf329f0a51f8ea870d1d13582ddec6a6149d1d89af114  certs/seidel11_k5_4.cnf
+b6b8f99ad95ba37804602a8953a4fe8ce30ba24f94eb81b7f75e65ac403b1623  certs/seidel11_k5_4.drat.gz
+14cd28fcef43d58206427db318224307260d3e2701ae5e72a59995da8b1254ef  certs/seidel11_k5_4.lrat.gz
+p cnf 405 7786
+drat lines: 819; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 7786 clauses
+c finished parsing
+c 1252 of 7786 clauses in core                            
+c 350 of 588 lemmas in core using 13268 resolution steps
+c 0 RAT lemmas in core; 120 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.102 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.156 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 78832 4050
+c Added clauses = 8373.  Deleted clauses = 232.  Max live clauses = 8141
+c verification time = 0.04 secs
+=== seidel11_k5_6 ===
+e1b75a4e4decae137537395877fe1bceb5c7f409eb1a42e98023ac2873dfa43b  certs/seidel11_k5_6.cnf
+6af5e5c38cf603ef907f713d4a78a63239e95e20f7272f3300ff7168f9786519  certs/seidel11_k5_6.drat.gz
+189e40ec79135814a3ca616cfed62a16e81a45af3197270476b8bd8f68c6a870  certs/seidel11_k5_6.lrat.gz
+p cnf 405 8407
+drat lines: 6764; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 8407 clauses
+c finished parsing
+c 1645 of 8407 clauses in core                            
+c 820 of 2279 lemmas in core using 29801 resolution steps
+c 0 RAT lemmas in core; 213 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.142 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.105 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 85119 4050
+c Added clauses = 10685.  Deleted clauses = 4486.  Max live clauses = 8591
+c verification time = 0.03 secs
+=== seidel11_k5_8 ===
+ff0a1c9d4579b0288a740ff9a0c4da1a448689dc54ca5e73397c350cec198dae  certs/seidel11_k5_8.cnf
+26f1ee4ae602bf3c6c971bc2e2791fbc8a7a1bbd791ed2ed65a34475c650fd8f  certs/seidel11_k5_8.drat.gz
+5dd21ee241d61395cf19462e08ebce8cacf82bb9d208ddf848aeba0c538059a1  certs/seidel11_k5_8.lrat.gz
+p cnf 405 9304
+drat lines: 4747; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 9304 clauses
+c finished parsing
+c 1753 of 9304 clauses in core                            
+c 856 of 1776 lemmas in core using 26432 resolution steps
+c 0 RAT lemmas in core; 150 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.097 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.099 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 94203 4050
+c Added clauses = 11079.  Deleted clauses = 2972.  Max live clauses = 9517
+c verification time = 0.03 secs
+=== seidel11_k5_10 ===
+85a98572f7996de49cab14464aef4253cc9a8ba550fa16a7960acca2db4c167b  certs/seidel11_k5_10.cnf
+d062527306a67a645250b18c99b52700a02cf4b549cfbf91dc9257ea10c71781  certs/seidel11_k5_10.drat.gz
+6eea396cda5e7ebfa98480bae04114e8ad09e88b0806ed789100a1fb50e8d65b  certs/seidel11_k5_10.lrat.gz
+p cnf 405 10478
+drat lines: 9332; last line: 0
+-- drat-trim (backward check, default):
+c parsing input formula with 405 variables and 10478 clauses
+c finished parsing
+c 1460 of 10478 clauses in core                            
+c 986 of 2980 lemmas in core using 25106 resolution steps
+c 0 RAT lemmas in core; 192 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.113 seconds
+-- drat-trim forward mode (-f):
+s VERIFIED
+c verification time: 0.113 seconds
+-- lrat-check on bundle LRAT:
+c allocated 1024 106089 4050
+c Added clauses = 13457.  Deleted clauses = 6353.  Max live clauses = 10749
+c verification time = 0.04 secs
+
+=== lrat-check verdict lines (all seven) ===
+t8_33_notree: c VERIFIED 
+seidel11_k5_0: c VERIFIED 
+seidel11_k5_2: c VERIFIED 
+seidel11_k5_4: c VERIFIED 
+seidel11_k5_6: c VERIFIED 
+seidel11_k5_8: c VERIFIED 
+seidel11_k5_10: c VERIFIED 

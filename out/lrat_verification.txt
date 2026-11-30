@@ -1,0 +1,14 @@
+VERIFIED UNSAT: certs/t8_33_notree.cnf + certs/t8_33_notree.lrat.gz
+  orig_clauses=14112, add_steps=23746 (rat=0), del_steps=4909, time=2.816s
+VERIFIED UNSAT: certs/seidel11_k5_0.cnf + certs/seidel11_k5_0.lrat.gz
+  orig_clauses=7373, add_steps=475 (rat=0), del_steps=47, time=0.037s
+VERIFIED UNSAT: certs/seidel11_k5_2.cnf + certs/seidel11_k5_2.lrat.gz
+  orig_clauses=7441, add_steps=1669 (rat=0), del_steps=1134, time=0.035s
+VERIFIED UNSAT: certs/seidel11_k5_4.cnf + certs/seidel11_k5_4.lrat.gz
+  orig_clauses=7786, add_steps=587 (rat=0), del_steps=96, time=0.025s
+VERIFIED UNSAT: certs/seidel11_k5_6.cnf + certs/seidel11_k5_6.lrat.gz
+  orig_clauses=8407, add_steps=2278 (rat=0), del_steps=1511, time=0.042s
+VERIFIED UNSAT: certs/seidel11_k5_8.cnf + certs/seidel11_k5_8.lrat.gz
+  orig_clauses=9304, add_steps=1775 (rat=0), del_steps=1140, time=0.038s
+VERIFIED UNSAT: certs/seidel11_k5_10.cnf + certs/seidel11_k5_10.lrat.gz
+  orig_clauses=10478, add_steps=2979 (rat=0), del_steps=2213, time=0.044s

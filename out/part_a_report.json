@@ -1,0 +1,182 @@
+{
+  "T_n_ordered_pairs_uniqueness_checked": [
+    {
+      "n": 5,
+      "lam1": 2,
+      "lam2": 1,
+      "parity_dim": 1,
+      "solutions": 1,
+      "nodes": 3
+    },
+    {
+      "n": 6,
+      "lam1": 3,
+      "lam2": 1,
+      "parity_dim": 10,
+      "solutions": 1,
+      "nodes": 29
+    },
+    {
+      "n": 7,
+      "lam1": 4,
+      "lam2": 1,
+      "parity_dim": 1,
+      "solutions": 1,
+      "nodes": 3
+    },
+    {
+      "n": 8,
+      "lam1": 5,
+      "lam2": 1,
+      "parity_dim": 35,
+      "solutions": 1,
+      "nodes": 83
+    },
+    {
+      "n": 9,
+      "lam1": 6,
+      "lam2": 1,
+      "parity_dim": 1,
+      "solutions": 1,
+      "nodes": 3
+    },
+    {
+      "n": 10,
+      "lam1": 7,
+      "lam2": 1,
+      "parity_dim": 84,
+      "solutions": 1,
+      "nodes": 185
+    },
+    {
+      "n": 11,
+      "lam1": 8,
+      "lam2": 1,
+      "parity_dim": 1,
+      "solutions": 1,
+      "nodes": 3
+    }
+  ],
+  "T_n_even_non_std_obstruction_n_le_2000": {
+    "tested": 224,
+    "survivors": [
+      [
+        344,
+        181,
+        161
+      ]
+    ]
+  },
+  "L2_n_parity_inconsistency_checked": [
+    {
+      "n": 4,
+      "lam1": 1,
+      "lam2": 1,
+      "consistent": false
+    },
+    {
+      "n": 6,
+      "lam1": 2,
+      "lam2": 2,
+      "consistent": false
+    },
+    {
+      "n": 7,
+      "lam1": 3,
+      "lam2": 2,
+      "consistent": false
+    },
+    {
+      "n": 8,
+      "lam1": 3,
+      "lam2": 3,
+      "consistent": false
+    },
+    {
+      "n": 10,
+      "lam1": 4,
+      "lam2": 4,
+      "consistent": false
+    },
+    {
+      "n": 12,
+      "lam1": 5,
+      "lam2": 5,
+      "consistent": false
+    },
+    {
+      "n": 14,
+      "lam1": 6,
+      "lam2": 6,
+      "consistent": false
+    }
+  ],
+  "Comp_L2_n": {
+    "kronecker_verified_n": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "n6_row_twisted_covers_count": 10,
+    "q_poly_absolute_bound_fails_for_all_n_ge_5": true
+  },
+  "Comp_T_n": {
+    "n7_3_0_inconsistent": true,
+    "n8_3_3_inconsistent": true,
+    "n_4mod8_ruled_out_by_sum_of_two_squares_le_100": [
+      [
+        36,
+        561
+      ],
+      [
+        44,
+        861
+      ],
+      [
+        60,
+        1653
+      ],
+      [
+        68,
+        2145
+      ]
+    ],
+    "n_4mod8_surviving_le_100": [
+      [
+        12,
+        45
+      ],
+      [
+        20,
+        153
+      ],
+      [
+        28,
+        325
+      ],
+      [
+        52,
+        1225
+      ],
+      [
+        76,
+        2701
+      ],
+      [
+        84,
+        3321
+      ],
+      [
+        92,
+        4005
+      ],
+      [
+        100,
+        4753
+      ]
+    ]
+  }
+}
