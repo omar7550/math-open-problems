@@ -1,0 +1,4 @@
+'BalancedWeighing25.exists_balanced_weighing_matrix_25_16_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedWeighing25.entry_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalancedWeighing25.row_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
