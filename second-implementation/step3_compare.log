@@ -1,0 +1,17 @@
+bundle file ../bundle/out/n19_projections.txt: 6 matrices
+  bundle matrix 1: rows valid=1  gram type=(11,8)  column pairs ok=1  self-conjugate=0
+  bundle matrix 2: rows valid=1  gram type=(11,8)  column pairs ok=1  self-conjugate=0
+  bundle matrix 3: rows valid=1  gram type=(11,8)  column pairs ok=1  self-conjugate=0
+  bundle matrix 4: rows valid=1  gram type=(10,9)  column pairs ok=1  self-conjugate=0
+  bundle matrix 5: rows valid=1  gram type=(10,9)  column pairs ok=1  self-conjugate=0
+  bundle matrix 6: rows valid=1  gram type=(10,9)  column pairs ok=1  self-conjugate=0
+my completion files: 24 matrices read, 12 distinct classes without negation
+  (negation check uses the bundle matrices; see below)
+  bundle matrix 1: my class index 3 ; its negative: my class index 0
+  bundle matrix 2: my class index 4 ; its negative: my class index 2
+  bundle matrix 3: my class index 5 ; its negative: my class index 1
+  bundle matrix 4: my class index 11 ; its negative: my class index 7
+  bundle matrix 5: my class index 10 ; its negative: my class index 8
+  bundle matrix 6: my class index 9 ; its negative: my class index 6
+classes of mine not equivalent (up to negation) to a bundle matrix: 0
+bundle matrices (or negatives) missing from my classification: 0

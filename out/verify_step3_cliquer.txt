@@ -1,0 +1,43 @@
+verify_step3_cliquer.c                          0%    0     0.0KB/s   --:-- ETAverify_step3_cliquer.c                        100%   16KB 906.9KB/s   00:00    
+Loaded 6 reference projection classes from n19_projections.txt
+Step 3A (WITHOUT conjugation, plain C + nauty):
+  K1 = 1
+  K2 = 1
+  K3 = 10
+  K4 = 35
+  K5 = 147
+  K6 = 285
+  K7 = 326
+  K8 = 196
+  K9 = 153
+  K10 = 36
+  K11 = 20
+  K12 = 6
+  K13 = 4
+  K14 = 0
+
+Step 3B (Ostergard Cliquer on ALL non-conjugation K_a seeds, a=13..8):
+Summary a=13 (no-conj): seeds=4 sum|R|=0 max|R|=0 hit_seeds=0 hits=0 (0.02 s)
+Summary a=12 (no-conj): seeds=6 sum|R|=366 max|R|=102 hit_seeds=0 hits=0 (0.04 s)
+  HIT a=11 seed=8/20 |R|=560 cliques=7560 matched_ref=7560 unmatched=0
+  HIT a=11 seed=15/20 |R|=560 cliques=7560 matched_ref=7560 unmatched=0
+Summary a=11 (no-conj): seeds=20 sum|R|=3040 max|R|=560 hit_seeds=2 hits=15120 (3.20 s)
+  HIT a=10 seed=3/36 |R|=792 cliques=50400 matched_ref=50400 unmatched=0
+  HIT a=10 seed=7/36 |R|=792 cliques=50400 matched_ref=50400 unmatched=0
+Summary a=10 (no-conj): seeds=36 sum|R|=7944 max|R|=868 hit_seeds=2 hits=100800 (22.77 s)
+  HIT a=9 seed=58/153 |R|=1680 cliques=60480 matched_ref=60480 unmatched=0
+  HIT a=9 seed=60/153 |R|=1680 cliques=60480 matched_ref=60480 unmatched=0
+  HIT a=9 seed=62/153 |R|=1680 cliques=60480 matched_ref=60480 unmatched=0
+Summary a=9 (no-conj): seeds=153 sum|R|=31922 max|R|=3150 hit_seeds=3 hits=181440 (54.76 s)
+  HIT a=8 seed=0/196 |R|=3696 cliques=120960 matched_ref=120960 unmatched=0
+  HIT a=8 seed=3/196 |R|=3696 cliques=120960 matched_ref=120960 unmatched=0
+  HIT a=8 seed=6/196 |R|=3696 cliques=120960 matched_ref=120960 unmatched=0
+Summary a=8 (no-conj): seeds=196 sum|R|=128800 max|R|=3906 hit_seeds=3 hits=362880 (103.09 s)
+
+=== INDEPENDENT CLIQUER VERIFICATION COMPLETE ===
+Total raw cliques checked: 660240
+Unique 19x19 classes (WITHOUT conjugation): 12
+Unique 19x19 classes (WITH conjugation):    6 (expected 6)
+Unmatched against reference 6 classes:      0
+Total wall time: 188.17 s
+STATUS: PASS (100% EXACT MATCH)

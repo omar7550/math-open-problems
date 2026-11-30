@@ -1,0 +1,25 @@
+=== 1. Independent Faddeev-LeVerrier verification of 8 forbidden subgraphs ===
+  I_5       : n=5, det=   -331776, PSD=False
+  P_4       : n=4, det=     -3429, PSD=False
+  C_4       : n=4, det=   -117504, PSD=False
+  K_{1,3}   : n=4, det=    -74304, PSD=False
+  J(1,2,2)  : n=5, det=   -123201, PSD=False
+  J(3,1,1)  : n=5, det=   -104976, PSD=False
+  J(2,2,1)  : n=5, det=   -232551, PSD=False
+  J(1,4,1)  : n=6, det=   -518319, PSD=False
+
+=== 2. Verify 4 allowed non-clique components are PSD ===
+  P_3       : n=3, alpha=2, det=    1584, PSD=True
+  K_4-e     : n=4, alpha=2, det=    1296, PSD=True
+  Paw       : n=4, alpha=2, det=    7371, PSD=True
+  J(1,3,1)  : n=5, alpha=2, det=    4374, PSD=True
+
+=== 3. Exhaustive check of all 127 19-vertex candidates ===
+  Total PSD (Faddeev-LeVerrier + Descartes): 43 (expected 43)
+  Total admissible (PSD + Eisenstein norm):  19 (expected 19)
+  100% EXACT MATCH with out/step2_admissible_M.json (all 19 block-diagonal graphs + exact determinants)!
+STATUS: PASS
+
+real	0m1.022s
+user	0m0.920s
+sys	0m0.016s

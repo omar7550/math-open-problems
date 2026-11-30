@@ -1,0 +1,22 @@
+K_a counts (equiv+conj): K1=1 K2=1 K3=6 K4=20 K5=79 K6=152 K7=168 K8=103 K9=82 K10=20 K11=10 K12=3 K13=2 K14=0
+a=13: seeds=2 sum|R|=0 max|R|=0 max_omega=0/6 hits=0 nodes=0 (0.02 s)
+a=12: seeds=3 sum|R|=183 max|R|=102 max_omega=3/7 hits=0 nodes=5 (0.03 s)
+  HIT a=11 seed=6 |R|=560 cliques=7560
+a=11: seeds=10 sum|R|=1520 max|R|=560 max_omega=8/8 hits=7560 nodes=44360 (0.16 s)
+  HIT a=10 seed=2 |R|=792 cliques=50400
+a=10: seeds=20 sum|R|=4406 max|R|=868 max_omega=9/9 hits=50400 nodes=321202 (0.48 s)
+  HIT a=9 seed=30 |R|=1680 cliques=60480
+  HIT a=9 seed=32 |R|=1680 cliques=60480
+a=9: seeds=82 sum|R|=20001 max|R|=3150 max_omega=10/10 hits=120960 nodes=2623313 (5.89 s)
+  HIT a=8 seed=0 |R|=3696 cliques=120960
+  HIT a=8 seed=2 |R|=3696 cliques=120960
+a=8: seeds=103 sum|R|=71757 max|R|=3906 max_omega=11/11 hits=241920 nodes=15740364 (25.47 s)
+Total raw 19x19 projections: 420840. Deduplicating on 4 threads...
+Unique projection classes (equiv+conj): 6 (dedup took 43.24 s)
+Class 1: col_ok=1 block_diag=1 blocks=11,8,
+Class 2: col_ok=1 block_diag=1 blocks=11,8,
+Class 3: col_ok=1 block_diag=1 blocks=11,8,
+Class 4: col_ok=1 block_diag=1 blocks=10,9,
+Class 5: col_ok=1 block_diag=1 blocks=10,9,
+Class 6: col_ok=1 block_diag=1 blocks=10,9,
+Saved 6 unique classes to rerun_projections.txt (total wall: 81.28 s).

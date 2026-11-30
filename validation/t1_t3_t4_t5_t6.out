@@ -1,0 +1,81 @@
+Loaded 1220 seed representatives across k=1..13
+Loaded 24 raw 19-row matrices from representatives file
+All 1,220 seed matrices and 24 raw 19-row matrices passed structural validation.
+
+=== T1: Stabiliser Orders Without nauty ===
+Sanity k=1: |Stab| = 121645100408832000 == 19! (OK)
+Sanity k=2: |Stab| = 448345497600 == 2 * 13! * 3! * 3! (OK)
+Brute-force k! check (k <= 5, 194 seeds): 100% agreement.
+Full-DFS enumeration check (k <= 7, 805 seeds): 100% agreement.
+Computed |Stab| for 1,220 seeds + 24 raw 19-row reps -> 12 unique 19-row classes in 2.73s
+  19-row class  0: type=(11, 8) N= 7920 |Stab|= 7920 members=['(a=11,seed=13)', '(a=8,seed=186)']
+  19-row class  1: type=(11, 8) N=31680 |Stab|=31680 members=['(a=11,seed=13)', '(a=8,seed=189)']
+  19-row class  2: type=(11, 8) N= 7920 |Stab|= 7920 members=['(a=11,seed=13)', '(a=8,seed=109)']
+  19-row class  3: type=(11, 8) N= 7920 |Stab|= 7920 members=['(a=11,seed=18)', '(a=8,seed=109)']
+  19-row class  4: type=(11, 8) N= 7920 |Stab|= 7920 members=['(a=11,seed=18)', '(a=8,seed=186)']
+  19-row class  5: type=(11, 8) N=31680 |Stab|=31680 members=['(a=11,seed=18)', '(a=8,seed=189)']
+  19-row class  6: type=(10, 9) N= 4320 |Stab|= 4320 members=['(a=10,seed=12)', '(a=9,seed=68)']
+  19-row class  7: type=(10, 9) N= 2160 |Stab|= 2160 members=['(a=10,seed=12)', '(a=9,seed=90)']
+  19-row class  8: type=(10, 9) N= 2160 |Stab|= 2160 members=['(a=10,seed=12)', '(a=9,seed=130)']
+  19-row class  9: type=(10, 9) N= 4320 |Stab|= 4320 members=['(a=10,seed=31)', '(a=9,seed=68)']
+  19-row class 10: type=(10, 9) N= 2160 |Stab|= 2160 members=['(a=10,seed=31)', '(a=9,seed=90)']
+  19-row class 11: type=(10, 9) N= 2160 |Stab|= 2160 members=['(a=10,seed=31)', '(a=9,seed=130)']
+Bundle bijection check without nauty: all 6 bundle matrices and their 6 negatives map bijectively onto the 12 Gamma-classes (OK).
+
+=== T3: Level Identity (Exact Rationals) ===
+  k= 1 | classes=  1 | LHS=            1/224172748800 | RHS=            1/224172748800 | equal=True | |D_k|=387420489
+  k= 2 | classes=  1 | LHS=         7757/149448499200 | RHS=         7757/149448499200 | equal=True | |D_k|=105114927075480
+  k= 3 | classes= 10 | LHS=         100091/2155507200 | RHS=         100091/2155507200 | equal=True | |D_k|=815376489324498360
+  k= 4 | classes= 35 | LHS=          863719/156764160 | RHS=          863719/156764160 | equal=True | |D_k|=547095024627417171360
+  k= 5 | classes=147 | LHS=        65962817/538876800 | RHS=        65962817/538876800 | equal=True | |D_k|=51931742547660123788640
+  k= 6 | classes=285 | LHS=         22246927/34214400 | RHS=         22246927/34214400 | equal=True | |D_k|=961469835545888229899520
+  k= 7 | classes=326 | LHS=         58480909/79833600 | RHS=         58480909/79833600 | equal=True | |D_k|=4377642252531962637525120
+  k= 8 | classes=196 | LHS=       276822307/638668800 | RHS=       276822307/638668800 | equal=True | |D_k|=4315345972359632971946640
+  k= 9 | classes=153 | LHS=              79649/362880 | RHS=              79649/362880 | equal=True | |D_k|=2269656215827348665124080
+  k=10 | classes= 36 | LHS=             87011/1209600 | RHS=             87011/1209600 | equal=True | |D_k|=1034414264628395970359040
+  k=11 | classes= 20 | LHS=                   91/6480 | RHS=                   91/6480 | equal=True | |D_k|=308188836176387634074880
+  k=12 | classes=  6 | LHS=                  49/38880 | RHS=                  49/38880 | equal=True | |D_k|=55152137216059480396800
+  k=13 | classes=  4 | LHS=                         0 | RHS=                         0 | equal=True | |D_k|=4568816100738655180800
+
+=== T4: Irredundancy Without nauty ===
+  k= 1 | classes=  1 | pairs=    0 | tier0_col=   0 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 2 | classes=  1 | pairs=    0 | tier0_col=   0 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 3 | classes= 10 | pairs=   45 | tier0_col=   4 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 4 | classes= 35 | pairs=  595 | tier0_col=  15 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 5 | classes=147 | pairs=10731 | tier0_col= 140 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 6 | classes=285 | pairs=40470 | tier0_col=1043 | tier1_direct=  7 | tier2_col= 0 | iso=0
+  k= 7 | classes=326 | pairs=52975 | tier0_col=2394 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k= 8 | classes=196 | pairs=19110 | tier0_col=1085 | tier1_direct=  8 | tier2_col= 0 | iso=0
+  k= 9 | classes=153 | pairs=11628 | tier0_col= 897 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k=10 | classes= 36 | pairs=  630 | tier0_col=  16 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k=11 | classes= 20 | pairs=  190 | tier0_col=  10 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k=12 | classes=  6 | pairs=   15 | tier0_col=   3 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  k=13 | classes=  4 | pairs=    6 | tier0_col=   2 | tier1_direct=  0 | tier2_col= 0 | iso=0
+  19-row | classes= 12 | pairs=   66 | tier1_direct=  0 | tier2_col= 0 | iso=0
+T4 completed in 1.11s: total seed pairs=136395, tier0_col=5609, tier1_direct_search=15 (all 0 iso), tier2_col=0.
+
+=== T5: Completion Identity (Exact Rationals, from audit/step3_completions.log) ===
+  a=13 | seeds=  4 | total_comp=      0 | LHS=               0 | RHS=               0 | equal=True
+  a=12 | seeds=  6 | total_comp=      0 | LHS=               0 | RHS=               0 | equal=True
+  a=11 | seeds= 20 | total_comp=  15120 | LHS=          1/1760 | RHS=          1/1760 | equal=True
+  a=10 | seeds= 36 | total_comp= 100800 | LHS=           1/432 | RHS=           1/432 | equal=True
+  a= 9 | seeds=153 | total_comp= 181440 | LHS=           1/432 | RHS=           1/432 | equal=True
+  a= 8 | seeds=196 | total_comp= 362880 | LHS=          1/1760 | RHS=          1/1760 | equal=True
+Cross-block agreement: (a=11 vs a=8)=1/1760 (OK), (a=10 vs a=9)=1/432 (OK)
+Independent nauty-free recount verification: 415/415 seeds match audit log identically (|R-| and comp) -> T5 holds using independent counts alone.
+
+=== T6: Planted Error Tests ===
+  Test 6a (delete k=6, idx=1, |Stab|=17280, ext=49):
+    Level k=5 T3: LHS=65962817/538876800 != RHS=65775707/538876800 (diff=1/2880) -> CAUGHT by T3
+    Level k=6 T3: LHS=22149907/34214400 != RHS=22246927/34214400 (diff=-49/17280) -> CAUGHT by T3
+  Test 6a-deadend (delete k=6, idx=0, |Stab|=33592320, ext=0):
+    Level k=5 T3: LHS=65962817/538876800 != RHS=263850883/2155507200 (diff=1/5598720) -> CAUGHT by T3
+    Level k=6 T3: LHS==RHS (unchanged because ext=0, showing incoming level k-1 always catches deletions)
+  Test 6b (replace k=6 idx=1 [|Stab|=17280] by random Gamma-copy of idx=0 [|Stab|=33592320]):
+    Level k=5 T3: LHS=65962817/538876800 != RHS=87701071/718502400 -> CAUGHT by T3
+    Level k=6 T4: direct isomorphism search returned iso=1 -> CAUGHT by T4
+  Test 6c (stealthy replace k=6 idx=12 by random Gamma-copy of idx=159, SAME |Stab|=480 & ext=39):
+    Level k=5 & k=6 T3: UNCHANGED (equal stabiliser & ext cancel identically)
+    Level k=6 T4: invariants collide and direct backtracking returned iso=1 -> CAUGHT by T4
+
+Saved results to stabilisers.json. Total elapsed: 4.31s

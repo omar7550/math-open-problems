@@ -1,0 +1,18 @@
+=== STEP 3A: EXACT +10-CLIQUE CLASSIFICATION IN Omega_3^19 ===
+   K_1: 1 class (up to equiv+conj)
+   K_2: 1 classes (up to equiv+conj), raw_exts=1 (0.00 s)
+   K_3: 6 classes (up to equiv+conj), raw_exts=23271 (1.70 s)
+   K_4: 20 classes (up to equiv+conj), raw_exts=17570 (1.40 s)
+   K_5: 79 classes (up to equiv+conj), raw_exts=9550 (0.76 s)
+   K_6: 152 classes (up to equiv+conj), raw_exts=7963 (0.73 s)
+   K_7: 168 classes (up to equiv+conj), raw_exts=4735 (0.61 s)
+   K_8: 103 classes (up to equiv+conj), raw_exts=2218 (0.38 s)
+   K_9: 82 classes (up to equiv+conj), raw_exts=945 (0.22 s)
+   K_10: 20 classes (up to equiv+conj), raw_exts=506 (0.16 s)
+   K_11: 10 classes (up to equiv+conj), raw_exts=120 (0.04 s)
+   K_12: 3 classes (up to equiv+conj), raw_exts=22 (0.01 s)
+   K_13: 2 classes (up to equiv+conj), raw_exts=17 (0.01 s)
+   K_14: 0 classes (up to equiv+conj), raw_exts=0 (0.00 s)
+
+==> EXACT MAXIMUM +10-CLIQUE SIZE IN Omega_3^19 IS a_max = 13!
+Elapsed: 6.03 s.
