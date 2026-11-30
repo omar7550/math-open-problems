@@ -1,0 +1,32 @@
+graph  0: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [0s]
+graph  1: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [0s]
+graph  2: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [0s]
+graph  3: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [1s]
+graph  4: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [1s]
+graph  5: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [1s]
+graph  6: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [2s]
+graph  7: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [2s]
+graph  8: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [3s]
+graph  9: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [4s]
+graph 10: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [5s]
+graph 11: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [9s]
+graph 12: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [9s]
+graph 13: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [9s]
+graph 14: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [10s]
+graph 15: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [11s]
+graph 16: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [13s]
+graph 17: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [14s]
+graph 18: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [16s]
+graph 19: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [21s]
+graph 20: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [35s]
+graph 21: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [36s]
+graph 22: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: False [36s]
+graph 23: ok: n=24, (2,3)-regular, girth 5 | canon stable under random relabelling: True | self-converse: True [39s]
+all 24 valid and canon self-test passed: True
+distinct canonical forms: 24 of 24
+mixed_2_3_5_n24_circulant.json: ok: n=24, (2,3)-regular, girth 5 | index among the 24: [20]
+mixed_2_3_5_n24_witness1.json: ok: n=24, (2,3)-regular, girth 5 | index among the 24: [0]
+mixed_2_3_5_n24_witness2.json: ok: n=24, (2,3)-regular, girth 5 | index among the 24: [7]
+mixed_2_3_5_n25.json: ok: n=25, (2,3)-regular, girth 5
+mixed_1_6_5_n26.json: ok: n=26, (1,6)-regular, girth 5
+mixed_2_3_6_n30.json: ok: n=30, (2,3)-regular, girth 6

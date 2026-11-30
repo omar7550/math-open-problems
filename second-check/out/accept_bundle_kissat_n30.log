@@ -1,0 +1,8 @@
+(2,3,6) n=30             eb/lex_max/True/tot/row_major                  accepted  [2s]
+(2,3,6) n=30             eb/lex_min/False/seq/rev_row_major             accepted  [8s]
+totals: {'accepted': 2}
+(2,3,6) n=30             eb/lex_max/False/seq/row_major                 accepted  [3s]
+(2,3,6) n=30             eb/lex_min/False/tot/rev_row_major             accepted  [8s]
+(2,3,6) n=30             eb/lex_min/False/tot/row_major                 accepted  [14s]
+(2,3,6) n=30             eb/lex_min/False/seq/row_major                 accepted  [20s]
+totals: {'accepted': 4}
