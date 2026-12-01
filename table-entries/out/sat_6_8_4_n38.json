@@ -1,0 +1,22 @@
+{
+  "n": 38,
+  "r": 6,
+  "z": 8,
+  "g": 4,
+  "solver": "kissat",
+  "root_mode": "eb",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "lex_pair_order": "row_major",
+  "num_vars": 69400,
+  "num_clauses": 277725,
+  "cnf_sha256": "97c934448dff2a5a8d82c2ef7eb12f722ec7e69d568be9d4dd84cdc5ddf98e46",
+  "status": "UNSAT",
+  "elapsed_sec": 0.391,
+  "proof_sha256": "9fd6f5840aa2d77679c6b9e56cdc6f8e09ef6202841fe7612165131bce5e784f",
+  "proof_bytes": 2842541,
+  "drat_verified": true,
+  "drat_elapsed_sec": 0.4,
+  "drat_tail": "c 26 RAT lemmas in core; 62 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.391 seconds"
+}

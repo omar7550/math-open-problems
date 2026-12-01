@@ -1,0 +1,156 @@
+{
+  "targets_scanned": 24,
+  "max_n": 75,
+  "include_nonabelian": true,
+  "elapsed_sec": 384.849,
+  "num_hits": 6,
+  "hits": [
+    {
+      "r": 2,
+      "z": 6,
+      "g": 5,
+      "paper_n": 27,
+      "effective_lb": 27,
+      "printed_ub": 116,
+      "cayley_n": 30,
+      "group": "Z30",
+      "SE": [
+        20,
+        25
+      ],
+      "SA": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_2_6_5_n30.json"
+    },
+    {
+      "r": 3,
+      "z": 2,
+      "g": 5,
+      "paper_n": 28,
+      "effective_lb": 28,
+      "printed_ub": 50,
+      "cayley_n": 40,
+      "group": "Z4:k3_Z10",
+      "SE": [
+        11,
+        22,
+        33
+      ],
+      "SA": [
+        37,
+        39
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_3_2_5_n40.json"
+    },
+    {
+      "r": 3,
+      "z": 3,
+      "g": 5,
+      "paper_n": 32,
+      "effective_lb": 32,
+      "printed_ub": 50,
+      "cayley_n": 42,
+      "group": "Z7:k6_Z6",
+      "SE": [
+        21,
+        25,
+        26
+      ],
+      "SA": [
+        16,
+        19,
+        41
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_3_3_5_n42.json"
+    },
+    {
+      "r": 4,
+      "z": 2,
+      "g": 5,
+      "paper_n": 37,
+      "effective_lb": 37,
+      "printed_ub": 95,
+      "cayley_n": 50,
+      "group": "Z5:k4_Z10",
+      "SE": [
+        16,
+        22,
+        33,
+        36
+      ],
+      "SA": [
+        21,
+        24
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_4_2_5_n50.json"
+    },
+    {
+      "r": 4,
+      "z": 3,
+      "g": 5,
+      "paper_n": 44,
+      "effective_lb": 44,
+      "printed_ub": 95,
+      "cayley_n": 60,
+      "group": "Z6:k5_Z10",
+      "SE": [
+        25,
+        32,
+        33,
+        41
+      ],
+      "SA": [
+        27,
+        48,
+        52
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_4_3_5_n60.json"
+    },
+    {
+      "r": 5,
+      "z": 2,
+      "g": 5,
+      "paper_n": 50,
+      "effective_lb": 50,
+      "printed_ub": 150,
+      "cayley_n": 66,
+      "group": "Z3:k2_Z22",
+      "SE": [
+        11,
+        31,
+        33,
+        38,
+        59
+      ],
+      "SA": [
+        36,
+        47
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_5_2_5_n66.json"
+    }
+  ]
+}

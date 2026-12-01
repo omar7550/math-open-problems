@@ -1,0 +1,21 @@
+Re-run of src/micro_trial.py by the audit, 2026-12-01 04:58 UTC, on this host, from a scratch copy of the bundle's src/
+(no file of the bundle touched), with the solver and the checker built for this audit.
+
+[2026-12-01T04:58:34Z] START mt_224_11_audit (micro_trial: (2,2,4) n=11, mc_encoder_plus.py, T3+ (root=eb, lex=XT), tl=60s, load=3.16 4.21 4.97)
+[2026-12-01T04:58:34Z] DONE mt_224_11_audit: UNSAT solve=0.06s drat=0.11s proof=0.1MB verified=True
+[2026-12-01T04:58:34Z] START mt_224_11_bundle (micro_trial: (2,2,4) n=11, encoder.py, Option A (eb, lex_max, reversal, tot), tl=60s, load=3.16 4.21 4.97)
+[2026-12-01T04:58:35Z] DONE mt_224_11_bundle: UNSAT solve=0.06s drat=0.11s proof=0.1MB verified=True
+[2026-12-01T04:58:35Z] START mt_224_12_audit (micro_trial: (2,2,4) n=12, mc_encoder_plus.py, T3+ (root=eb, lex=XT), tl=60s, load=3.16 4.21 4.97)
+[2026-12-01T04:58:35Z] DONE mt_224_12_audit: SAT solve=0.06s drat=0.0s proof=0.0MB verified=False sat_all_ok=True
+[2026-12-01T04:58:35Z] START mt_224_12_bundle (micro_trial: (2,2,4) n=12, encoder.py, Option A (eb, lex_max, reversal, tot), tl=60s, load=3.15 4.19 4.96)
+[2026-12-01T04:58:35Z] DONE mt_224_12_bundle: SAT solve=0.06s drat=0.0s proof=0.0MB verified=False sat_all_ok=True
+[2026-12-01T04:58:35Z] START mt_136_14_audit (micro_trial: (1,3,6) n=14, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT), tl=60s, load=3.15 4.19 4.96)
+[2026-12-01T04:58:35Z] DONE mt_136_14_audit: UNSAT solve=0.11s drat=0.16s proof=0.4MB verified=True
+[2026-12-01T04:58:35Z] START mt_136_14_bundle (micro_trial: (1,3,6) n=14, encoder_r1_high_g.py, Option A (r1_high_g, eb, lex_max, reversal, tot), tl=60s, load=3.15 4.19 4.96)
+[2026-12-01T04:58:36Z] DONE mt_136_14_bundle: UNSAT solve=0.03s drat=0.11s proof=0.2MB verified=True
+[2026-12-01T04:58:36Z] START mt_126_12_audit (micro_trial: (1,2,6) n=12, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT), tl=60s, load=3.15 4.19 4.96)
+[2026-12-01T04:58:36Z] DONE mt_126_12_audit: SAT solve=0.02s drat=0.0s proof=0.0MB verified=False sat_all_ok=True
+[2026-12-01T04:58:36Z] START mt_126_12_bundle (micro_trial: (1,2,6) n=12, encoder_r1_high_g.py, Option A (r1_high_g, eb, lex_max, reversal, tot), tl=60s, load=3.15 4.19 4.96)
+[2026-12-01T04:58:36Z] DONE mt_126_12_bundle: SAT solve=0.01s drat=0.0s proof=0.0MB verified=False sat_all_ok=True
+CnC test PASS: 16 tautological cubes (pair_4way)
+ALL 8 MICRO-TRIAL CASES + CNC TAUTOLOGY CHECK PASSED!

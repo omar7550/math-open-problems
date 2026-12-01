@@ -1,0 +1,13 @@
+# full ranges for some exact values, audit encoders
+g294_31_T3p 31 2 9 4 eb XT 2400 mc_encoder_plus.py
+c148_26_T3 26 1 4 8 eb XT 1800 mc_encoder_walk.py
+g284_25_T2p 25 2 8 4 eb X 900 mc_encoder_plus.py
+g444_22_T2p 22 4 4 4 eb X 900 mc_encoder_plus.py
+g444_21_T2p 21 4 4 4 eb X 900 mc_encoder_plus.py
+g394_32_T3p 32 3 9 4 eb XT 1200 mc_encoder_plus.py
+g394_30_T3p 30 3 9 4 eb XT 1200 mc_encoder_plus.py
+g394_28_T3p 28 3 9 4 eb XT 1200 mc_encoder_plus.py
+g294_30_T3p 30 2 9 4 eb XT 1200 mc_encoder_plus.py
+g294_29_T3p 29 2 9 4 eb XT 1200 mc_encoder_plus.py
+g294_28_T3p 28 2 9 4 eb XT 1200 mc_encoder_plus.py
+g294_27_T3p 27 2 9 4 eb XT 1200 mc_encoder_plus.py

@@ -1,0 +1,22 @@
+{
+  "encoder": "encoder_r1_high_g.py",
+  "n": 26,
+  "r": 1,
+  "z": 3,
+  "g": 9,
+  "solver": "kissat",
+  "root_mode": "eb",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "num_vars": 32714,
+  "num_clauses": 367011,
+  "cnf_sha256": "9c956b6b80b2233f6cff70fa526e1f2fd544db1d436d85befc3e37db5662dd4c",
+  "status": "UNSAT",
+  "elapsed_sec": 23.196,
+  "proof_sha256": "9ef4ff9e22a125113d2c7ba3d0d7c74dfb21b2146327dee93575a9cf5b2991e5",
+  "proof_bytes": 61969489,
+  "drat_elapsed_sec": 104.993,
+  "drat_verified": true,
+  "drat_tail": "c 24235 RAT lemmas in core; 103864 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 104.983 seconds"
+}

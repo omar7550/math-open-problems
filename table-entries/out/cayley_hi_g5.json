@@ -1,0 +1,35 @@
+{
+  "targets_scanned": 24,
+  "max_n": 96,
+  "include_nonabelian": false,
+  "elapsed_sec": 255.804,
+  "num_hits": 1,
+  "hits": [
+    {
+      "r": 2,
+      "z": 6,
+      "g": 5,
+      "paper_n": 27,
+      "effective_lb": 27,
+      "printed_ub": 116,
+      "cayley_n": 30,
+      "group": "Z30",
+      "SE": [
+        20,
+        25
+      ],
+      "SA": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29
+      ],
+      "girth_verified": 5,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_2_6_5_n30.json"
+    }
+  ]
+}

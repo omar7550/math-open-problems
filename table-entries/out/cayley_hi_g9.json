@@ -1,0 +1,31 @@
+{
+  "targets_scanned": 3,
+  "max_n": 96,
+  "include_nonabelian": false,
+  "elapsed_sec": 49.695,
+  "num_hits": 1,
+  "hits": [
+    {
+      "r": 2,
+      "z": 2,
+      "g": 9,
+      "paper_n": 51,
+      "effective_lb": 51,
+      "printed_ub": 65,
+      "cayley_n": 61,
+      "group": "Z61",
+      "SE": [
+        1,
+        60
+      ],
+      "SA": [
+        13,
+        14
+      ],
+      "girth_verified": 9,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_2_2_9_n61.json"
+    }
+  ]
+}

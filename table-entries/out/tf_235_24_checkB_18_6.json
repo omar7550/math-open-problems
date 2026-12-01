@@ -1,0 +1,38 @@
+{
+  "n": 24,
+  "r": 2,
+  "z": 3,
+  "g": 5,
+  "mode": "check",
+  "sym_break": "lex_min",
+  "use_reversal": true,
+  "card_method": "tot",
+  "total_partitions": 1,
+  "sat_partitions": [],
+  "unsat_partitions": [
+    [
+      18,
+      6
+    ]
+  ],
+  "timeout_partitions": [],
+  "elapsed_total_sec": 155.634,
+  "results": [
+    {
+      "parts": [
+        18,
+        6
+      ],
+      "num_vars": 7212,
+      "num_clauses": 27356,
+      "status": "UNSAT",
+      "elapsed_sec": 93.004,
+      "cnf_sha256": "efb47358464613f78e4f3275adb0b87ae428505922a08b954ab8f60c33151df0",
+      "proof_sha256": "51af8dafa4003e0cb991421246765af45ec7a3e62c185184b6c281d1750617e5",
+      "proof_bytes": 350676037,
+      "drat_verified": true,
+      "drat_elapsed_sec": 62.429,
+      "drat_tail": "c 3473 RAT lemmas in core; 784262 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 62.407 seconds"
+    }
+  ]
+}

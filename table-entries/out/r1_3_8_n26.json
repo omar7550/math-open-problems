@@ -1,0 +1,17 @@
+{
+  "encoder": "encoder_r1_high_g.py",
+  "n": 26,
+  "r": 1,
+  "z": 3,
+  "g": 8,
+  "solver": "kissat",
+  "root_mode": "eb",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "num_vars": 31510,
+  "num_clauses": 319199,
+  "cnf_sha256": "beb817090ff8c0a4e6c5e8cbb8f812e6e2b7c24621005388dff6d2112a624214",
+  "status": "TIMEOUT",
+  "elapsed_sec": 180.008
+}

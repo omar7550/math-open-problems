@@ -1,0 +1,222 @@
+{
+  "n": 19,
+  "r": 2,
+  "z": 2,
+  "g": 5,
+  "mode": "check",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "total_partitions": 10,
+  "sat_partitions": [
+    [
+      19
+    ]
+  ],
+  "unsat_partitions": [
+    [
+      14,
+      5
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      9,
+      5,
+      5
+    ],
+    [
+      8,
+      6,
+      5
+    ],
+    [
+      7,
+      7,
+      5
+    ],
+    [
+      7,
+      6,
+      6
+    ]
+  ],
+  "timeout_partitions": [],
+  "elapsed_total_sec": 3.841,
+  "results": [
+    {
+      "parts": [
+        19
+      ],
+      "num_vars": 3379,
+      "num_clauses": 11375,
+      "status": "SAT",
+      "elapsed_sec": 0.354,
+      "verified": true,
+      "girth": 5,
+      "canonical_d6": "&R]??P??x?@_Oo_OgC?`c?PH?oo?Oa_EOCDo@O@Oo@OG?QQAO__aCc@ODOOOc@?"
+    },
+    {
+      "parts": [
+        14,
+        5
+      ],
+      "num_vars": 3732,
+      "num_clauses": 12751,
+      "status": "UNSAT",
+      "elapsed_sec": 0.32,
+      "cnf_sha256": "2e91e026b8f0ee2868b8aa4e48947c0c45c6de52f794499457e78c84189c2925",
+      "proof_sha256": "c34fb480c991e0c6e315593b916502ffeb9f52b3bcaf58384b9d514569b1b2fb",
+      "proof_bytes": 499897,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.28,
+      "drat_tail": "c 1253 RAT lemmas in core; 878 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.272 seconds"
+    },
+    {
+      "parts": [
+        13,
+        6
+      ],
+      "num_vars": 3681,
+      "num_clauses": 12466,
+      "status": "UNSAT",
+      "elapsed_sec": 0.293,
+      "cnf_sha256": "8a1807a893a19a3f574ea4c0eccd6043101ad99eb4973d06687680d8d888862a",
+      "proof_sha256": "674c02563f118c18db190cbf3be7bef3cfbd247bcc45d3fbbbb139557630b2aa",
+      "proof_bytes": 614708,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.28,
+      "drat_tail": "c 1232 RAT lemmas in core; 1344 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.274 seconds"
+    },
+    {
+      "parts": [
+        12,
+        7
+      ],
+      "num_vars": 3602,
+      "num_clauses": 12060,
+      "status": "UNSAT",
+      "elapsed_sec": 0.095,
+      "cnf_sha256": "e4b22fd81c476c14ac2f5bbcc4907d91a673174a9ffcb4187cc7a5069c79e180",
+      "proof_sha256": "d8c8fcb8cbe67f074da894d1ee664d151c973f4c4ff94c2e82454b9e57b6dc70",
+      "proof_bytes": 166636,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.195,
+      "drat_tail": "c 1023 RAT lemmas in core; 230 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.160 seconds"
+    },
+    {
+      "parts": [
+        11,
+        8
+      ],
+      "num_vars": 3610,
+      "num_clauses": 12078,
+      "status": "UNSAT",
+      "elapsed_sec": 0.221,
+      "cnf_sha256": "ca33a3cc229fd53ff8b9eeab863bfc91c830b020701d1b5a5520ccfc9df3095e",
+      "proof_sha256": "f76d5fa8d956c862f4f8c41bc8befc430240a30b796a63ea89a60f44f8dee1d5",
+      "proof_bytes": 430414,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.191,
+      "drat_tail": "c 1067 RAT lemmas in core; 571 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.182 seconds"
+    },
+    {
+      "parts": [
+        10,
+        9
+      ],
+      "num_vars": 3618,
+      "num_clauses": 12094,
+      "status": "UNSAT",
+      "elapsed_sec": 0.083,
+      "cnf_sha256": "328dc578f6b23b667af25e8d4766e7222b256719fe0cd48a5bc0ec2c37445dfb",
+      "proof_sha256": "2b8197190e95eaa941c3a158691208f14c3181d6d00b145b3ecc48bb9f14aa7b",
+      "proof_bytes": 133613,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.157,
+      "drat_tail": "c 1015 RAT lemmas in core; 341 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.150 seconds"
+    },
+    {
+      "parts": [
+        9,
+        5,
+        5
+      ],
+      "num_vars": 4136,
+      "num_clauses": 14281,
+      "status": "UNSAT",
+      "elapsed_sec": 0.24,
+      "cnf_sha256": "734037297e51acee635c4fba20468eb8f3570feb3c761966b3226f1b6cb6040d",
+      "proof_sha256": "83721e86e44390c813091e0a45c5fa76f4736a0f7cdb2492926ce32e2eef384d",
+      "proof_bytes": 624424,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.256,
+      "drat_tail": "c 1251 RAT lemmas in core; 605 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.241 seconds"
+    },
+    {
+      "parts": [
+        8,
+        6,
+        5
+      ],
+      "num_vars": 3938,
+      "num_clauses": 13562,
+      "status": "UNSAT",
+      "elapsed_sec": 0.087,
+      "cnf_sha256": "54ff4fcaa43d7239f79b6f5eb460d9461b35f28c73c65e199e88c7ec7c669203",
+      "proof_sha256": "66b97ba8383151ac5f7acbc0cc20e1582e8df41fd6839d30d39f32c0b9e387c7",
+      "proof_bytes": 139540,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.153,
+      "drat_tail": "c 1068 RAT lemmas in core; 201 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.149 seconds"
+    },
+    {
+      "parts": [
+        7,
+        7,
+        5
+      ],
+      "num_vars": 3982,
+      "num_clauses": 13532,
+      "status": "UNSAT",
+      "elapsed_sec": 0.091,
+      "cnf_sha256": "93e44e05cb6ce4f2b59811018b9c5fd810d87c84460561afc3c691184a0e5c68",
+      "proof_sha256": "84ad26899b7d96bcc63301cef193005d9efe4b59af7f558a608dfe90ee7e7c66",
+      "proof_bytes": 162076,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.162,
+      "drat_tail": "c 1099 RAT lemmas in core; 257 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.153 seconds"
+    },
+    {
+      "parts": [
+        7,
+        6,
+        6
+      ],
+      "num_vars": 3994,
+      "num_clauses": 13605,
+      "status": "UNSAT",
+      "elapsed_sec": 0.077,
+      "cnf_sha256": "bfd6dd11e643ba57be3e872bfe55402a7abab877299ca132706a34db53a1a98e",
+      "proof_sha256": "2eea48a6e957226ecabaabc9c904c8eb5c013ec0650a7e80a30cb346739e2fb1",
+      "proof_bytes": 127773,
+      "drat_verified": true,
+      "drat_elapsed_sec": 0.139,
+      "drat_tail": "c 943 RAT lemmas in core; 119 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.135 seconds"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+| parameters | n | reference | classes | self-converse | bundle rows passed | failed | no result |
+|---|---:|---|---:|---:|---:|---:|---:|
+| (2,1,4) | 8 | mc_encoder T1, 6 labelled | 2 | 2 | 5 | 0 | 0 |
+| (3,1,4) | 10 | mc_encoder T1, 66 labelled | 2 | 2 | 5 | 0 | 0 |
+| (1,1,7) | 12 | mc_encoder T1, 1 labelled | 1 | 1 | 5 | 0 | 0 |
+| (1,3,4) | 12 | mc_encoder T1, 108 labelled | 1 | 1 | 10 | 0 | 0 |
+| (4,1,4) | 12 | mc_encoder T3, 5 labelled | 4 | 4 | 4 | 0 | 1 |
+| (1,2,7) | 14 | mc_encoder T1, 1 labelled | 1 | 1 | 5 | 0 | 0 |
+| (2,2,4) | 12 | none (limit of labelled models reached) |  |  | 0 | 0 | 0 |
+| (1,1,8) | 14 | walk T1, 1 labelled | 1 | 1 | 5 | 0 | 0 |
+| (2,4,4) | 16 | mc_encoder T1, 18 labelled | 1 | 1 | 5 | 0 | 0 |
+| (1,4,4) | 14 | mc_encoder T1, 72 labelled | 1 | 1 | 10 | 0 | 0 |
+| (5,1,4) | 14 | mc_encoder T3, 8 labelled | 4 | 4 | 4 | 0 | 1 |
+| (1,1,7) | 14 | mc_encoder T1, 4 labelled | 2 | 2 | 5 | 0 | 0 |
+| (3,2,4) | 14 | none (limit of labelled models reached) |  |  | 0 | 0 | 0 |
+| (1,2,6) | 12 | mc_encoder T1, 1 labelled | 1 | 1 | 10 | 0 | 0 |
+| (1,1,5) | 10 | mc_encoder T3, 9 labelled | 4 | 4 | 8 | 0 | 0 |
+| (1,1,6) | 14 | mc_encoder T3, 41 labelled | 8 | 8 | 8 | 0 | 0 |
+| (2,1,5) | 14 | mc_encoder T3, 2 labelled | 2 | 2 | 4 | 0 | 0 |
+| (1,2,4) | 10 | mc_encoder T3, 50 labelled | 10 | 10 | 8 | 0 | 0 |
+| (2,2,4) | 12 | mc_encoder T3, 1234 labelled | 69 | 49 | 4 | 0 | 0 |

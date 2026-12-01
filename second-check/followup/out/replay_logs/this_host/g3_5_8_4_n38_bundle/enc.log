@@ -1,0 +1,2 @@
+rc=0 elapsed_sec=0.49
+Wrote <scratch>/g3_5_8_4_n38_bundle/f.cnf: vars=69021, clauses=275598, root=eb, sym=lex_max, rev=True

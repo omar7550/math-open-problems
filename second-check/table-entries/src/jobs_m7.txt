@@ -1,0 +1,2 @@
+g884_47_T2p 47 8 8 4 eb X 3000 mc_encoder_plus.py
+g1194_56_T3p 56 11 9 4 eb XT 3000 mc_encoder_plus.py
