@@ -1,0 +1,632 @@
+[
+ {
+  "g": 5,
+  "set": "n=4, all 4096 labelled graphs",
+  "n": 4,
+  "clauses_by_section": {
+   "excl": 18,
+   "stepdef": 36,
+   "p2_force": 24,
+   "p2a_force": 48,
+   "c3": 12,
+   "c4arc": 12,
+   "c4edge_def": 12,
+   "c4edge_amo": 12,
+   "x_add_p2sym": 6,
+   "x_amo_steps": 36
+  },
+  "residual_horn": true,
+  "graphs": 4096,
+  "without_short_cycle": 1606,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 1606,
+   "drop_c3": 2902,
+   "drop_c4arc": 1696,
+   "drop_c4edge": 1609,
+   "drop_c5": 1606,
+   "add_p2sym": 1410,
+   "amo_steps": 1252
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 1296,
+   "drop_c4arc": 90,
+   "drop_c4edge": 3,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 196,
+   "amo_steps": 354
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 0.9,
+  "pass": true
+ },
+ {
+  "g": 5,
+  "set": "n=5, all graphs with at most 5 used pairs",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 81922,
+  "without_short_cycle": 46657,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 46657,
+   "drop_c3": 73087,
+   "drop_c4arc": 52507,
+   "drop_c4edge": 46852,
+   "drop_c5": 46657,
+   "add_p2sym": 35840,
+   "amo_steps": 39457
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 26430,
+   "drop_c4arc": 5850,
+   "drop_c4edge": 195,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 10817,
+   "amo_steps": 7200
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 14.5,
+  "pass": true
+ },
+ {
+  "g": 5,
+  "set": "n=5, all 2916 graphs that are one 5-cycle with each pair an edge or an arc",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 2916,
+  "without_short_cycle": 2916,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 2916,
+   "drop_c3": 2916,
+   "drop_c4arc": 2916,
+   "drop_c4edge": 2916,
+   "drop_c5": 2916,
+   "add_p2sym": 1824,
+   "amo_steps": 2916
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 1092,
+   "amo_steps": 0
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 1.1,
+  "pass": true
+ },
+ {
+  "g": 5,
+  "set": "n=5, random, 6 to 10 used pairs",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 40000,
+  "without_short_cycle": 1341,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 1341,
+   "drop_c3": 5763,
+   "drop_c4arc": 2014,
+   "drop_c4edge": 1383,
+   "drop_c5": 1341,
+   "add_p2sym": 900,
+   "amo_steps": 319
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 4422,
+   "drop_c4arc": 673,
+   "drop_c4edge": 42,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 441,
+   "amo_steps": 1022
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 7.4,
+  "pass": true
+ },
+ {
+  "g": 5,
+  "set": "n=6, random, 4 to 9 used pairs",
+  "n": 6,
+  "clauses_by_section": {
+   "excl": 45,
+   "stepdef": 90,
+   "p2_force": 120,
+   "p2a_force": 240,
+   "c3": 30,
+   "c4arc": 30,
+   "c4edge_def": 60,
+   "c4edge_amo": 120,
+   "x_add_p2sym": 15,
+   "x_amo_steps": 300
+  },
+  "residual_horn": true,
+  "graphs": 40000,
+  "without_short_cycle": 13380,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 13380,
+   "drop_c3": 22588,
+   "drop_c4arc": 15869,
+   "drop_c4edge": 13643,
+   "drop_c5": 13380,
+   "add_p2sym": 6272,
+   "amo_steps": 11389
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 9208,
+   "drop_c4arc": 2489,
+   "drop_c4edge": 263,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 7108,
+   "amo_steps": 1991
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 16.3,
+  "pass": true
+ },
+ {
+  "g": 5,
+  "set": "n=7, random, 5 to 10 used pairs",
+  "n": 7,
+  "clauses_by_section": {
+   "excl": 63,
+   "stepdef": 126,
+   "p2_force": 210,
+   "p2a_force": 420,
+   "c3": 42,
+   "c4arc": 42,
+   "c4edge_def": 105,
+   "c4edge_amo": 231,
+   "x_add_p2sym": 21,
+   "x_amo_steps": 630
+  },
+  "residual_horn": true,
+  "graphs": 20000,
+  "without_short_cycle": 6329,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 6329,
+   "drop_c3": 11200,
+   "drop_c4arc": 7962,
+   "drop_c4edge": 6499,
+   "drop_c5": 6329,
+   "add_p2sym": 2369,
+   "amo_steps": 5183
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 4871,
+   "drop_c4arc": 1633,
+   "drop_c4edge": 170,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 3960,
+   "amo_steps": 1146
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 17.8,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=4, all 4096 labelled graphs",
+  "n": 4,
+  "clauses_by_section": {
+   "excl": 18,
+   "stepdef": 36,
+   "p2_force": 24,
+   "p2a_force": 48,
+   "c3": 12,
+   "c4arc": 12,
+   "c4edge_def": 12,
+   "c4edge_amo": 12,
+   "c5": 8,
+   "x_add_p2sym": 6,
+   "x_amo_steps": 36
+  },
+  "residual_horn": true,
+  "graphs": 4096,
+  "without_short_cycle": 1606,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 1606,
+   "drop_c3": 2139,
+   "drop_c4arc": 1696,
+   "drop_c4edge": 1609,
+   "drop_c5": 1606,
+   "add_p2sym": 1410,
+   "amo_steps": 1252
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 533,
+   "drop_c4arc": 90,
+   "drop_c4edge": 3,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 196,
+   "amo_steps": 354
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 763,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 0.9,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=5, all graphs with at most 5 used pairs",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "c5": 20,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 81922,
+  "without_short_cycle": 45901,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 45901,
+   "drop_c3": 54914,
+   "drop_c4arc": 51751,
+   "drop_c4edge": 46096,
+   "drop_c5": 46657,
+   "add_p2sym": 35576,
+   "amo_steps": 38701
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 9013,
+   "drop_c4arc": 5850,
+   "drop_c4edge": 195,
+   "drop_c5": 756
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 10325,
+   "amo_steps": 7200
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 17417,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 14.7,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=5, all 2916 graphs that are one 5-cycle with each pair an edge or an arc",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "c5": 20,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 2916,
+  "without_short_cycle": 2160,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 2160,
+   "drop_c3": 2160,
+   "drop_c4arc": 2160,
+   "drop_c4edge": 2160,
+   "drop_c5": 2916,
+   "add_p2sym": 1560,
+   "amo_steps": 2160
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 756
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 600,
+   "amo_steps": 0
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 0,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 1.3,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=5, random, 6 to 10 used pairs",
+  "n": 5,
+  "clauses_by_section": {
+   "excl": 30,
+   "stepdef": 60,
+   "p2_force": 60,
+   "p2a_force": 120,
+   "c3": 20,
+   "c4arc": 20,
+   "c4edge_def": 30,
+   "c4edge_amo": 50,
+   "c5": 20,
+   "x_add_p2sym": 10,
+   "x_amo_steps": 120
+  },
+  "residual_horn": true,
+  "graphs": 40000,
+  "without_short_cycle": 1424,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 1424,
+   "drop_c3": 2203,
+   "drop_c4arc": 1834,
+   "drop_c4edge": 1468,
+   "drop_c5": 1424,
+   "add_p2sym": 961,
+   "amo_steps": 331
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 779,
+   "drop_c4arc": 410,
+   "drop_c4edge": 44,
+   "drop_c5": 0
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 463,
+   "amo_steps": 1093
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 3157,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 8.2,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=6, random, 4 to 9 used pairs",
+  "n": 6,
+  "clauses_by_section": {
+   "excl": 45,
+   "stepdef": 90,
+   "p2_force": 120,
+   "p2a_force": 240,
+   "c3": 30,
+   "c4arc": 30,
+   "c4edge_def": 60,
+   "c4edge_amo": 120,
+   "c5": 40,
+   "x_add_p2sym": 15,
+   "x_amo_steps": 300
+  },
+  "residual_horn": true,
+  "graphs": 40000,
+  "without_short_cycle": 12943,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 12943,
+   "drop_c3": 14395,
+   "drop_c4arc": 15066,
+   "drop_c4edge": 13174,
+   "drop_c5": 13315,
+   "add_p2sym": 6243,
+   "amo_steps": 11024
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 1452,
+   "drop_c4arc": 2123,
+   "drop_c4edge": 231,
+   "drop_c5": 372
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 6700,
+   "amo_steps": 1919
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 7146,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 18.7,
+  "pass": true
+ },
+ {
+  "g": 6,
+  "set": "n=7, random, 5 to 10 used pairs",
+  "n": 7,
+  "clauses_by_section": {
+   "excl": 63,
+   "stepdef": 126,
+   "p2_force": 210,
+   "p2a_force": 420,
+   "c3": 42,
+   "c4arc": 42,
+   "c4edge_def": 105,
+   "c4edge_amo": 231,
+   "c5": 70,
+   "x_add_p2sym": 21,
+   "x_amo_steps": 630
+  },
+  "residual_horn": true,
+  "graphs": 20000,
+  "without_short_cycle": 5823,
+  "mismatch": {
+   "true": 0,
+   "drop_c3": 0,
+   "drop_c4arc": 0,
+   "drop_c4edge": 0,
+   "drop_c5": 0
+  },
+  "accepted": {
+   "true": 5823,
+   "drop_c3": 6479,
+   "drop_c4arc": 7188,
+   "drop_c4edge": 5955,
+   "drop_c5": 6141,
+   "add_p2sym": 2274,
+   "amo_steps": 4794
+  },
+  "mutant_accepts_graph_with_short_cycle": {
+   "drop_c3": 656,
+   "drop_c4arc": 1365,
+   "drop_c4edge": 132,
+   "drop_c5": 318
+  },
+  "strengthened_rejects_graph_without_short_cycle": {
+   "add_p2sym": 3549,
+   "amo_steps": 1029
+  },
+  "drop_c3_rejects_triangle_graph_without_4_or_5_cycle": 3684,
+  "kissat_checked": 300,
+  "kissat_disagree": 0,
+  "first_mismatch": null,
+  "sec": 21.1,
+  "pass": true
+ }
+]

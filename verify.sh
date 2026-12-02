@@ -12,7 +12,7 @@ echo "=== Mixed Cages (Small Cases and Open Table Entries): Verification ==="
 echo "Python: $(python3 --version)"
 echo
 
-echo "[1/7] Checking SHA-256 checksums and recorded encoder hashes..."
+echo "[1/8] Checking SHA-256 checksums and recorded encoder hashes..."
 sha256sum -c --quiet CHECKSUMS.sha256
 NUM_FILES="$(wc -l < CHECKSUMS.sha256)"
 echo "  PASS: all ${NUM_FILES} files match CHECKSUMS.sha256."
@@ -22,10 +22,23 @@ echo "  PASS: second-check/src/mc_encoder.py and mc_graph.py match recorded pre-
 ( cd second-check/table-entries/src && head -n 1 ../out/own_walk_encoder_hash_before_reading_bundle_r1.txt | sha256sum -c --quiet - )
 echo "  PASS: second-check/table-entries/src/mc_encoder_plus.py and mc_encoder_walk.py match recorded SHA-256 hashes."
 cmp -s src/encoder.py table-entries/src/encoder.py
-echo "  PASS: src/encoder.py and table-entries/src/encoder.py are byte-for-byte identical."
+for sdir in continuations/session_3 continuations/session_4 continuations/session_5_part2 continuations/session_5_part3 continuations/session_5_part4 continuations/session_5_part5 continuations/session_5_part6; do
+  cmp -s table-entries/src/encoder.py "$sdir/src/encoder.py"
+  cmp -s table-entries/src/encoder_r1_high_g.py "$sdir/src/encoder_r1_high_g.py"
+  cmp -s table-entries/src/verifier.py "$sdir/src/verifier.py"
+  cmp -s table-entries/src/verify_witness_bruteforce.py "$sdir/src/verify_witness_bruteforce.py"
+  cmp -s table-entries/src/canon.py "$sdir/src/canon.py"
+  cmp -s table-entries/src/cnc.py "$sdir/src/cnc.py"
+  cmp -s second-check/src/mc_encoder.py "$sdir/src/mc_encoder.py"
+  cmp -s second-check/src/mc_graph.py "$sdir/src/mc_graph.py"
+  cmp -s second-check/table-entries/src/mc_encoder_plus.py "$sdir/src/mc_encoder_plus.py"
+  cmp -s second-check/table-entries/src/mc_encoder_walk.py "$sdir/src/mc_encoder_walk.py"
+  cmp -s followup/src/mc_encoder_p2.py "$sdir/src/mc_encoder_p2.py"
+done
+echo "  PASS: all 11 baseline encoder/verifier files are byte-for-byte identical across root/table-entries/second-check/followup and all 7 continuation sessions."
 echo
 
-echo "[2/7] Verifying all 6 + 58 + 5 single-graph certificates and both 24-graph files with all three verifiers..."
+echo "[2/8] Verifying all 6 + 58 + 5 + 7 single-graph certificates and both 24-graph files with all three verifiers..."
 python3 -B src/verify_all_certs.py
 python3 -B table-entries/src/verify_all_certs.py --root-dir table-entries --ref-encoder src/encoder.py
 python3 -B - <<'PY'
@@ -97,9 +110,45 @@ for f in followup/certs/*.json; do
   cmp -s "$f" "$TMPDIR_WORK/fu_certs/$(basename "$f")"
 done
 echo "  PASS: the 5 follow-up graphs were rebuilt, verified by both primary verifiers, and are byte-for-byte equal to followup/certs/."
+python3 -B - <<'PY'
+import json, subprocess, sys
+from pathlib import Path
+
+sys.path.insert(0, "table-entries/src")
+sys.path.insert(0, "second-check/src")
+from verifier import verify_mixed_graph
+import mc_graph as mg
+
+cont_certs = [
+    ("continuations/session_3/certs/cayley_2_7_4_n28.json", 2, 7, 4, 28),
+    ("continuations/session_3/certs/witness_Mzg_1_3_8_n28.json", 1, 3, 8, 28),
+    ("continuations/session_3/certs/witness_Mzg_1_5_6_n30.json", 1, 5, 6, 30),
+    ("continuations/session_3/certs/witness_adg3_5_8_4_n40.json", 5, 8, 4, 40),
+    ("continuations/session_3/certs/witness_jj25_6_7_4_n40.json", 6, 7, 4, 40),
+    ("continuations/session_4/certs/witness_jj25_5_7_4_n38.json", 5, 7, 4, 38),
+    ("continuations/session_5_part6/certs/witness_4_6_4_n32.json", 4, 6, 4, 32),
+]
+for rel, r, z, g, n in cont_certs:
+    G = json.loads(Path(rel).read_text(encoding="utf-8"))
+    assert (G["n"], G["r"], G["z"], G["g"]) == (n, r, z, g), f"Metadata mismatch in {rel}"
+    res1 = verify_mixed_graph(n, G["edges"], G["arcs"], r=r, z=z, g=g, exact_girth=True)
+    assert res1["girth"] == g, f"verifier.py failed on {rel}"
+    subprocess.run(
+        [sys.executable, "-B", "table-entries/src/verify_witness_bruteforce.py", rel,
+         "--r", str(r), "--z", str(z), "--g", str(g)],
+        check=True, stdout=subprocess.DEVNULL,
+    )
+    ok3, msg3 = mg.check(G, r, z, g)
+    assert ok3, f"mc_graph.py failed on {rel}: {msg3}"
+
+w32 = Path("continuations/session_5_part6/certs/witness_4_6_4_n32.json").read_bytes()
+for p in ("session_5_part3", "session_5_part4", "session_5_part5"):
+    assert Path(f"continuations/{p}/certs/witness_4_6_4_n32.json").read_bytes() == w32
+print("  PASS: all 7 continuation witness graphs (including (5,7,4) n=38 and (4,6,4) n=32) verified by all three verifiers (and (4,6,4) n=32 byte-identical across Parts 3-6).")
+PY
 echo
 
-echo "[3/7] Regenerating the Z_24 circulant and 25-vertex (2,3,5)-graph, checking girth-5 proof ingredients and initial manifest..."
+echo "[3/8] Regenerating the Z_24 circulant and 25-vertex (2,3,5)-graph, checking girth-5 proof ingredients and initial manifest..."
 python3 -B src/construct_24_circulant.py --out "$TMPDIR_WORK/c24.json"
 python3 -B src/verifier.py "$TMPDIR_WORK/c24.json" --r 2 --z 3 --g 5
 python3 -B src/verify_witness_bruteforce.py "$TMPDIR_WORK/c24.json" --r 2 --z 3 --g 5
@@ -177,7 +226,7 @@ print(f"  PASS: certs/proof_manifest.json matches all 44 logs in out/ ({unsat_co
 PY
 echo
 
-echo "[4/7] Checking table-entries proof manifests, follow-up results file, and regenerating 8 + 4 sample CNFs (no solver)..."
+echo "[4/8] Checking table-entries proof manifests, follow-up results file, and regenerating 8 + 4 sample CNFs (no solver)..."
 python3 -B - "$TMPDIR_WORK" <<'PY'
 import hashlib, json, sys
 from pathlib import Path
@@ -339,7 +388,198 @@ print("  PASS: regenerated CNFs for 4/4 sampled follow-up runs ((11,6,4) n=44 an
 PY
 echo
 
-echo "[5/7] Checking circulant families (Theorem 4.1 for m=1..6; Theorem 4.2 for 10 pairs (g,z))..."
+echo "[5/8] Checking continuation sessions (closed Boolean partitions, DRAT logs, and 10 regenerated CNFs; no solver)..."
+python3 -B - "$TMPDIR_WORK" <<'PY'
+import hashlib, json, subprocess, sys
+from fractions import Fraction
+from itertools import combinations
+from pathlib import Path
+
+td = Path(sys.argv[1])
+sys.path.insert(0, "table-entries/src")
+from encoder import MixedCageEncoder
+
+DRAT_COMMIT = "2e3b2dc0ecf938addbd779d42877b6ed69d9a985"
+
+def sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with p.open("rb") as f:
+        for ch in iter(lambda: f.read(1 << 20), b""):
+            h.update(ch)
+    return h.hexdigest()
+
+def exact_partition(cubes):
+    sets = []
+    for c in cubes:
+        assert len(c) > 0, "Empty cube"
+        seen = set()
+        for lit in c:
+            assert isinstance(lit, int) and lit != 0
+            v = abs(lit)
+            assert v not in seen, f"Duplicate/contradictory variable {v} in cube {c}"
+            seen.add(v)
+        sets.append(frozenset(c))
+    for left, right in combinations(sets, 2):
+        if not any(-lit in right for lit in left):
+            return False
+    return sum((Fraction(1, 1 << len(c)) for c in sets), Fraction()) == 1
+
+def check_refinement(parent_cubes, child_cubes):
+    assert exact_partition(parent_cubes) and exact_partition(child_cubes)
+    p_sets = [frozenset(c) for c in parent_cubes]
+    by_parent = {i: [] for i in range(len(p_sets))}
+    for ch in child_cubes:
+        cs = frozenset(ch)
+        owners = [i for i, ps in enumerate(p_sets) if ps.issubset(cs)]
+        assert len(owners) == 1, f"Child cube {ch} matches {len(owners)} parents"
+        by_parent[owners[0]].append(cs - p_sets[owners[0]])
+    for i, extras in by_parent.items():
+        if extras == [frozenset()]:
+            continue
+        assert exact_partition([list(e) for e in extras]), f"Refinement of parent {i} is not exact"
+
+def load_jsonl(path: Path):
+    return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+
+def verify_drat_row(session_dir: Path, rec: dict):
+    assert rec["result"] == "UNSAT" and rec["solver_rc"] == 20
+    assert rec["drat_verified"] is True and rec["drat_verdict"] == "VERIFIED"
+    assert rec["drat_verdict_lines"] == ["s VERIFIED"]
+    assert rec["drat_formula_matches"] is True and rec["drat_proof_bytes_match"] is True
+    assert rec["drat_trim_commit"] == DRAT_COMMIT
+    if "drat_rc" in rec:
+        assert rec["drat_rc"] == 0
+    dlog = (session_dir / "out" / "jobs" / rec["tag"] / "drat.log").read_text(encoding="utf-8")
+    assert dlog.count("s VERIFIED") == 1, f"Expected unique s VERIFIED in {session_dir}/out/jobs/{rec['tag']}/drat.log"
+
+s3 = Path("continuations/session_3")
+s4 = Path("continuations/session_4")
+s5p2 = Path("continuations/session_5_part2")
+s5p5 = Path("continuations/session_5_part5")
+s5p6 = Path("continuations/session_5_part6")
+
+r3 = load_jsonl(s3 / "out/results.jsonl")
+r4 = load_jsonl(s4 / "out/results.jsonl")
+r5p2 = load_jsonl(s5p2 / "out/results.jsonl")
+r5p5 = load_jsonl(s5p5 / "out/results.jsonl")
+r5p6 = load_jsonl(s5p6 / "out/results.jsonl")
+
+assert len(r3) == 89 and len(r4) == 78 and len(r5p2) == 44 and len(r5p5) == 253 and len(r5p6) == 169
+by3 = {x["tag"]: x for x in r3}
+by4 = {x["tag"]: x for x in r4}
+by5p2 = {x["tag"]: x for x in r5p2}
+
+# 5a. Check standalone closed claims against on-disk drat.log
+for sdir, rec in [
+    (s3, by3["h1_5_8_4_n38_audit"]),
+    (s3, by3["h2_4_6_4_n30_bundle"]),
+    (s4, by4["j7_4_6_4_n30_second_replay"]),
+    (s4, by4["j8_8_9_4_n50_primary_run"]),
+    (s5p2, by5p2["p3_4_1_5_n32_primary_run"]),
+]:
+    verify_drat_row(sdir, rec)
+
+# J1: 4 first orders in session_3 + 16 remaining orders in session_4
+j1_s3 = [x for x in r3 if x["goal"] == "H4"]
+j1_s4 = [x for x in r4 if x["goal"] == "J1"]
+assert len(j1_s3) == 4 and len(j1_s4) == 16
+for x in j1_s3:
+    verify_drat_row(s3, x)
+for x in j1_s4:
+    verify_drat_row(s4, x)
+
+# 5b. Exact Boolean partitions & 100% leaf coverage for all 4 closed CnC covers
+# (i) (3,7,4) n=30 primary: 16 cubes in session_3
+p_374_p = json.loads((s3 / "out/h2_3_7_4_n30_bundle_cnc_meta.json").read_text(encoding="utf-8"))
+assert len(p_374_p["cubes"]) == 16 and exact_partition(p_374_p["cubes"])
+s3_374_verified = {frozenset(x["cube"]): x for x in r3 if x["tag"].startswith("h2_3_7_4_n30_bundle_cnc_") and x["result"] == "UNSAT"}
+assert len(s3_374_verified) == 16
+for c in p_374_p["cubes"]:
+    verify_drat_row(s3, s3_374_verified[frozenset(c)])
+
+# (ii) (3,7,4) n=30 second: 7 cubes replayed in session_4
+p_374_s = json.loads((s4 / "out/j5_3_7_4_n30_audit7_cnc_meta.json").read_text(encoding="utf-8"))
+assert len(p_374_s["cubes"]) == 7 and exact_partition(p_374_s["cubes"])
+s4_374_verified = {frozenset(x["cube"]): x for x in r4 if x["goal"] == "J5" and x["result"] == "UNSAT"}
+assert len(s4_374_verified) == 7
+for c in p_374_s["cubes"]:
+    verify_drat_row(s4, s4_374_verified[frozenset(c)])
+
+# (iii) (5,7,4) n=36 primary: 22 cubes across session_3 (18) + session_4 (4)
+p_574_p = json.loads((s4 / "out/j2_5_7_4_n36_primary_cnc_meta.json").read_text(encoding="utf-8"))
+assert len(p_574_p["cubes"]) == 22 and exact_partition(p_574_p["cubes"])
+m_574 = {}
+for sdir, rows in [(s3, r3), (s4, r4)]:
+    for x in rows:
+        if x["instance"] == {"r": 5, "z": 7, "g": 4, "n": 36} and x["encoder_file"] == "encoder.py" and x["result"] == "UNSAT" and x.get("drat_verified"):
+            m_574[frozenset(x["cube"])] = (sdir, x)
+for c in p_574_p["cubes"]:
+    sdir, rec = m_574[frozenset(c)]
+    verify_drat_row(sdir, rec)
+
+# (iv) (4,1,5) n=32 second (mc_encoder_p2.py T3+): 124 cubes across session_5_part5 (43) + session_5_part6 (81) + 6 refinements
+p2b_names = [
+    "p2b_4_1_5_n32_second_cnc_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined1_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined2_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined3_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined4_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined5_meta.json",
+    "p2b_4_1_5_n32_second_cnc_refined6_meta.json",
+]
+p2b_metas = [json.loads((s5p6 / "out" / nm).read_text(encoding="utf-8")) for nm in p2b_names]
+assert [len(m["cubes"]) for m in p2b_metas] == [16, 28, 37, 55, 94, 106, 124]
+for a, b in zip(p2b_metas, p2b_metas[1:]):
+    check_refinement(a["cubes"], b["cubes"])
+m_p2b = {}
+for sdir, rows in [(s5p5, r5p5), (s5p6, r5p6)]:
+    for x in rows:
+        if x["goal"] == "P2B" and x["result"] == "UNSAT" and x.get("drat_verified"):
+            m_p2b[frozenset(x["cube"])] = (sdir, x)
+p2b_bytes = 0
+for c in p2b_metas[-1]["cubes"]:
+    sdir, rec = m_p2b[frozenset(c)]
+    verify_drat_row(sdir, rec)
+    p2b_bytes += rec["proof_bytes"]
+assert p2b_bytes == 10_840_157_536, f"Unexpected P2B proof bytes: {p2b_bytes}"
+print("  PASS: all 4 closed continuation CnC partitions (16, 7, 22, and 124 cubes + 6-step refinement chain) proved exact disjoint tautologies with 100% DRAT-verified leaf coverage, and all standalone closed claims verified against on-disk drat.log.")
+
+# 5c. Regenerate 10 representative continuation CNFs (no solver) and match exact 64-hex SHA-256
+reg_prim = [
+    ("c3_374_30_p", 3, 7, 4, 30, p_374_p["base_cnf_sha256"]),
+    ("c3_464_30_p", 4, 6, 4, 30, by3["h2_4_6_4_n30_bundle"]["cnf_sha256"]),
+    ("c4_574_36_p", 5, 7, 4, 36, p_574_p["base_cnf_sha256"]),
+    ("c4_894_50_p", 8, 9, 4, 50, by4["j8_8_9_4_n50_primary_run"]["cnf_sha256"]),
+    ("c5_415_32_p", 4, 1, 5, 32, by5p2["p3_4_1_5_n32_primary_run"]["cnf_sha256"]),
+]
+for name, r, z, g, n, expected in reg_prim:
+    out_cnf = td / f"{name}.cnf"
+    enc = MixedCageEncoder(n=n, r=r, z=z, g=g, root_mode="eb", sym_break="lex_max", use_reversal=True, card_method="tot")
+    enc.cnf.write_dimacs(out_cnf)
+    got = sha256_file(out_cnf)
+    assert got == expected, f"CNF SHA-256 mismatch on {name}: {got} != {expected}"
+
+reg_sec = [
+    ("c3_584_38_s", "second-check/table-entries/src/mc_encoder_plus.py", 5, 8, 4, 38, by3["h1_5_8_4_n38_audit"]["cnf_sha256"]),
+    ("c3_374_30_s", "second-check/table-entries/src/mc_encoder_plus.py", 3, 7, 4, 30, p_374_s["base_cnf_sha256"]),
+    ("c4_464_30_s", "second-check/table-entries/src/mc_encoder_plus.py", 4, 6, 4, 30, by4["j7_4_6_4_n30_second_replay"]["cnf_sha256"]),
+    ("c4_346_44_p2", "continuations/session_5_part6/src/mc_encoder_p2.py", 3, 4, 6, 44, by4["j1_3_4_6_n44_third"]["cnf_sha256"]),
+    ("c5_415_32_p2", "continuations/session_5_part6/src/mc_encoder_p2.py", 4, 1, 5, 32, p2b_metas[-1]["base_cnf_sha256"]),
+]
+for name, script, r, z, g, n, expected in reg_sec:
+    out_cnf = td / f"{name}.cnf"
+    subprocess.run(
+        [sys.executable, "-B", script, "--n", str(n), "--r", str(r), "--z", str(z), "--g", str(g),
+         "--root", "eb", "--lex", "XT", "--out", str(out_cnf), "--map", str(td / f"{name}.map.json")],
+        check=True, stdout=subprocess.DEVNULL,
+    )
+    got = sha256_file(out_cnf)
+    assert got == expected, f"CNF SHA-256 mismatch on {name}: {got} != {expected}"
+print("  PASS: regenerated 10/10 representative continuation CNFs (primary encoder.py, mc_encoder_plus.py, mc_encoder_p2.py); all 10 SHA-256 hashes match verbatim.")
+PY
+echo
+
+echo "[6/8] Checking circulant families (Theorem 4.1 for m=1..6; Theorem 4.2 for 10 pairs (g,z))..."
 python3 -B - <<'PY'
 import math, sys
 sys.path.insert(0, "table-entries/src")
@@ -388,7 +628,7 @@ print(f"  PASS: Theorem 4.2 verified for {len(pairs)} pairs (g,z) = {pairs} by b
 PY
 echo
 
-echo "[6/7] Checking summary ledger counts (table-entries/out/summary_ledger.json)..."
+echo "[7/8] Checking summary ledger counts (table-entries/out/summary_ledger.json)..."
 python3 -B - <<'PY'
 import collections, json
 from pathlib import Path
@@ -418,7 +658,7 @@ print(f"  PASS: summary_ledger.json consistent (9 categories summing to 233; 34 
 PY
 echo
 
-echo "[7/7] === ALL REQUIRED CHECKS PASSED ==="
+echo "[8/8] === ALL REQUIRED CHECKS PASSED ==="
 echo
 echo "Optional solver/DRAT replay commands (not run here; require kissat 4.0.4, cadical 3.1.0,"
 echo "and drat-trim commit 2e3b2dc0ecf938addbd779d42877b6ed69d9a985 on PATH; proof SHA-256 hashes"

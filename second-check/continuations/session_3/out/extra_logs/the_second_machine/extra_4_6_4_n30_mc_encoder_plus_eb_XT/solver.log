@@ -1,0 +1,100 @@
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c 
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c 
+c Version 4.0.4 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+c Apple clang version 17.0.0 (clang-1700.3.19.1) -W -Wall -O3 -DNDEBUG
+c Tue Dec 1 05:39:18 EST 2026 Darwin the second machine.local 27.2.0 arm64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   <scratch>/extra_4_6_4_n30_mc_encoder_plus_eb_XT/proof.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   <scratch>/extra_4_6_4_n30_mc_encoder_plus_eb_XT/f.cnf
+c
+c parsed 'p cnf 127862 271390' header
+c closing input after reading 4738597 bytes (5 MB)
+c finished parsing after 0.02 seconds
+c
+c ---- [ solving ] -----------------------------------------------------------
+c   (progress table of the solver omitted in this stored excerpt)
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c         587.49   75.31 %  search
+c         299.90   38.44 %  focused
+c         287.60   36.87 %  stable
+c         192.54   24.68 %  simplify
+c         190.33   24.40 %  probe
+c         108.48   13.91 %  sweep
+c          77.98   10.00 %  vivify
+c           5.55    0.71 %  reduce
+c           1.71    0.22 %  substitute
+c           1.46    0.19 %  eliminate
+c           1.28    0.16 %  factor
+c           0.79    0.10 %  walking
+c           0.50    0.06 %  transitive
+c           0.45    0.06 %  subsume
+c           0.22    0.03 %  backbone
+c           0.16    0.02 %  congruence
+c           0.04    0.01 %  preprocess
+c           0.02    0.00 %  parse
+c           0.01    0.00 %  lucky
+c =============================================
+c         780.10  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c chronological:                        10352                0 %  conflicts
+c conflicts:                         12671869            16243.79 per second
+c congruent:                               86                0 %  variables
+c decisions:                         30423846                2.40 per conflict
+c eliminated:                           93045               73 %  variables
+c factored:                              1745                1 %  variables
+c iterations:                             210                0 %  variables
+c propagations:                    6048202366          7753056    per second
+c reductions:                             712            17798    interval
+c reordered:                               48           263997    interval
+c rephased:                                64           197998    interval
+c restarts:                            302261               42    interval
+c strengthened:                         12966                0 %  checks
+c substituted:                           1439                1 %  variables
+c subsumed:                             12838                0 %  checks
+c switched:                                86           147347    interval
+c vivified:                           1051364               26 %  checks
+c walks:                                   21           603422    interval
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 1   used 21989763 clauses 53.51% accumulated 53.51% tier1
+c focused glue 2   used  8235566 clauses 20.04% accumulated 73.55%
+c focused glue 3-4 used  5227225 clauses 12.72% accumulated 86.27%
+c focused glue 5   used  1439416 clauses  3.50% accumulated 89.77%
+c focused glue 6   used  1093794 clauses  2.66% accumulated 92.44% tier2
+c
+c stable glue 3    used  5276872 clauses  8.32% accumulated 56.34% tier1
+c stable glue 4    used  4339609 clauses  6.85% accumulated 63.18%
+c stable glue 5-12 used 15746039 clauses 24.84% accumulated 88.02%
+c stable glue 13   used   947842 clauses  1.50% accumulated 89.52%
+c stable glue 14   used   839662 clauses  1.32% accumulated 90.84% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:     409145966592 bytes     390192 MB
+c process-time:                            13m             780.10 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20

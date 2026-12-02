@@ -1,0 +1,249 @@
+Prior-art searches for the audit of session_3, run 2026-12-01 between 11:05 and 11:30 UTC.
+Statements searched for: n(3,7,4) = 32, n(4,6,4) >= 31, n(5,8,4) = 40 (and mixed cages in general).
+Sections 1, 2 and 4 are the output of one script, 2b and 3 of a second, 5 and 6 of a third (the arXiv and aiXiv
+parts of the first script had a parsing error and were run again).  The lab's own repositories are named as such.
+
+== 1. Authors' result table  http://xamanek.izt.uam.mx/map/sup/mtcages/table.csv
+http=200 bytes=36995 sha256=75c428912158ef6902d87f4b5ff2477ed2a6f3991d3da177a16a465025af768f
+first lines: rzgn; NumSols; ET; Progress | [ 1, 1, 10, 18 ]; 1; 111. ms; 1. | [ 1, 1, 3, 4 ]; 1; 106. ms; 1.
+rows for (3, 7, 4):
+   [ 3, 7, 4, 22 ]; 0; 254. ms; 1.
+   [ 3, 7, 4, 24 ]; 0; 36.2 min; 1.
+   [ 3, 7, 4, 26 ]; 0+; 1.00 h; 6.2166041256466e-05
+rows for (4, 6, 4):
+   [ 4, 6, 4, 22 ]; 0; 278. ms; 1.
+   [ 4, 6, 4, 23 ]; 0; 3.28 s; 1.
+   [ 4, 6, 4, 24 ]; 0; 2.48 min; 1.
+   [ 4, 6, 4, 25 ]; 0+; 1.00 h; 0.1173528595301424
+rows for (5, 8, 4):
+   [ 5, 8, 4, 28 ]; 0; 1.24 s; 1.
+   [ 5, 8, 4, 30 ]; 0; 3.79 min; 1.
+   [ 5, 8, 4, 32 ]; 0+; 1.00 h; 0.009481736553667647
+rows for (5, 7, 4):
+   [ 5, 7, 4, 26 ]; 0; 948. ms; 1.
+   [ 5, 7, 4, 28 ]; 0; 2.47 min; 1.
+   [ 5, 7, 4, 30 ]; 0+; 1.00 h; 0.009518905573280183
+rows for (3, 4, 6):
+   [ 3, 4, 6, 36 ]; 0; 5.04 s; 1.
+   [ 3, 4, 6, 38 ]; 0+; 1.00 h; 0.1621443142361111
+rows for (3, 5, 6):
+   [ 3, 5, 6, 38 ]; 0; 6.57 s; 1.
+   [ 3, 5, 6, 40 ]; 0+; 1.00 h; 0.1418468023717921
+rows for (5, 6, 5):
+   [ 5, 6, 5, 50 ]; 0; 2.21 s; 1.
+   [ 5, 6, 5, 52 ]; 0+; 1.00 h; 0.1299554899461714
+rows for (4, 5, 6):
+   [ 4, 5, 6, 54 ]; 0; 18.0 s; 1.
+   [ 4, 5, 6, 55 ]; 0+; 1.00 h; 0.5071301234375861
+index page http=200 bytes=26126; version strings: ['Version 11. September 1, 2026']
+
+== 2. Zenodo API  https://zenodo.org/api/records?q=<query>&sort=newest&size=25
+QUERY cages AND girth  http=200 total=5
+      2026-11-03 | 10.5281/zenodo.23886386 | Improved cubic graph constructions avoiding power-of-two cycle lengths
+      2026-11-30 | 10.5281/zenodo.24695543 | Six regular graphs of girth 7 below the listed cage upper bounds for degrees 8, 10, 12, 14, 18 and 20 <== LOOK
+      2026-10-14 | 10.5281/zenodo.23384940 | Smallest known lifts of H23 with prescribed girth: certificate graphs and exhaustive search data for "On the G <== LOOK
+      2026-09-10 | 10.5281/zenodo.22697825 | On the Finite Upper Bound f(6) <= 24,600 and Structural Barriers to Counterexamples in the Erdős–Gyárfás Conje
+      2007-07-26 | 10.5281/zenodo.1330409 | Low Complexity Regular LDPC codes for Magnetic Storage Devices
+QUERY "mixed cage"  http=200 total=0
+QUERY "mixed cages"  http=200 total=0
+QUERY "mixed graph" AND cage  http=200 total=0
+QUERY "totally regular mixed"  http=200 total=0
+QUERY "mixed graphs" AND girth AND cage  http=200 total=0
+QUERY "n(3,7,4)"  http=200 total=9
+QUERY "n(4,6,4)"  http=200 total=7
+QUERY "n(5,8,4)"  http=200 total=3
+      2022-11-30 | 10.5061/dryad.rn8pk0pfm | Informing the design of urban green and blue spaces through an understanding of European's usage and preferenc
+      2026-11-25 | 10.5281/zenodo.24539023 | The Influence of Technology and Social Media on Travel Motivation and Confidence among Senior Travelers
+      2015-01-13 | 10.1186/s40555-014-0083-6 | Cladistic reanalysis and historical biogeography of the genus Lycinus Thorell, 1894 (Araneae: Mygalomorphae: N
+QUERY "(3,7,4)" AND cage  http=200 total=2
+      2026-11-24 | 10.5281/zenodo.24487324 | Postmodern Physics of Hamzah Information.(385)
+      2017-11-03 | 10.5281/zenodo.6051122 | Brada incrustata Stop-Bowitz 1948
+QUERY "(4,6,4)" AND cage  http=200 total=2
+      2017-01-16 | 10.5281/zenodo.11149464 | Polychrus auduboni
+      2020-12-23 | 10.5281/zenodo.4570408 | Lepus europaeus Pallas 1778
+QUERY "mixed cage" AND SAT  http=200 total=0
+QUERY cage AND DRAT  http=200 total=0
+QUERY cages AND girth AND arcs  http=200 total=0
+QUERY "2610.14110"  http=200 total=0
+QUERY "De la Cruz" AND "Pizaña" AND cages  http=200 total=0
+QUERY "mixed graph" AND girth  http=200 total=0
+QUERY title:(mixed AND cages)  http=200 total=0
+QUERY title:(mixed AND cage)  http=200 total=0
+QUERY "undirected degree" AND girth AND "out-degree"  http=200 total=0
+QUERY "mixed regular graph" AND girth  http=200 total=0
+QUERY "(r,z,g)-graph"  http=200 total=0
+QUERY "(r,z;g)-graph"  http=200 total=0
+QUERY "n(r,z,g)"  http=200 total=0
+
+== 2b. Zenodo: titles of the records returned for the parameter strings (the engine splits them into numbers)
+QUERY "n(3,7,4)" total=9
+      2026-10-29 | 10.47191/ijmscrs/v6-i10-22 | Effectiveness of Dry Needling In Patellar Tendinopathy and Knee Osteoarthritis: A Systematic Review and Meta-A
+      2024-08-13 | 10.5281/zenodo.16958244 | Fig. 1 in New and confirmed wild bee species (Hymenoptera: Apoidea: Apiformes) for the fauna of Belgium, with 
+      2024-10-24 | 10.5281/zenodo.13987853 | Data for: ACADEMIC RESILIENCE OF STUDENTS TO SCHOOL ENGAGEMENT THROUGH PERCEIVED EMOTIONAL SUPPORT FROM THE IN
+      2024-08-07 | 10.5281/zenodo.13255284 | Entwicklung und Validierung eines Messinstruments zur Erfassung der Schülerkompetenzen im Bereich des wissensc
+      2024-08-05 | 10.30819/5829 | Entwicklung und Validierung eines Messinstruments zur Erfassung der Schülerkompetenzen im Bereich des wissensc
+      2018-01-11 | 10.5281/zenodo.10626555 | Fig. 9 in Late Silurian palynomorphs from the Precordillera of San Juan, Argentina: Diversity, palaeoenvironme
+      2022-03-28 | 10.5281/zenodo.6389995 | 37. Defining ear chondritis: Data from 685 patients with relapsing polychondritis
+      2021-06-26 | 10.47191/ijcsrr/V4-i6-14 | The Relationship between Social Connectedness and Perceived Stress during COVID-19 Lockdown in High School Stu
+      2013-03-26 | 10.5281/zenodo.8222 | A Linear Programming Approach to Food Crops and Livestock Enterprises Planning in Aba Agricultural Zone of Abi
+QUERY "n(4,6,4)" total=7
+      2023-10-15 | 10.1016/j.neuroimage.2023.120313 | Evaluation of novel data-driven metrics of amyloid β deposition for longitudinal PET studies
+      2021-08-18 | 10.5281/zenodo.5358891 | Seroprevalence of Zika in Malaysia
+      2015-01-07 | 10.5061/dryad.g2q42 | Data from: Description and preliminary results from a structured specialist behavioural weight management grou
+      2021-04-05 | 10.5281/zenodo.4662405 | Syrian Migrants in Sweden – A Survey on Experiences of Migration and Integration
+      2004-08-01 | 10.5281/zenodo.3632064 | Estilo de vida dos escolares de Montes Claros, MG
+      2026-08-01 | 10.5281/zenodo.22182142 | USO DE PRESERVATIVO NA PREVENÇÃO DO HIV/SIDA EM NIASSA, 2010-2021: UMA REVISÃO BIBLIOGRÁFICA
+      2025-12-09 | 10.5281/zenodo.17865196 | In Silico Assessment Framework for MERS-CoV Human Adaptation Potential: Structure-Guided Mutagenesis and Bindi
+
+== 3. arXiv API (all fields, newest first; each entry parsed separately)
+QUERY all:"mixed cages" total 9
+    2026-10-09 2610.14110v1 | New mixed cages, bounds and computational results
+    2025-06-24 2506.20003v1 | New upper bounds on the order of mixed cages of girth 6
+    2025-03-21 2503.17152v1 | A Note on Mixed Cages of Girth 5
+    2024-01-26 2401.14768v3 | On Mixed Cages of Girth 6
+    2022-07-13 2207.05904v6 | On Mixed Cages
+    2022-06-14 2206.07153v2 | A Mixed Graph Achieving A Moore-like Bound
+    2020-09-29 2009.13709v1 | Mixed Cages: monotony, connectivity and upper bounds
+    2018-06-26 1806.10101v1 | Different scenarios of dynamic coupling in glassy colloidal mixtures
+    2017-02-23 1702.07255v1 | Mixed Cages
+QUERY all:"mixed cage" total 9
+    2026-10-09 2610.14110v1 | New mixed cages, bounds and computational results
+    2025-06-24 2506.20003v1 | New upper bounds on the order of mixed cages of girth 6
+    2025-03-21 2503.17152v1 | A Note on Mixed Cages of Girth 5
+    2024-01-26 2401.14768v3 | On Mixed Cages of Girth 6
+    2022-07-13 2207.05904v6 | On Mixed Cages
+    2022-06-14 2206.07153v2 | A Mixed Graph Achieving A Moore-like Bound
+    2020-09-29 2009.13709v1 | Mixed Cages: monotony, connectivity and upper bounds
+    2018-06-26 1806.10101v1 | Different scenarios of dynamic coupling in glassy colloidal mixtures
+    2017-02-23 1702.07255v1 | Mixed Cages
+QUERY all:"totally regular mixed" total 0
+QUERY all:"mixed graphs" AND all:girth AND all:cage total 9
+    2026-10-09 2610.14110v1 | New mixed cages, bounds and computational results
+    2025-06-24 2506.20003v1 | New upper bounds on the order of mixed cages of girth 6
+    2025-03-21 2503.17152v1 | A Note on Mixed Cages of Girth 5
+    2024-01-26 2401.14768v3 | On Mixed Cages of Girth 6
+    2022-07-13 2207.05904v6 | On Mixed Cages
+    2022-06-14 2206.07153v2 | A Mixed Graph Achieving A Moore-like Bound
+    2021-08-12 2108.05820v1 | On networks with order close to the Moore bound
+    2020-09-29 2009.13709v1 | Mixed Cages: monotony, connectivity and upper bounds
+    2017-02-23 1702.07255v1 | Mixed Cages
+QUERY all:"mixed cage" AND all:SAT total 0
+QUERY all:"mixed regular graphs" AND all:girth total 1
+    2025-03-21 2503.17152v1 | A Note on Mixed Cages of Girth 5
+QUERY all:"mixed graph" AND all:"girth 4" AND all:regular total 0
+
+== 4. OpenAlex
+source paper: cited_by_count 0 (id https://openalex.org/W7221792206)
+SEARCH "mixed cages" count=328
+    2026-11-17 | https://doi.org/10.26434/chemrxiv.15012331/v1 | Thermodynamic Model of Mixing and Photo-Demixing in MAPb(I,Br)3 from Machine-Learning Molecular Dynamics
+    2026-10-23 | https://doi.org/10.3389/fphar.2026.1957757 | The impact of GLP-1 receptor agonists on chemotherapeutic efficacy: insights from GWAS and experiments
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3 | Novel but stable endosymbionts have contrasting effects on aphid dispersal and plant feeding damage in the cer
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3.sa3 | Reviewer #3 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3.sa1 | Reviewer #1 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3.sa4 | Author response: Novel but stable endosymbionts have contrasting effects on aphid dispersal and plant feeding 
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3.sa0 | eLife Assessment: Novel but stable endosymbionts have contrasting effects on aphid dispersal and plant feeding
+    2026-10-21 | https://doi.org/10.7554/elife.111255.3.sa2 | Reviewer #2 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-15 | https://doi.org/10.1002/syst.70060 | NDI‐Based Chiral Covalent Porphyrin Cages Constructed by Imine Condensation Reaction
+    2026-10-09 | https://doi.org/10.48550/arxiv.2610.14110 | New mixed cages, bounds and computational results
+    2026-10-08 | https://doi.org/10.7554/elife.111255.2.sa2 | Reviewer #2 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-08 | https://doi.org/10.7554/elife.111255.2.sa3 | Reviewer #1 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-08 | https://doi.org/10.7554/elife.111255.2.sa4 | eLife Assessment: Novel but stable endosymbionts have contrasting effects on aphid dispersal and plant feeding
+    2026-10-08 | https://doi.org/10.7554/elife.111255.2.sa1 | Reviewer #3 (Public review): Novel but stable endosymbionts have contrasting effects on aphid dispersal and pl
+    2026-10-08 | https://doi.org/10.7554/elife.111255.2.sa0 | Author response: Novel but stable endosymbionts have contrasting effects on aphid dispersal and plant feeding 
+SEARCH "mixed cage" girth count=20
+    2026-10-09 | https://doi.org/10.48550/arxiv.2610.14110 | New mixed cages, bounds and computational results
+    2026-06-04 | None | Extremal totally regular mixed graphs and partially oriented incidence graphs of projective and biaffine plane
+    2026-06-01 | https://doi.org/10.1007/s40590-026-00893-2 | New upper bounds on the order of mixed cages of girth 6
+    2026-04-24 | https://doi.org/10.48550/arxiv.2604.22395 | On balanced biregular cages
+    2026-01-15 | https://doi.org/10.15476/elte.2025.152 | Edge-girth-regular graphs: constructions, lower bounds and generalizations
+    2026-01-12 | https://doi.org/10.1016/j.dam.2025.12.047 | Weighted cages
+    2025-11-03 | https://doi.org/10.1007/s00026-025-00788-5 | Extremal Totally Regular Mixed Graphs and Partially Oriented Incidence Graphs of Projective and Biaffine Plane
+    2025-09-11 | https://doi.org/10.1016/j.disc.2025.114773 | A note on mixed cages of girth 5
+    2025-06-11 | https://doi.org/10.26493/2590-9770.1737.0f8 | On (r,g,χ)- graphs and cages of regularity r, girth g and chromatic number χ
+    2025-06-09 | https://doi.org/10.26493/2590-9770.1743.19f | A note on girth-diameter cages
+    2025-05-19 | https://doi.org/10.26493/2590-9770.1758.c16 | Totally regular mixed graphs constructed from the CD(n,q) graphs of Lazebnik, Ustimenko and Woldar
+    2025-01-01 | https://doi.org/10.1016/j.procs.2025.10.298 | Constructions of Small Regular Mixed Graphs with Girth 5 and 6
+    2024-01-26 | https://doi.org/10.48550/arxiv.2401.14768 | On Mixed Cages of Girth 6
+    2023-11-30 | https://doi.org/10.46298/dmtcs.11057 | On Mixed Cages
+    2022-08-14 | https://doi.org/10.1007/s00373-022-02535-6 | On Networks with Order Close to the Moore Bound
+SEARCH "totally regular mixed graphs" girth count=11
+    2026-10-29 | https://doi.org/10.5614/ejgta.2026.14.2.12 | Spectral properties of mixed radial Moore graphs
+    2026-10-09 | https://doi.org/10.48550/arxiv.2610.14110 | New mixed cages, bounds and computational results
+    2026-06-04 | None | Extremal totally regular mixed graphs and partially oriented incidence graphs of projective and biaffine plane
+    2026-06-01 | https://doi.org/10.1007/s40590-026-00893-2 | New upper bounds on the order of mixed cages of girth 6
+    2026-04-24 | https://doi.org/10.48550/arxiv.2604.22395 | On balanced biregular cages
+    2026-01-15 | https://doi.org/10.15476/elte.2025.152 | Edge-girth-regular graphs: constructions, lower bounds and generalizations
+    2025-11-03 | https://doi.org/10.1007/s00026-025-00788-5 | Extremal Totally Regular Mixed Graphs and Partially Oriented Incidence Graphs of Projective and Biaffine Plane
+    2025-09-11 | https://doi.org/10.1016/j.disc.2025.114773 | A note on mixed cages of girth 5
+    2025-05-19 | https://doi.org/10.26493/2590-9770.1758.c16 | Totally regular mixed graphs constructed from the CD(n,q) graphs of Lazebnik, Ustimenko and Woldar
+    2022-08-14 | https://doi.org/10.1007/s00373-022-02535-6 | On Networks with Order Close to the Moore Bound
+    2017-01-01 | https://doi.org/10.21954/ou.ro.0000c120 | Diameter, Girth And Other Properties Of Highly Symmetric Graphs
+
+== 5. aiXiv  https://aixiv.online/search?q=<query>  (items: div.paper-item, id and title)
+QUERY 'mixed cage' http=200 results=30
+QUERY 'mixed cages' http=200 results=30
+QUERY 'totally regular mixed graph' http=200 results=30
+QUERY 'mixed graph girth cage' http=200 results=30
+QUERY 'n(3,7,4)' http=200 results=30
+QUERY 'n(4,6,4) mixed cage' http=200 results=30
+QUERY 'mixed cage SAT DRAT' http=200 results=30
+QUERY 'directed cage arcs edges girth' http=200 results=30
+QUERY 'cage girth' http=200 results=30
+QUERY '(r,z,g)-graph' http=200 results=30
+QUERY 'De la Cruz Pizaña mixed cages' http=200 results=30
+QUERY 'regular mixed graph girth 4 lower bound' http=200 results=30
+distinct items seen: 228; with 'cage', 'mixed graph', 'totally regular' or 'girth' in the title: 13
+   aiXiv:2609.00035 | A Spectral Local-to-Global Principle for Spin Systems on Graphs with Girth At Least Five
+   aiXiv:2609.00389 | On high-girth layered graphs of positive Turán density in a hypercube
+   aiXiv:2609.00847 | Improved bounds for the smallest 4-chromatic graph of girth six
+   aiXiv:2609.01190 | Right-angled Artin groups of large girth and finite volume hyperbolic $3$--manifold groups
+   aiXiv:2609.01908 | Optimal girth-dependent bounds for the Bethe approximation of the permanent
+   aiXiv:2609.02029 | Extremal Lin--Lu--Yau Curvature: Graph Density, Girth, and Short Cycles
+   aiXiv:2609.02651 | Asymmetric Homomorphism Thresholds for Graphs of Large Odd Girth
+   aiXiv:2610.00017 | On the solution to the Erdős-Hajnal problem on high-girth high-chromatic subgraphs
+   aiXiv:2610.00027 | Provable Classical and Quantum Local Algorithms for Max-$k$-Cut and Quantum Advantage at Moderate Girth
+   aiXiv:2611.00144 | The C-3PO Framework: Algorithms for $\#\mathrm{BIS}$-Hard Problems on Graphs with Low Threshold Rank or High Girth
+   aiXiv:2611.00723 | The constant Steiner kernel is not optimal at large girth
+   aiXiv:2611.02149 | An improved Moore bound for girths seven and eleven
+   aiXiv:2611.03522 | Least signless Laplacian eigenvalues in graphs of odd girth at least seven
+
+== 6. GitHub (gh api)
+REPOSITORIES 'mixed cages' total=3: the lab's own repository (mixed-cages-small-cases) (Mixed cages: computer-assisted exact values and bounds for o); curtwebb94/capstone-cageStalker (CageStalker is a comprehensive web application designed for ); tdolz/WFCageStudy (Experimental cages were deployed in Shinnecock Bay during th)
+REPOSITORIES 'mixed cage girth' total=0: 
+REPOSITORIES 'totally regular mixed graph' total=0: 
+REPOSITORIES 'mixed cage SAT' total=0: 
+REPOSITORIES 'mtcages' total=0: 
+REPOSITORIES 'mixed cages DRAT' total=0: 
+CODE '"mixed cage"' total=214: FelineStateMachine/puzzletea [2 files, e.g. games/rippleeffect/README.md]; the lab's own repository (mixed-cages-small-cases) [2 files, e.g. paper/note.md]; elder-plinius/V3R1T4S [1 files, e.g. known-unknowns/graphs-games-automata/cage-upper-bo]; molmdl/quickice [20 files, e.g. .planning/phases/48-documentation/48-01-PLAN.md]; joshualparris/DubboEwaste [1 files, e.g. OpenSourceSoftware/data-model.md]; Oichkatzelesfrettschen/rustykeen [1 files, e.g. docs/sgt_desc_format.md]; rainwangphy/aftd-platform [1 files, e.g. lean/AFTD/Kb/Tcs/MixedCageOrder.lean]; not-manmit/ken-ken [1 files, e.g. RULEBOOK.md]; Mitsislav/Grid4D [1 files, e.g. crates/eval/src/evaluated.rs]
+CODE '"mixed cages"' total=88: elder-plinius/V3R1T4S [1 files, e.g. known-unknowns/graphs-games-automata/cage-upper-bo]; d-SEAMS/seams-core [1 files, e.g. src/seams_output.cpp]; the lab's own repository (mixed-cages-small-cases) [5 files, e.g. README.md]; timotheenivalis/RSB-R-Stats-Biology [1 files, e.g. Archive/03.MixedModels/slides.tex]; Oichkatzelesfrettschen/rustykeen [2 files, e.g. docs/tier23_lcv_measurement.md]; rainwangphy/aftd-platform [11 files, e.g. lean/AFTD/Kb/Tcs/MixedCageOrder.lean]; kooshi/hadwiger-nelson [1 files, e.g. data/fs100/x24r/zb/exoo.txt]; DCP-Bench/DCP-Bench-Open [1 files, e.g. dataset/kenken/kenken.json]; mizopl/we-star [1 files, e.g. Evolved_Agent_Wiki/entities/v3r1t4s/graphs-games-a]; Prince29chouhan/Optigo [1 files, e.g. Flask_API/dev_server.py]; elifesciences/elife-article-xml [2 files, e.g. preprints/elife-preprint-111255-v2.xml]; vivekJax/cachexia_analysis [1 files, e.g. cachexia_analysis_tool_9f8930b3.plan.md]; maxitio/sudokukiller [1 files, e.g. solver/puzzle_generator.py]; the lab's own repository (open-problems-lab) [1 files, e.g. artifacts/math/mixed-cage-2-3-5/tr_6f8c0d5fb765/au]
+CODE '"n(3,7,4)"' total=203: SWI-Prolog/contrib-InterProlog [1 files, e.g. com/declarativa/interprolog/examples/SudokuPuzzles]; mcalejo/interprolog [1 files, e.g. src/main/java/com/declarativa/interprolog/examples]; ErgoAI/Studio_fidji [1 files, e.g. interprologForJDK/src/com/declarativa/interprolog/]; msakai/toysolver [1 files, e.g. samples/lp/Sudoku.lp]; the lab's own repository (open-problems-lab) [4 files, e.g. docs/unannounced_findings.md]; sciris/sciris [1 files, e.g. sciris/sc_printing.py]; elymatos/webergoai [2 files, e.g. ergoai/Studio_fidji/interprologForJDK/src/com/decl]; diverse-project/kermeta [1 files, e.g. patternmatching_projects/fr.irisa.triskell.kermeta]; samiar-dev-88/My_classes [1 files, e.g. Python - 102/j10/3.py]; fordkuppp/muic [1 files, e.g. ICCS101/a2/aggregate.py]; Shiliang2333/PotentialForHEA [1 files, e.g. CuTiNiCrCoAlFeMn(2025)/FeMnNiTiCuCrCoAl.meam]; Asia-liu/molecular-dynamics-and-crystal-plasticity [2 files, e.g. MoCoNiVFeAlCr.meam]; nsimeyroneinc/NSITerm [2 files, e.g. docs/Projet/gomoku.md]; ozturkosu/MiniMD_NT [1 files, e.g. err]; LiangJiuyang/Ewald-Splitting-with-Prolates [1 files, e.g. LAMMPS/potentials/MoCoNiVFeAlCr_2nn.meam]; celinehocquette/ijcai25-relational-decomposition [7 files, e.g. train/relational/lists/037/0/bk.pl]; by-student-2017/lammps_education_metal_win [1 files, e.g. potentials/meam/MoCoNiVFeAlCr_HEA/MoCoNiVFeAlCr.me]; thustorage/GCR [1 files, e.g. eval/lammps/potentials/MoCoNiVFeAlCr_2nn.meam]
+CODE '"n(4,6,4)"' total=361: SWI-Prolog/contrib-InterProlog [1 files, e.g. com/declarativa/interprolog/examples/SudokuPuzzles]; mcalejo/interprolog [1 files, e.g. src/main/java/com/declarativa/interprolog/examples]; ErgoAI/Studio_fidji [1 files, e.g. interprologForJDK/src/com/declarativa/interprolog/]; msakai/toysolver [1 files, e.g. samples/lp/Sudoku.lp]; the lab's own repository (open-problems-lab) [4 files, e.g. docs/unannounced_findings.md]; sslab-gatech/branch-shadowing [1 files, e.g. mal-sgx-driver/isgx_util.c]; FLNR-JINR/er [1 files, e.g. macro/be6/be6_sim.C]; elymatos/webergoai [2 files, e.g. ergoai/Studio_fidji/interprologForJDK/src/com/decl]; diverse-project/kermeta [1 files, e.g. patternmatching_projects/fr.irisa.triskell.kermeta]; langcog/seg_compare [1 files, e.g. models/SRN/rnn/rnn_work/laser_training.m]; Shiliang2333/PotentialForHEA [2 files, e.g. AlMoNbTaTiZr(2022)/AlMoNbTaTiZr.parameter]; by-student-2017/lammps_education_metal_win [5 files, e.g. potentials/meam/VCoCrFeMnNi/V-Cantor.txt]; Asia-liu/molecular-dynamics-and-crystal-plasticity [2 files, e.g. MoCoNiVFeAlCr.meam]; ozturkosu/MiniMD_NT [1 files, e.g. err]; LiangJiuyang/Ewald-Splitting-with-Prolates [1 files, e.g. LAMMPS/potentials/MoCoNiVFeAlCr_2nn.meam]; potassco-asp-course/notebooks [1 files, e.g. advanced/systems/difficult-instances/tai50_20_1.lp]; celinehocquette/ijcai25-relational-decomposition [4 files, e.g. train/relational/lists/045/0/bk.pl]
+CODE '"n(5,8,4)"' total=206: the lab's own repository (mixed-cages-small-cases) [3 files, e.g. README.md]; msakai/toysolver [1 files, e.g. samples/lp/Sudoku.lp]; the lab's own repository (open-problems-lab) [11 files, e.g. docs/unannounced_findings.md]; danielmkarlsson/tc [1 files, e.g. old/2017-06-23.tidal]; Shiliang2333/PotentialForHEA [1 files, e.g. CuTiNiCrCoAlFeMn(2025)/FeMnNiTiCuCrCoAl.meam]; ozturkosu/MiniMD_NT [1 files, e.g. err]; celinehocquette/ijcai25-relational-decomposition [12 files, e.g. train/relational/lists/007/0/bk.pl]
+CODE '"totally regular mixed"' total=13: the lab's own repository (mixed-cages-small-cases) [2 files, e.g. README.md]; the lab's own repository (open-problems-lab) [10 files, e.g. table-entries]; AlexenderSokolov/cross-theory-formal-database [1 files, e.g. editable-corpus/sources/199089/source0.tex]
+CODE '"(3,7,4)" mixed cage' total=16: the lab's own repository (open-problems-lab) [13 files, e.g. table-entries]; the lab's own repository (mixed-cages-small-cases) [3 files, e.g. README.md]
+CODE '"(r,z,g)" cage' total=129: the lab's own repository (open-problems-lab) [16 files, e.g. artifacts/math/mixed-cage-2-3-5/tr_6f8c0d5fb765/RE]; the lab's own repository (mixed-cages-small-cases) [9 files, e.g. paper/note.md]; rainwangphy/aftd-platform [2 files, e.g. lean/AFTD/Kb/Tcs/MixedCageOrder.lean]; arkadiraf/OpenScad-Designs [3 files, e.g. art/Tree Vase/Wild Chaotic Tree/Wild_Chaotic_Tree.]
+CODE 'mixed cage girth arcs kissat' total=32: the lab's own repository (open-problems-lab) [20 files, e.g. artifacts/math/mixed-cage-2-3-5/tr_6f8c0d5fb765/RE]; the lab's own repository (mixed-cages-small-cases) [9 files, e.g. paper/note_followup.md]; TRBF/kogaion [1 files, e.g. site/data/ledger.json]
+
+Outside repositories that mention mixed cages, read on 2026-12-01 (GitHub contents API):
+  rainwangphy/aftd-platform, lean/AFTD/Kb/Tcs/MixedCageOrder*.lean and MixedGraph*.lean (12 files): a Lean library whose
+      header cites arXiv:2610.14110, Sec. 2.  It defines mixed_cage_order r z g and proves mixed_cage_order r z 3 = r + 2z + 1
+      (for r, z >= 1) and an upper bound for r = 1 (mixed_cage_order_one_le).  No statement about (3,7,4), (4,6,4), (5,8,4).
+  elder-plinius/V3R1T4S, known-unknowns/graphs-games-automata/cage-upper-bounds.md: a list of record tables for cages; it
+      names 'the mixed-cage table (arXiv 2506.20003)' as a separate table that does not count; no value.
+  TRBF/kogaion, site/data/ledger.json (298,641 bytes): the phrase 'mixed cage' does not occur; no parameter string of the
+      three triples occurs; the code search matched the single words.
+  DCP-Bench/DCP-Bench-Open (a puzzle data set), kooshi/hadwiger-nelson (a text of Exoo's on another problem),
+      FelineStateMachine/puzzletea, molmdl/quickice and others: the words in another sense (judged by path and repository).
+
+Reading of sections 2 and 2b: every quoted phrase returns 0 records; the parameter strings are split into numbers by the
+search engine and return unrelated records (medicine, education, zoology), all listed above and read by title.
+Reading of section 4: the source paper has no citing work.  The search '"mixed cage" girth' returns one item that the earlier
+audits do not name: 'Constructions of Small Regular Mixed Graphs with Girth 5 and 6', doi:10.1016/j.procs.2025.10.298
+(2025).  By its title it concerns upper bounds at girth 5 and 6; it was not read (it cannot bear on girth 4).
+Reading of section 5: the search is a nearest-match search (30 items for any words); 228 distinct items read by title.
+
+Documents read for this audit (SHA-256 of the file read):
+   8e81324e41e06284dd2ef38a5ebb276f1163f36c071a412fc976af8cd2e758af  arXiv:2610.14110v1 LaTeX source mtcagesg4-15.tex (fetched 2026-12-01)
+   75c428912158ef6902d87f4b5ff2477ed2a6f3991d3da177a16a465025af768f  authors' table.csv (fetched 2026-12-01)
+The statements of arXiv:2207.05904, arXiv:2009.13709, the Ann. Comb. paper and the 2025 ADAM paper were taken from the
+excerpts stored by the first two audits (../../table-entries/audit/prior_art/, ../../followup/audit/prior_art/).

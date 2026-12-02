@@ -1,0 +1,73 @@
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c 
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c 
+c Version 4.0.4 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+c gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 -W -Wall -O3 -DNDEBUG
+c Tue Dec 1 05:39:06 EST 2026 Linux this host 7.0.0-44-generic x86_64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   <scratch>/h4_5_6_5_n52_p2/proof.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   <scratch>/h4_5_6_5_n52_p2/f.cnf
+c
+c parsed 'p cnf 821998 2061131' header
+c closing input after reading 39722134 bytes (38 MB)
+c finished parsing after 0.60 seconds
+c
+c ---- [ solving ] -----------------------------------------------------------
+c   (progress table of the solver omitted in this stored excerpt)
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c           0.65   47.31 %  preprocess
+c           0.60   43.56 %  parse
+c           0.53   38.48 %  probe
+c           0.30   21.75 %  congruence
+c           0.13    9.83 %  substitute
+c           0.10    6.98 %  lucky
+c           0.08    6.13 %  sweep
+c           0.03    2.11 %  search
+c           0.03    2.11 %  focused
+c           0.01    0.76 %  backbone
+c           0.00    0.00 %  simplify
+c =============================================
+c           1.37  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c chronological:                           23               48 %  conflicts
+c conflicts:                               48               35.06 per second
+c congruent:                              293                0 %  variables
+c decisions:                             1009               21.02 per conflict
+c iterations:                               7                0 %  variables
+c propagations:                       1991657          1454585    per second
+c substituted:                            293                0 %  variables
+c switched:                                 0                0    interval
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 2 used 4 clauses 57.14% accumulated 57.14% tier1
+c focused glue 3 used 3 clauses 42.86% accumulated 100.00% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:        188477440 bytes        180 MB
+c process-time:                             1s               1.37 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20

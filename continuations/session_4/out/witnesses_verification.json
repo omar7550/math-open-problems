@@ -1,0 +1,56 @@
+[
+  {
+    "instance": {
+      "r": 5,
+      "z": 7,
+      "g": 4,
+      "n": 38
+    },
+    "file": "certs/witness_jj25_5_7_4_n38.json",
+    "sha256": "becba5673cd6e925238e83b1ba9ddd990da590345a3e1ee9112c32a98d74ac43",
+    "num_edges": 95,
+    "num_arcs": 266,
+    "meta": {
+      "construction": "Bipartite mixed (r,z,4)-graph on 2(r+2z) vertices",
+      "source": "T. B. Jajcayova and R. Jajcay, Art Discrete Appl. Math. 8 (2025) #P3.03, Theorem 3.3 (also Theorem 2.2 of arXiv:2610.14110v1)",
+      "formula": "n = 2r + 4z"
+    },
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 38,
+          "num_edges": 95,
+          "num_arcs": 266,
+          "edge_degrees": [
+            5
+          ],
+          "out_degrees": [
+            7
+          ],
+          "in_degrees": [
+            7
+          ],
+          "girth": 4,
+          "witness_cycle": [
+            0,
+            19,
+            1,
+            20
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "stdout": "BRUTEFORCE PASS: witness_jj25_5_7_4_n38.json is a valid (5,7,4)-mixed graph on n=38 vertices (edges=95, arcs=266, no cycles of length 3..3, 4-cycle witness=[0, 19, 1, 20])",
+        "stderr": "",
+        "returncode": 0
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=38, (5,7)-regular, girth 4"
+      },
+      "all_ok": true
+    }
+  }
+]

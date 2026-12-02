@@ -1,0 +1,184 @@
+[
+ {
+  "tag": "h4_3_4_6_n38_p2",
+  "instance": {
+   "r": 3,
+   "z": 4,
+   "g": 6,
+   "n": 38
+  },
+  "tree_size": 36,
+  "excess_vertices": 2,
+  "formula_sha256_equal_record": true,
+  "solver_rc": 20,
+  "drat_verdicts": [
+   "s VERIFIED"
+  ],
+  "proof_sha256_equal_record": true,
+  "core_clauses": 1115,
+  "core_clauses_matched": 1115,
+  "core_by_section": {
+   "excl": 18,
+   "stepdef": 155,
+   "deg": 476,
+   "p2_force": 143,
+   "p2a_force": 21,
+   "c3": 12,
+   "c4arc": 12,
+   "c4edge_def": 11,
+   "c4edge_amo": 168,
+   "c5": 34,
+   "tree": 35,
+   "lex": 30
+  },
+  "formula_by_section": {
+   "excl": 2109,
+   "stepdef": 4218,
+   "deg": 512810,
+   "p2_force": 50616,
+   "p2a_force": 101232,
+   "c3": 1406,
+   "c4arc": 1406,
+   "c4edge_def": 25308,
+   "c4edge_amo": 73112,
+   "c5": 16872,
+   "tree": 35,
+   "lex": 18492
+  }
+ },
+ {
+  "tag": "h4_3_5_6_n40_p2",
+  "instance": {
+   "r": 3,
+   "z": 5,
+   "g": 6,
+   "n": 40
+  },
+  "tree_size": 38,
+  "excess_vertices": 2,
+  "formula_sha256_equal_record": true,
+  "solver_rc": 20,
+  "drat_verdicts": [
+   "s VERIFIED"
+  ],
+  "proof_sha256_equal_record": true,
+  "core_clauses": 1491,
+  "core_clauses_matched": 1491,
+  "core_by_section": {
+   "excl": 14,
+   "stepdef": 171,
+   "deg": 686,
+   "p2_force": 301,
+   "p2a_force": 40,
+   "c3": 15,
+   "c4arc": 28,
+   "c4edge_def": 6,
+   "c4edge_amo": 102,
+   "c5": 71,
+   "tree": 37,
+   "lex": 20
+  },
+  "formula_by_section": {
+   "excl": 2340,
+   "stepdef": 4680,
+   "deg": 600200,
+   "p2_force": 59280,
+   "p2a_force": 118560,
+   "c3": 1560,
+   "c4arc": 1560,
+   "c4edge_def": 29640,
+   "c4edge_amo": 85800,
+   "c5": 19760,
+   "tree": 37,
+   "lex": 20912
+  }
+ },
+ {
+  "tag": "h4_5_6_5_n52_p2",
+  "instance": {
+   "r": 5,
+   "z": 6,
+   "g": 5,
+   "n": 52
+  },
+  "tree_size": 50,
+  "excess_vertices": 2,
+  "formula_sha256_equal_record": true,
+  "solver_rc": 20,
+  "drat_verdicts": [
+   "s VERIFIED"
+  ],
+  "proof_sha256_equal_record": true,
+  "core_clauses": 557,
+  "core_clauses_matched": 557,
+  "core_by_section": {
+   "excl": 24,
+   "stepdef": 102,
+   "deg": 145,
+   "p2a_force": 61,
+   "p2_force": 91,
+   "c3": 12,
+   "c4arc": 33,
+   "tree": 47,
+   "lex": 42
+  },
+  "formula_by_section": {
+   "excl": 3978,
+   "stepdef": 7956,
+   "deg": 1338740,
+   "p2_force": 132600,
+   "p2a_force": 265200,
+   "c3": 2652,
+   "c4arc": 2652,
+   "c4edge_def": 66300,
+   "c4edge_amo": 193596,
+   "tree": 49,
+   "lex": 47408
+  }
+ },
+ {
+  "tag": "h4_4_5_6_n55_p2",
+  "instance": {
+   "r": 4,
+   "z": 5,
+   "g": 6,
+   "n": 55
+  },
+  "tree_size": 54,
+  "excess_vertices": 1,
+  "formula_sha256_equal_record": true,
+  "solver_rc": 20,
+  "drat_verdicts": [
+   "s VERIFIED"
+  ],
+  "proof_sha256_equal_record": true,
+  "core_clauses": 529,
+  "core_clauses_matched": 529,
+  "core_by_section": {
+   "excl": 19,
+   "stepdef": 89,
+   "deg": 154,
+   "p2_force": 123,
+   "p2a_force": 24,
+   "c3": 9,
+   "c4arc": 8,
+   "c5": 20,
+   "tree": 53,
+   "lex": 30
+  },
+  "formula_by_section": {
+   "excl": 4455,
+   "stepdef": 8910,
+   "deg": 1588400,
+   "p2_force": 157410,
+   "p2a_force": 314820,
+   "c3": 2970,
+   "c4arc": 2970,
+   "c4edge_def": 78705,
+   "c4edge_amo": 230175,
+   "c5": 52470,
+   "tree": 53,
+   "lex": 50472
+  }
+ }
+]

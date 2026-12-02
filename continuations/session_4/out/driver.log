@@ -1,0 +1,184 @@
+[2026-12-01T10:44:34Z] Driver started: workers=4, initial_jobs=32, solver=kissat 4.0.4, keep_alive=True, max_wall_sec=23400, pid=3239005
+[2026-12-01T10:44:34Z] START j1_3_4_6_n40_third (J1: (3,4,6) n=40, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.08 1.14 2.18)
+[2026-12-01T10:44:34Z] START j1_4_5_6_n56_third (J1: (4,5,6) n=56, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.08 1.14 2.18)
+[2026-12-01T10:44:34Z] START j1_5_6_5_n54_third (J1: (5,6,5) n=54, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.08 1.14 2.18)
+[2026-12-01T10:44:34Z] START j1_3_5_6_n42_third (J1: (3,5,6) n=42, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.08 1.14 2.18)
+[2026-12-01T10:44:38Z] DONE j1_3_4_6_n40_third: UNSAT wall=0.92s cpu=Nones drat=1.97s drat_rc=0 proof=6.4MB verified=True
+[2026-12-01T10:44:38Z] START j1_3_4_6_n42_third (J1: (3,4,6) n=42, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.40 1.20 2.20)
+[2026-12-01T10:44:39Z] DONE j1_3_5_6_n42_third: UNSAT wall=1.23s cpu=Nones drat=2.33s drat_rc=0 proof=7.5MB verified=True
+[2026-12-01T10:44:39Z] START j1_3_5_6_n44_third (J1: (3,5,6) n=44, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.40 1.20 2.20)
+[2026-12-01T10:44:42Z] DONE j1_5_6_5_n54_third: UNSAT wall=1.87s cpu=Nones drat=3.73s drat_rc=0 proof=10.3MB verified=True
+[2026-12-01T10:44:42Z] START j1_5_6_5_n56_third (J1: (5,6,5) n=56, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.40 1.20 2.20)
+[2026-12-01T10:44:43Z] DONE j1_4_5_6_n56_third: UNSAT wall=1.62s cpu=Nones drat=5.12s drat_rc=0 proof=18.8MB verified=True
+[2026-12-01T10:44:43Z] START j1_4_5_6_n57_third (J1: (4,5,6) n=57, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.68 1.27 2.22)
+[2026-12-01T10:44:51Z] DONE j1_3_5_6_n44_third: UNSAT wall=5.47s cpu=Nones drat=5.37s drat_rc=0 proof=8.6MB verified=True
+[2026-12-01T10:44:51Z] START j1_3_4_6_n44_third (J1: (3,4,6) n=44, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.95 1.33 2.23)
+[2026-12-01T10:44:51Z] DONE j1_3_4_6_n42_third: UNSAT wall=8.18s cpu=Nones drat=3.63s drat_rc=0 proof=7.4MB verified=True
+[2026-12-01T10:44:51Z] START j1_3_5_6_n46_third (J1: (3,5,6) n=46, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.95 1.33 2.23)
+[2026-12-01T10:44:52Z] DONE j1_5_6_5_n56_third: UNSAT wall=3.43s cpu=Nones drat=4.43s drat_rc=0 proof=11.2MB verified=True
+[2026-12-01T10:44:52Z] START j1_5_6_5_n58_third (J1: (5,6,5) n=58, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=1.95 1.33 2.23)
+[2026-12-01T10:44:53Z] DONE j1_4_5_6_n57_third: UNSAT wall=1.72s cpu=Nones drat=5.17s drat_rc=0 proof=19.7MB verified=True
+[2026-12-01T10:44:53Z] START j1_4_5_6_n58_third (J1: (4,5,6) n=58, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=2.19 1.39 2.25)
+[2026-12-01T10:45:04Z] DONE j1_4_5_6_n58_third: UNSAT wall=1.92s cpu=Nones drat=6.47s drat_rc=0 proof=20.2MB verified=True
+[2026-12-01T10:45:05Z] CONTINUE_CNC j2_5_7_4_n36_primary_cnc: 22 total cubes (18 prior verified, 4 queued), base_sha=75e027335934 matched verbatim
+[2026-12-01T10:45:05Z] START j1_5_6_5_n60_third (J1: (5,6,5) n=60, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=2.63 1.51 2.28)
+[2026-12-01T10:45:10Z] DONE j1_5_6_5_n58_third: UNSAT wall=8.94s cpu=Nones drat=6.67s drat_rc=0 proof=12.1MB verified=True
+[2026-12-01T10:45:10Z] START j1_4_5_6_n59_third (J1: (4,5,6) n=59, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=2.82 1.57 2.29)
+[2026-12-01T10:45:22Z] DONE j1_4_5_6_n59_third: UNSAT wall=2.37s cpu=Nones drat=6.87s drat_rc=0 proof=21.0MB verified=True
+[2026-12-01T10:45:22Z] START j2_5_7_4_n36_primary_cnc_c07_s0_t0 (J2: (5,7,4) n=36, encoder.py, Option A (eb, lex_max, reversal, tot) [CnC cube c07_s0_t0, idx 7/22], tl=1800s, load=3.15 1.68 2.32)
+[2026-12-01T10:46:21Z] DONE j1_5_6_5_n60_third: UNSAT wall=54.96s cpu=Nones drat=18.59s drat_rc=0 proof=14.2MB verified=True
+[2026-12-01T10:46:21Z] START j2_5_7_4_n36_primary_cnc_c07_s0_t1 (J2: (5,7,4) n=36, encoder.py, Option A (eb, lex_max, reversal, tot) [CnC cube c07_s0_t1, idx 8/22], tl=1800s, load=4.36 2.30 2.50)
+[2026-12-01T10:47:43Z] DONE j1_3_4_6_n44_third: UNSAT wall=41.48s cpu=Nones drat=129.51s drat_rc=0 proof=37.5MB verified=True
+[2026-12-01T10:47:43Z] START j2_5_7_4_n36_primary_cnc_c07_s0_t2 (J2: (5,7,4) n=36, encoder.py, Option A (eb, lex_max, reversal, tot) [CnC cube c07_s0_t2, idx 9/22], tl=1800s, load=4.95 3.00 2.73)
+[2026-12-01T10:48:05Z] DONE j1_3_5_6_n46_third: UNSAT wall=38.93s cpu=Nones drat=153.82s drat_rc=0 proof=37.2MB verified=True
+[2026-12-01T10:48:05Z] START j2_5_7_4_n36_primary_cnc_c07_s0_t3 (J2: (5,7,4) n=36, encoder.py, Option A (eb, lex_max, reversal, tot) [CnC cube c07_s0_t3, idx 10/22], tl=1800s, load=5.03 3.15 2.78)
+[2026-12-01T10:53:51Z] DONE j2_5_7_4_n36_primary_cnc_c07_s0_t2: UNSAT wall=199.17s cpu=Nones drat=168.6s drat_rc=0 proof=165.6MB verified=True
+[2026-12-01T10:53:51Z] START j1_5_6_5_n62_third (J1: (5,6,5) n=62, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=5.00 4.43 3.49)
+[2026-12-01T10:54:16Z] DONE j2_5_7_4_n36_primary_cnc_c07_s0_t3: UNSAT wall=196.95s cpu=Nones drat=174.13s drat_rc=0 proof=165.0MB verified=True
+[2026-12-01T10:54:16Z] START j1_4_5_6_n60_third (J1: (4,5,6) n=60, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=7200s, load=5.00 4.48 3.53)
+[2026-12-01T10:54:37Z] DONE j1_4_5_6_n60_third: UNSAT wall=6.69s cpu=Nones drat=10.37s drat_rc=0 proof=21.9MB verified=True
+[2026-12-01T10:54:37Z] CONTINUE_CNC j3_1_3_8_n26_second_cnc: 22 total cubes (17 prior verified, 4 queued), base_sha=92c007febc13 matched verbatim
+[2026-12-01T10:54:37Z] START j3_1_3_8_n26_second_cnc_c15_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC cube c15_s0, idx 18/22], tl=1200s, load=5.00 4.51 3.56)
+[2026-12-01T10:56:40Z] DONE j2_5_7_4_n36_primary_cnc_c07_s0_t1: UNSAT wall=316.9s cpu=Nones drat=301.55s drat_rc=0 proof=238.7MB verified=True
+[2026-12-01T10:56:40Z] START j3_1_3_8_n26_second_cnc_c15_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC cube c15_s1, idx 19/22], tl=1200s, load=5.00 4.68 3.75)
+[2026-12-01T11:02:06Z] WAIT_BIG_DRAT j2_5_7_4_n36_primary_cnc_c07_s0_t0 (686.2 MB)
+[2026-12-01T11:05:45Z] DONE j1_5_6_5_n62_third: UNSAT wall=139.05s cpu=Nones drat=571.73s drat_rc=0 proof=111.5MB verified=True
+[2026-12-01T11:05:45Z] START j3_1_3_8_n26_second_cnc_c15_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC cube c15_s2, idx 20/22], tl=1200s, load=5.05 5.02 4.36)
+[2026-12-01T11:07:36Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_c15_s0 (667.7 MB)
+[2026-12-01T11:15:31Z] DONE j2_5_7_4_n36_primary_cnc_c07_s0_t0: UNSAT wall=1002.74s cpu=Nones drat=805.35s drat_rc=0 proof=686.2MB verified=True
+[2026-12-01T11:15:31Z] CNC_COMPLETE j2_5_7_4_n36_primary_cnc: all 22 cubes resolved (sat=False)
+[2026-12-01T11:15:31Z] START j3_1_3_8_n26_second_cnc_c15_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC cube c15_s3, idx 21/22], tl=1200s, load=5.31 5.19 4.76)
+[2026-12-01T11:16:41Z] DONE j3_1_3_8_n26_second_cnc_c15_s1: UNKNOWN wall=1200.02s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T11:16:41Z] START j3_1_3_8_n26_second_cnc_refined_i17_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 17 s0/4], tl=1200s, load=5.09 5.14 4.78)
+[2026-12-01T11:25:45Z] DONE j3_1_3_8_n26_second_cnc_c15_s2: UNKNOWN wall=1200.02s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T11:25:45Z] START j3_1_3_8_n26_second_cnc_refined_i17_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 17 s1/4], tl=1200s, load=9.71 6.43 5.39)
+[2026-12-01T11:30:06Z] DONE j3_1_3_8_n26_second_cnc_c15_s0: UNSAT wall=777.5s cpu=Nones drat=1350.08s drat_rc=0 proof=667.7MB verified=True
+[2026-12-01T11:30:06Z] START j3_1_3_8_n26_second_cnc_refined_i17_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 17 s2/4], tl=1200s, load=8.98 8.14 6.39)
+[2026-12-01T11:34:14Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined_i17_s1 (394.9 MB)
+[2026-12-01T11:35:31Z] DONE j3_1_3_8_n26_second_cnc_refined_i17_s0: UNSAT wall=342.48s cpu=Nones drat=788.01s drat_rc=0 proof=285.1MB verified=True
+[2026-12-01T11:35:31Z] START j3_1_3_8_n26_second_cnc_refined_i17_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 17 s3/4], tl=1200s, load=5.12 6.70 6.35)
+[2026-12-01T11:35:32Z] DONE j3_1_3_8_n26_second_cnc_c15_s3: UNKNOWN wall=1200.04s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T11:35:32Z] START j3_1_3_8_n26_second_cnc_refined2_i22_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 22 s0/4], tl=1200s, load=5.12 6.70 6.35)
+[2026-12-01T11:47:50Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined2_i22_s0 (607.6 MB)
+[2026-12-01T11:50:02Z] DONE j3_1_3_8_n26_second_cnc_refined_i17_s1: UNSAT wall=508.05s cpu=Nones drat=948.63s drat_rc=0 proof=394.9MB verified=True
+[2026-12-01T11:50:02Z] START j3_1_3_8_n26_second_cnc_refined2_i22_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 22 s1/4], tl=1200s, load=5.03 5.15 5.55)
+[2026-12-01T11:50:06Z] DONE j3_1_3_8_n26_second_cnc_refined_i17_s2: UNKNOWN wall=1200.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T11:50:06Z] START j3_1_3_8_n26_second_cnc_refined2_i22_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 22 s2/4], tl=1200s, load=5.03 5.15 5.55)
+[2026-12-01T11:55:32Z] DONE j3_1_3_8_n26_second_cnc_refined_i17_s3: UNKNOWN wall=1200.02s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T11:55:32Z] START j3_1_3_8_n26_second_cnc_refined2_i22_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 22 s3/4], tl=1200s, load=5.02 5.06 5.38)
+[2026-12-01T12:02:59Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined2_i22_s2 (610.2 MB)
+[2026-12-01T12:09:16Z] DONE j3_1_3_8_n26_second_cnc_refined2_i22_s0: UNSAT wall=737.83s cpu=Nones drat=1285.45s drat_rc=0 proof=607.6MB verified=True
+[2026-12-01T12:09:16Z] START j3_1_3_8_n26_second_cnc_refined3_i26_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 26 s0/4], tl=1200s, load=5.01 5.02 5.15)
+[2026-12-01T12:10:03Z] DONE j3_1_3_8_n26_second_cnc_refined2_i22_s1: UNKNOWN wall=1200.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T12:10:03Z] START j3_1_3_8_n26_second_cnc_refined3_i26_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 26 s1/4], tl=1200s, load=5.00 5.02 5.14)
+[2026-12-01T12:15:32Z] DONE j3_1_3_8_n26_second_cnc_refined2_i22_s3: UNKNOWN wall=1200.04s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T12:15:32Z] START j3_1_3_8_n26_second_cnc_refined3_i26_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 26 s2/4], tl=1200s, load=5.04 5.02 5.09)
+[2026-12-01T12:16:23Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined3_i26_s1 (365.0 MB)
+[2026-12-01T12:22:49Z] DONE j3_1_3_8_n26_second_cnc_refined3_i26_s0: UNSAT wall=252.24s cpu=Nones drat=561.21s drat_rc=0 proof=236.0MB verified=True
+[2026-12-01T12:22:49Z] START j3_1_3_8_n26_second_cnc_refined3_i26_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 26 s3/4], tl=1200s, load=5.00 5.04 5.07)
+[2026-12-01T12:23:17Z] DONE j3_1_3_8_n26_second_cnc_refined2_i22_s2: UNSAT wall=772.46s cpu=Nones drat=1217.69s drat_rc=0 proof=610.2MB verified=True
+[2026-12-01T12:23:17Z] START j3_1_3_8_n26_second_cnc_refined3_i27_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 27 s0/4], tl=1200s, load=5.00 5.03 5.07)
+[2026-12-01T12:24:00Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined3_i26_s2 (528.7 MB)
+[2026-12-01T12:29:04Z] DONE j3_1_3_8_n26_second_cnc_refined3_i26_s1: UNSAT wall=380.3s cpu=Nones drat=760.72s drat_rc=0 proof=365.0MB verified=True
+[2026-12-01T12:29:04Z] START j3_1_3_8_n26_second_cnc_refined3_i27_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 27 s1/4], tl=1200s, load=5.02 5.03 5.06)
+[2026-12-01T12:42:22Z] DONE j3_1_3_8_n26_second_cnc_refined3_i26_s2: UNSAT wall=507.56s cpu=Nones drat=1101.65s drat_rc=0 proof=528.7MB verified=True
+[2026-12-01T12:42:22Z] START j3_1_3_8_n26_second_cnc_refined3_i27_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 27 s2/4], tl=1200s, load=5.02 5.01 5.00)
+[2026-12-01T12:42:50Z] DONE j3_1_3_8_n26_second_cnc_refined3_i26_s3: UNKNOWN wall=1200.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T12:42:50Z] START j3_1_3_8_n26_second_cnc_refined3_i27_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 27 s3/4], tl=1200s, load=5.01 5.01 5.00)
+[2026-12-01T12:43:17Z] DONE j3_1_3_8_n26_second_cnc_refined3_i27_s0: UNKNOWN wall=1200.05s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T12:43:17Z] START j3_1_3_8_n26_second_cnc_refined4_i19_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 19 s0/4], tl=1200s, load=5.00 5.00 5.00)
+[2026-12-01T12:49:05Z] DONE j3_1_3_8_n26_second_cnc_refined3_i27_s1: UNKNOWN wall=1200.05s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T12:49:05Z] START j3_1_3_8_n26_second_cnc_refined4_i19_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 19 s1/4], tl=1200s, load=5.00 5.00 5.00)
+[2026-12-01T12:54:49Z] DONE j3_1_3_8_n26_second_cnc_refined4_i19_s0: UNSAT wall=169.45s cpu=Nones drat=522.62s drat_rc=0 proof=177.2MB verified=True
+[2026-12-01T12:54:50Z] CONTINUE_CNC j5_3_7_4_n30_audit7_cnc: 7 total cubes (0 prior verified, 7 queued), base_sha=1b9d84d8e2ef matched verbatim
+[2026-12-01T12:54:50Z] START j5_3_7_4_n30_audit7_cnc_c0_457_1075 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c0_457_1075, idx 0/7], tl=5400s, load=5.10 5.03 5.01)
+[2026-12-01T12:54:50Z] DONE j5_3_7_4_n30_audit7_cnc_c0_457_1075: UNSAT wall=0.06s cpu=0.05s drat=0.37s drat_rc=0 proof=0.2MB verified=True
+[2026-12-01T12:54:50Z] START j5_3_7_4_n30_audit7_cnc_c1_457_m1075 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c1_457_m1075, idx 1/7], tl=5400s, load=5.10 5.03 5.01)
+[2026-12-01T12:54:51Z] DONE j5_3_7_4_n30_audit7_cnc_c1_457_m1075: UNSAT wall=0.07s cpu=0.05s drat=0.32s drat_rc=0 proof=0.2MB verified=True
+[2026-12-01T12:54:51Z] START j5_3_7_4_n30_audit7_cnc_c2_m457_1075 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c2_m457_1075, idx 2/7], tl=5400s, load=5.10 5.03 5.01)
+[2026-12-01T12:59:21Z] DONE j3_1_3_8_n26_second_cnc_refined4_i19_s1: UNSAT wall=137.03s cpu=Nones drat=478.68s drat_rc=0 proof=135.0MB verified=True
+[2026-12-01T12:59:21Z] START j5_3_7_4_n30_audit7_cnc_c3_m457_m1075_77 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c3_m457_m1075_77, idx 3/7], tl=5400s, load=5.00 5.00 5.00)
+[2026-12-01T13:02:23Z] DONE j3_1_3_8_n26_second_cnc_refined3_i27_s2: UNKNOWN wall=1200.05s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T13:02:23Z] START j5_3_7_4_n30_audit7_cnc_c4_m457_m1075_m77_515 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c4_m457_m1075_m77_515, idx 4/7], tl=5400s, load=5.00 5.00 5.00)
+[2026-12-01T13:02:50Z] DONE j3_1_3_8_n26_second_cnc_refined3_i27_s3: UNKNOWN wall=1200.05s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T13:02:50Z] START j5_3_7_4_n30_audit7_cnc_c5_m457_m1075_m77_m515_1076 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c5_m457_m1075_m77_m515_1076, idx 5/7], tl=5400s, load=5.00 5.00 5.00)
+[2026-12-01T13:04:51Z] DONE j5_3_7_4_n30_audit7_cnc_c2_m457_1075: UNSAT wall=263.62s cpu=Nones drat=336.71s drat_rc=0 proof=238.3MB verified=True
+[2026-12-01T13:04:51Z] START j5_3_7_4_n30_audit7_cnc_c6_m457_m1075_m77_m515_m1076 (J5: (3,7,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [CnC cube c6_m457_m1075_m77_m515_m1076, idx 6/7], tl=5400s, load=5.06 5.02 5.00)
+[2026-12-01T13:06:47Z] WAIT_BIG_DRAT j5_3_7_4_n30_audit7_cnc_c3_m457_m1075_77 (352.7 MB)
+[2026-12-01T13:13:24Z] WAIT_BIG_DRAT j5_3_7_4_n30_audit7_cnc_c4_m457_m1075_m77_515 (554.7 MB)
+[2026-12-01T13:14:50Z] DONE j5_3_7_4_n30_audit7_cnc_c3_m457_m1075_77: UNSAT wall=445.67s cpu=Nones drat=483.26s drat_rc=0 proof=352.7MB verified=True
+[2026-12-01T13:14:50Z] START j7_4_6_4_n30_second_replay (J7: (4,6,4) n=30, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [audit replay], tl=5400s, load=5.06 5.02 5.00)
+[2026-12-01T13:24:51Z] DONE j5_3_7_4_n30_audit7_cnc_c4_m457_m1075_m77_515: UNSAT wall=660.97s cpu=Nones drat=686.68s drat_rc=0 proof=554.7MB verified=True
+[2026-12-01T13:24:51Z] START j3_1_3_8_n26_second_cnc_refined4_i19_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 19 s2/4], tl=1200s, load=5.06 5.02 5.00)
+[2026-12-01T13:38:23Z] DONE j3_1_3_8_n26_second_cnc_refined4_i19_s2: UNSAT wall=215.84s cpu=Nones drat=596.41s drat_rc=0 proof=225.8MB verified=True
+[2026-12-01T13:38:23Z] START j3_1_3_8_n26_second_cnc_refined4_i19_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 19 s3/4], tl=1200s, load=5.01 5.02 5.00)
+[2026-12-01T13:41:53Z] WAIT_BIG_DRAT j5_3_7_4_n30_audit7_cnc_c5_m457_m1075_m77_m515_1076 (1768.5 MB)
+[2026-12-01T13:46:09Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined4_i19_s3 (461.7 MB)
+[2026-12-01T13:50:18Z] WAIT_BIG_DRAT j7_4_6_4_n30_second_replay (1565.3 MB)
+[2026-12-01T14:00:29Z] DONE j3_1_3_8_n26_second_cnc_refined4_i19_s3: UNSAT wall=465.15s cpu=Nones drat=859.71s drat_rc=0 proof=461.7MB verified=True
+[2026-12-01T14:00:29Z] START j3_1_3_8_n26_second_cnc_refined4_i20_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 20 s0/4], tl=1200s, load=4.07 4.15 4.52)
+[2026-12-01T14:11:13Z] WAIT_BIG_DRAT j5_3_7_4_n30_audit7_cnc_c6_m457_m1075_m77_m515_m1076 (2796.6 MB)
+[2026-12-01T14:17:45Z] DONE j5_3_7_4_n30_audit7_cnc_c5_m457_m1075_m77_m515_1076: UNSAT wall=2340.66s cpu=Nones drat=2152.5s drat_rc=0 proof=1768.5MB verified=True
+[2026-12-01T14:17:45Z] START j3_1_3_8_n26_second_cnc_refined4_i20_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 20 s1/4], tl=1200s, load=4.04 4.26 4.51)
+[2026-12-01T14:18:41Z] DONE j3_1_3_8_n26_second_cnc_refined4_i20_s0: UNSAT wall=350.06s cpu=Nones drat=742.35s drat_rc=0 proof=295.9MB verified=True
+[2026-12-01T14:18:41Z] START j3_1_3_8_n26_second_cnc_refined4_i20_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 20 s2/4], tl=1200s, load=4.62 4.39 4.54)
+[2026-12-01T14:28:03Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined4_i20_s2 (453.7 MB)
+[2026-12-01T14:36:17Z] DONE j3_1_3_8_n26_second_cnc_refined4_i20_s1: UNSAT wall=345.95s cpu=Nones drat=765.79s drat_rc=0 proof=293.8MB verified=True
+[2026-12-01T14:36:17Z] START j3_1_3_8_n26_second_cnc_refined4_i20_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 20 s3/4], tl=1200s, load=4.00 4.18 4.45)
+[2026-12-01T14:40:21Z] DONE j7_4_6_4_n30_second_replay: UNSAT wall=2126.87s cpu=Nones drat=2392.3s drat_rc=0 proof=1565.3MB verified=True
+[2026-12-01T14:40:21Z] START j3_1_3_8_n26_second_cnc_refined5_i29_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 29 s0/4], tl=1200s, load=4.00 4.07 4.34)
+[2026-12-01T14:55:21Z] DONE j3_1_3_8_n26_second_cnc_refined5_i29_s0: UNSAT wall=247.87s cpu=Nones drat=652.19s drat_rc=0 proof=209.6MB verified=True
+[2026-12-01T14:55:21Z] START j3_1_3_8_n26_second_cnc_refined5_i29_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 29 s1/4], tl=1200s, load=5.03 5.00 4.80)
+[2026-12-01T14:56:18Z] DONE j3_1_3_8_n26_second_cnc_refined4_i20_s3: UNKNOWN wall=1200.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T14:56:18Z] START j3_1_3_8_n26_second_cnc_refined5_i29_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 29 s2/4], tl=1200s, load=12.52 6.94 5.47)
+[2026-12-01T14:59:00Z] DONE j3_1_3_8_n26_second_cnc_refined4_i20_s2: UNSAT wall=561.27s cpu=Nones drat=1119.06s drat_rc=0 proof=453.7MB verified=True
+[2026-12-01T14:59:00Z] START j3_1_3_8_n26_second_cnc_refined5_i29_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 29 s3/4], tl=1200s, load=6.00 6.82 5.70)
+[2026-12-01T15:05:16Z] DONE j3_1_3_8_n26_second_cnc_refined5_i29_s2: UNSAT wall=98.76s cpu=Nones drat=439.58s drat_rc=0 proof=90.5MB verified=True
+[2026-12-01T15:05:16Z] START j3_1_3_8_n26_second_cnc_refined5_i31_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 31 s0/4], tl=1200s, load=5.09 5.57 5.49)
+[2026-12-01T15:09:14Z] DONE j3_1_3_8_n26_second_cnc_refined5_i29_s1: UNSAT wall=241.85s cpu=Nones drat=590.08s drat_rc=0 proof=196.1MB verified=True
+[2026-12-01T15:09:14Z] START j3_1_3_8_n26_second_cnc_refined5_i31_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 31 s1/4], tl=1200s, load=5.07 5.31 5.39)
+[2026-12-01T15:19:00Z] DONE j3_1_3_8_n26_second_cnc_refined5_i29_s3: UNKNOWN wall=1200.07s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T15:19:00Z] START j3_1_3_8_n26_second_cnc_refined5_i31_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 31 s2/4], tl=1200s, load=26.24 14.33 8.76)
+[2026-12-01T15:19:48Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined5_i31_s0 (575.4 MB)
+[2026-12-01T15:25:28Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined5_i31_s1 (642.6 MB)
+[2026-12-01T15:34:12Z] WAIT_BIG_DRAT j3_1_3_8_n26_second_cnc_refined5_i31_s2 (550.0 MB)
+[2026-12-01T15:45:41Z] DONE j3_1_3_8_n26_second_cnc_refined5_i31_s0: UNSAT wall=870.66s cpu=Nones drat=1552.84s drat_rc=0 proof=575.4MB verified=True
+[2026-12-01T15:45:42Z] FRESH_CNC j6_6_7_4_n39_second_cnc3: 64 tautological cubes (pair_4way, queueing 4 cubes) base_sha=45538a5d9d65
+[2026-12-01T15:45:42Z] START j6_6_7_4_n39_second_cnc3_c00 (J6: (6,7,4) n=39, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [3-pair probe] [CnC cube 0/64], tl=300s, load=5.24 9.78 11.55)
+[2026-12-01T15:47:15Z] DONE j5_3_7_4_n30_audit7_cnc_c6_m457_m1075_m77_m515_m1076: UNSAT wall=3979.16s cpu=Nones drat=5369.71s drat_rc=0 proof=2796.6MB verified=True
+[2026-12-01T15:47:15Z] CNC_COMPLETE j5_3_7_4_n30_audit7_cnc: all 7 cubes resolved (sat=False)
+[2026-12-01T15:47:15Z] START j6_6_7_4_n39_second_cnc3_c21 (J6: (6,7,4) n=39, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [3-pair probe] [CnC cube 21/64], tl=300s, load=5.75 8.78 11.03)
+[2026-12-01T15:50:42Z] DONE j6_6_7_4_n39_second_cnc3_c00: UNKNOWN wall=300.06s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T15:50:42Z] START j6_6_7_4_n39_second_cnc3_c42 (J6: (6,7,4) n=39, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [3-pair probe] [CnC cube 42/64], tl=300s, load=5.09 6.90 9.82)
+[2026-12-01T15:52:15Z] DONE j6_6_7_4_n39_second_cnc3_c21: UNKNOWN wall=300.02s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T15:52:15Z] START j6_6_7_4_n39_second_cnc3_c63 (J6: (6,7,4) n=39, mc_encoder_plus.py, T3+ (root=eb, lex=XT) [3-pair probe] [CnC cube 63/64], tl=300s, load=5.09 6.43 9.38)
+[2026-12-01T15:55:43Z] DONE j6_6_7_4_n39_second_cnc3_c42: UNKNOWN wall=300.04s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T15:55:43Z] START j7_4_6_4_n31_primary_run (J7: (4,6,4) n=31, encoder.py, Option A (eb, lex_max, reversal, tot), tl=2400s, load=18.03 10.30 10.14)
+[2026-12-01T15:57:15Z] DONE j6_6_7_4_n39_second_cnc3_c63: UNKNOWN wall=300.04s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T15:57:15Z] START j8_8_9_4_n50_primary_run (J8: (8,9,4) n=50, encoder.py, Option A (eb, lex_max, reversal, tot), tl=1800s, load=20.27 13.21 11.20)
+[2026-12-01T16:12:12Z] DONE j3_1_3_8_n26_second_cnc_refined5_i31_s1: UNSAT wall=973.42s cpu=Nones drat=1590.95s drat_rc=0 proof=642.6MB verified=True
+[2026-12-01T16:12:12Z] START j8_4_9_4_n38_primary_run (J8: (4,9,4) n=38, encoder.py, Option A (eb, lex_max, reversal, tot), tl=1800s, load=23.03 19.77 17.47)
+[2026-12-01T16:14:40Z] DONE j3_1_3_8_n26_second_cnc_refined5_i31_s2: UNSAT wall=910.88s cpu=Nones drat=1645.24s drat_rc=0 proof=550.0MB verified=True
+[2026-12-01T16:14:40Z] START j8_4_1_5_n32_primary_run (J8: (4,1,5) n=32, encoder.py, Option A (eb, lex_max, reversal, tot), tl=1800s, load=12.28 16.94 16.76)
+[2026-12-01T16:15:11Z] DONE j8_8_9_4_n50_primary_run: UNSAT wall=695.29s cpu=Nones drat=378.89s drat_rc=0 proof=283.9MB verified=True
+[2026-12-01T16:15:11Z] ENQUEUE_FOLLOWUP j8_8_9_4_n51_primary_run (prio 8)
+[2026-12-01T16:15:11Z] START j8_1_3_9_n28_primary_run (J8: (1,3,9) n=28, encoder_r1_high_g.py, Option A (r1_high_g, eb, lex_max, reversal, tot), tl=1800s, load=9.73 15.87 16.41)
+[2026-12-01T16:35:44Z] DONE j7_4_6_4_n31_primary_run: UNKNOWN wall=2400.06s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T16:35:44Z] START j8_8_9_4_n51_primary_run (J8: (8,9,4) n=51, encoder.py, Option A (eb, lex_max, reversal, tot), tl=1800s, load=33.90 25.93 23.15)
+[2026-12-01T16:42:13Z] DONE j8_4_9_4_n38_primary_run: UNKNOWN wall=1800.09s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T16:42:13Z] START j3_1_3_8_n26_second_cnc_refined5_i31_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 31 s3/4], tl=1200s, load=11.11 22.70 23.52)
+[2026-12-01T16:44:28Z] WAIT_BIG_DRAT j8_4_1_5_n32_primary_run (1113.3 MB)
+[2026-12-01T16:45:13Z] DONE j8_1_3_9_n28_primary_run: UNKNOWN wall=1800.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T16:45:13Z] START j3_1_3_8_n26_second_cnc_refined6_i41_s0 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 41 s0/4], tl=1200s, load=7.26 15.50 20.56)
+[2026-12-01T17:02:13Z] DONE j3_1_3_8_n26_second_cnc_refined5_i31_s3: UNKNOWN wall=1200.03s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T17:02:13Z] START j3_1_3_8_n26_second_cnc_refined6_i41_s1 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 41 s1/4], tl=1200s, load=26.01 29.46 26.40)
+[2026-12-01T17:05:46Z] DONE j8_8_9_4_n51_primary_run: UNKNOWN wall=1800.05s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T17:05:46Z] START j3_1_3_8_n26_second_cnc_refined6_i41_s2 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 41 s2/4], tl=1200s, load=22.09 23.75 24.58)
+[2026-12-01T17:05:57Z] DONE j3_1_3_8_n26_second_cnc_refined6_i41_s0: UNSAT wall=348.75s cpu=Nones drat=895.61s drat_rc=0 proof=243.1MB verified=True
+[2026-12-01T17:05:57Z] START j3_1_3_8_n26_second_cnc_refined6_i41_s3 (J3: (1,3,8) n=26, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT) [CnC subsplit idx 41 s3/4], tl=1200s, load=22.42 23.75 24.57)
+[2026-12-01T17:14:35Z] WALL_BUDGET_REACHED (23400s), stopping active subprocesses...
+[2026-12-01T17:14:35Z] DONE j3_1_3_8_n26_second_cnc_refined6_i41_s3: UNKNOWN wall=517.15s cpu=Nones drat=0.0s drat_rc=None proof=0.0MB verified=False
+[2026-12-01T17:14:35Z] DONE j3_1_3_8_n26_second_cnc_refined6_i41_s1: UNSAT wall=350.93s cpu=Nones drat=390.18s drat_rc=-15 proof=266.6MB verified=False
+[2026-12-01T17:14:35Z] DONE j3_1_3_8_n26_second_cnc_refined6_i41_s2: UNSAT wall=358.33s cpu=Nones drat=169.83s drat_rc=-15 proof=241.0MB verified=False
+[2026-12-01T17:14:36Z] DONE j8_4_1_5_n32_primary_run: UNSAT wall=1785.73s cpu=Nones drat=1807.22s drat_rc=-15 proof=1113.3MB verified=False
+[2026-12-01T17:14:36Z] Driver finished cleanly.

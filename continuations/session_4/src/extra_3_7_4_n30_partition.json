@@ -1,0 +1,154 @@
+{
+ "instance": {
+  "r": 3,
+  "z": 7,
+  "g": 4,
+  "n": 30
+ },
+ "encoder_file": "mc_encoder_plus.py",
+ "options": {
+  "root": "eb",
+  "lex": "XT"
+ },
+ "base_cnf_sha256": "1b9d84d8e2ef435f8b96d51dd779873d37c5ec2a4b286363a34a50c0c6f4037a",
+ "split_variables": {
+  "457": "A(0,22): arc from spine vertex 0 to vertex 22, the first vertex outside the tree",
+  "1075": "A(22,1): arc from vertex 22 to spine vertex 1",
+  "77": "E{2,22}: edge",
+  "515": "A(2,22): arc",
+  "1076": "A(22,2): arc"
+ },
+ "cubes": [
+  {
+   "cube": [
+    457,
+    1075
+   ],
+   "cnf_sha256": "1c39e4b56b9c94ee8fe13dacc44c34f620a1f300fbae55473d9918b3f6c04fde",
+   "solver_rc": 20,
+   "conflicts": 1,
+   "solve_process_sec": 0.02,
+   "proof_bytes": 197271,
+   "proof_sha256": "5e750cecc0b630e2d34fb4cd3bb25a91c47d82ea598fed8a2312b6b71479e538",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": true
+  },
+  {
+   "cube": [
+    457,
+    -1075
+   ],
+   "cnf_sha256": "f83f3cfecd2ff614708924706143ae185f9ccbc1ad9ad25d58e93a11ca78c620",
+   "solver_rc": 20,
+   "conflicts": 1,
+   "solve_process_sec": 0.02,
+   "proof_bytes": 197271,
+   "proof_sha256": "5e750cecc0b630e2d34fb4cd3bb25a91c47d82ea598fed8a2312b6b71479e538",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": true
+  },
+  {
+   "cube": [
+    -457,
+    1075
+   ],
+   "cnf_sha256": "30d62857239912fd96f4e44b2b7b82cfb32201d8c28f7e35f59aea9051ecf2c1",
+   "solver_rc": 20,
+   "conflicts": 2063385,
+   "solve_process_sec": 109.66,
+   "proof_bytes": 238280922,
+   "proof_sha256": "051f903fae05e903bc4472e8d86a6808ff5fdc2bc66eef6406e895f763a9e01b",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": true
+  },
+  {
+   "cube": [
+    -457,
+    -1075
+   ],
+   "cnf_sha256": "50a0b90b80bb640ea4a4208d8a697db3e07e448083fb9cd6dadeceb45102e248",
+   "solver_rc": -15,
+   "conflicts": 25491593,
+   "solve_process_sec": 1818.82,
+   "proof_bytes": null,
+   "proof_sha256": null,
+   "verified": null,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": false
+  },
+  {
+   "cube": [
+    -457,
+    -1075,
+    77
+   ],
+   "cnf_sha256": "62fadc6b6545e2fa6b977b73a8218cc69fdc79bb92762bcf809663c2ac93d82e",
+   "solver_rc": 20,
+   "conflicts": 2827923,
+   "solve_process_sec": 164.43,
+   "proof_bytes": 352688760,
+   "proof_sha256": "15938b1abc87db82cda83259350625e28796542ad4c48a90b192addbc7bba5e3",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": true
+  },
+  {
+   "cube": [
+    -457,
+    -1075,
+    -77,
+    515
+   ],
+   "cnf_sha256": "e6d48ff30abae0601dca576e053495ea8e2d4bca5f22997c1542e1ae065faa07",
+   "solver_rc": 20,
+   "conflicts": 4327158,
+   "solve_process_sec": 263.94,
+   "proof_bytes": 554742490,
+   "proof_sha256": "cb4ee8eab4577012444b54d0515e7c963ad2097f4c541ef344b1f1dc91476662",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": true
+  },
+  {
+   "cube": [
+    -457,
+    -1075,
+    -77,
+    -515,
+    1076
+   ],
+   "cnf_sha256": "1f934eb6cae990705715971f884c957aade5c50cefb91210d2e278bd70036efd",
+   "solver_rc": 20,
+   "conflicts": 13908997,
+   "solve_process_sec": 900.01,
+   "proof_bytes": 1768531010,
+   "proof_sha256": "87c20bb827754b5b7a12afb7ba17b28fd0a16c21d32273c88835d7d38dffed1f",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": false
+  },
+  {
+   "cube": [
+    -457,
+    -1075,
+    -77,
+    -515,
+    -1076
+   ],
+   "cnf_sha256": "1bad118e1d0416480b9df0820be387d1545746f81b223cbfe20da8b12d54fbc5",
+   "solver_rc": 20,
+   "conflicts": 20836534,
+   "solve_process_sec": 1527.27,
+   "proof_bytes": 2796635984,
+   "proof_sha256": "cfa010c88ca55f0b9d27624d26167c92ef07596d5408afb27f9111a8ef8e1217",
+   "verified": true,
+   "host": "the second machine",
+   "repeated_on_this_host_with_the_same_proof": false
+  }
+ ],
+ "refuted_cubes_form_an_exact_partition": true,
+ "refuted_cubes_cover_every_assignment": true
+}

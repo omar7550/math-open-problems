@@ -1,0 +1,162 @@
+[
+ {
+  "graph": "cayley_2_6_5_n30",
+  "n": 30,
+  "r": 2,
+  "z": 6,
+  "g": 5,
+  "converse": "undecided (time limit 150 s)"
+ },
+ {
+  "graph": "cayley_3_2_5_n40",
+  "n": 40,
+  "r": 3,
+  "z": 2,
+  "g": 5,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_3_2_6_n48",
+  "n": 48,
+  "r": 3,
+  "z": 2,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_3_3_5_n42",
+  "n": 42,
+  "r": 3,
+  "z": 3,
+  "g": 5,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_3_3_6_n54",
+  "n": 54,
+  "r": 3,
+  "z": 3,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_3_7_4_n32",
+  "n": 32,
+  "r": 3,
+  "z": 7,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_4_2_5_n50",
+  "n": 50,
+  "r": 4,
+  "z": 2,
+  "g": 5,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_4_3_5_n60",
+  "n": 60,
+  "r": 4,
+  "z": 3,
+  "g": 5,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "cayley_5_2_5_n66",
+  "n": 66,
+  "r": 5,
+  "z": 2,
+  "g": 5,
+  "converse": "NOT isomorphic to its converse"
+ },
+ {
+  "graph": "ub_3_7_4_n32_jjkp_sec2_cube",
+  "n": 32,
+  "r": 3,
+  "z": 7,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "ub_3_7_4_n32_jjkp_sec2_moebius",
+  "n": 32,
+  "r": 3,
+  "z": 7,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "ub_4_6_4_n32_adg22_k44",
+  "n": 32,
+  "r": 4,
+  "z": 6,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "ub_4_6_4_n32_dp_thm22",
+  "n": 32,
+  "r": 4,
+  "z": 6,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "witness_adg3_5_8_4_n40",
+  "n": 40,
+  "r": 5,
+  "z": 8,
+  "g": 4,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "adg22_cage55_5_6_5_n150",
+  "n": 150,
+  "r": 5,
+  "z": 6,
+  "g": 5,
+  "converse": "NOT isomorphic to its converse"
+ },
+ {
+  "graph": "witness_Mzg_1_5_5_n24",
+  "n": 24,
+  "r": 1,
+  "z": 5,
+  "g": 5,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "adg22_heawood_3_4_6_n84",
+  "n": 84,
+  "r": 3,
+  "z": 4,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "adg22_heawood_3_5_6_n84",
+  "n": 84,
+  "r": 3,
+  "z": 5,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "adg22_pg23_4_5_6_n156",
+  "n": 156,
+  "r": 4,
+  "z": 5,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ },
+ {
+  "graph": "witness_Mzg_1_5_6_n30",
+  "n": 30,
+  "r": 1,
+  "z": 5,
+  "g": 6,
+  "converse": "isomorphic to its converse"
+ }
+]

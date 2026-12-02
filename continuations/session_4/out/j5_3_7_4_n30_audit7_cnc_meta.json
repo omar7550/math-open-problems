@@ -1,0 +1,80 @@
+{
+  "cnc_parent": "j5_3_7_4_n30_audit7_cnc",
+  "source_tag": "extra_3_7_4_n30_partition",
+  "source_audit_partition_file": "extra_3_7_4_n30_partition.json",
+  "source_audit_partition_sha256": "add2a1c349efb1489b46d720cba1751731ab8b76c67deefdce890cc79c55fe29",
+  "instance": {
+    "r": 3,
+    "z": 7,
+    "g": 4,
+    "n": 30
+  },
+  "encoder_family": "second",
+  "encoder_file": "mc_encoder_plus.py",
+  "encoder_sha256": "197d142b43b80ee6531a72d4f6d0716228e5f6f6c11afc67f66dfa53a0c1ca94",
+  "tier_or_options": "T3+ (root=eb, lex=XT)",
+  "base_cnf_sha256": "1b9d84d8e2ef435f8b96d51dd779873d37c5ec2a4b286363a34a50c0c6f4037a",
+  "base_vars": 127862,
+  "base_clauses": 271390,
+  "num_cubes": 7,
+  "tautological_cover_verified": true,
+  "exact_partition_verified": true,
+  "split_variables": {
+    "457": "A(0,22): arc from spine vertex 0 to vertex 22, the first vertex outside the tree",
+    "1075": "A(22,1): arc from vertex 22 to spine vertex 1",
+    "77": "E{2,22}: edge",
+    "515": "A(2,22): arc",
+    "1076": "A(22,2): arc"
+  },
+  "cubes": [
+    [
+      457,
+      1075
+    ],
+    [
+      457,
+      -1075
+    ],
+    [
+      -457,
+      1075
+    ],
+    [
+      -457,
+      -1075,
+      77
+    ],
+    [
+      -457,
+      -1075,
+      -77,
+      515
+    ],
+    [
+      -457,
+      -1075,
+      -77,
+      -515,
+      1076
+    ],
+    [
+      -457,
+      -1075,
+      -77,
+      -515,
+      -1076
+    ]
+  ],
+  "source_partition_file": "j5_audit7_meta.json",
+  "source_partition_sha256": "3578e5174644391e698324f3c12592624f43858c4fc7967a392679b550c4a4bb",
+  "base_cnf_reverified": true,
+  "continued_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}
