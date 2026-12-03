@@ -22,7 +22,7 @@ echo "  PASS: second-check/src/mc_encoder.py and mc_graph.py match recorded pre-
 ( cd second-check/table-entries/src && head -n 1 ../out/own_walk_encoder_hash_before_reading_bundle_r1.txt | sha256sum -c --quiet - )
 echo "  PASS: second-check/table-entries/src/mc_encoder_plus.py and mc_encoder_walk.py match recorded SHA-256 hashes."
 cmp -s src/encoder.py table-entries/src/encoder.py
-for sdir in continuations/session_3 continuations/session_4 continuations/session_5_part2 continuations/session_5_part3 continuations/session_5_part4 continuations/session_5_part5 continuations/session_5_part6; do
+for sdir in continuations/session_3 continuations/session_4 continuations/session_5_part2 continuations/session_5_part3 continuations/session_5_part4 continuations/session_5_part5 continuations/session_5_part6 continuations/session_5_part7 continuations/session_5_part8 continuations/session_5_part9 continuations/session_5_part10 continuations/session_5_part11 continuations/session_5_part12 continuations/session_5_part13; do
   cmp -s table-entries/src/encoder.py "$sdir/src/encoder.py"
   cmp -s table-entries/src/encoder_r1_high_g.py "$sdir/src/encoder_r1_high_g.py"
   cmp -s table-entries/src/verifier.py "$sdir/src/verifier.py"
@@ -35,7 +35,7 @@ for sdir in continuations/session_3 continuations/session_4 continuations/sessio
   cmp -s second-check/table-entries/src/mc_encoder_walk.py "$sdir/src/mc_encoder_walk.py"
   cmp -s followup/src/mc_encoder_p2.py "$sdir/src/mc_encoder_p2.py"
 done
-echo "  PASS: all 11 baseline encoder/verifier files are byte-for-byte identical across root/table-entries/second-check/followup and all 7 continuation sessions."
+echo "  PASS: all 11 baseline encoder/verifier files are byte-for-byte identical across root/table-entries/second-check/followup and all 14 continuation sessions."
 echo
 
 echo "[2/8] Verifying all 6 + 58 + 5 + 7 single-graph certificates and both 24-graph files with all three verifiers..."
@@ -388,7 +388,7 @@ print("  PASS: regenerated CNFs for 4/4 sampled follow-up runs ((11,6,4) n=44 an
 PY
 echo
 
-echo "[5/8] Checking continuation sessions (closed Boolean partitions, DRAT logs, and 10 regenerated CNFs; no solver)..."
+echo "[5/8] Checking continuation sessions (closed Boolean partitions, DRAT logs, and 11 regenerated CNFs; no solver)..."
 python3 -B - "$TMPDIR_WORK" <<'PY'
 import hashlib, json, subprocess, sys
 from fractions import Fraction
@@ -424,8 +424,9 @@ def exact_partition(cubes):
             return False
     return sum((Fraction(1, 1 << len(c)) for c in sets), Fraction()) == 1
 
-def check_refinement(parent_cubes, child_cubes):
-    assert exact_partition(parent_cubes) and exact_partition(child_cubes)
+def check_refinement(parent_cubes, child_cubes, verify_both=True):
+    if verify_both:
+        assert exact_partition(parent_cubes) and exact_partition(child_cubes)
     p_sets = [frozenset(c) for c in parent_cubes]
     by_parent = {i: [] for i in range(len(p_sets))}
     for ch in child_cubes:
@@ -542,9 +543,59 @@ for c in p2b_metas[-1]["cubes"]:
     verify_drat_row(sdir, rec)
     p2b_bytes += rec["proof_bytes"]
 assert p2b_bytes == 10_840_157_536, f"Unexpected P2B proof bytes: {p2b_bytes}"
-print("  PASS: all 4 closed continuation CnC partitions (16, 7, 22, and 124 cubes + 6-step refinement chain) proved exact disjoint tautologies with 100% DRAT-verified leaf coverage, and all standalone closed claims verified against on-disk drat.log.")
 
-# 5c. Regenerate 10 representative continuation CNFs (no solver) and match exact 64-hex SHA-256
+# (v) (1,3,8) n=26 second (mc_encoder_walk.py T3): 1,090 cubes across 10 sessions + 31 refinements
+s5p7 = Path("continuations/session_5_part7")
+s5p8 = Path("continuations/session_5_part8")
+s5p9 = Path("continuations/session_5_part9")
+s5p10 = Path("continuations/session_5_part10")
+s5p11 = Path("continuations/session_5_part11")
+s5p12 = Path("continuations/session_5_part12")
+s5p13 = Path("continuations/session_5_part13")
+p3_sessions = [
+    (s3, r3),
+    (s4, r4),
+    (s5p2, r5p2),
+    (s5p7, load_jsonl(s5p7 / "out/results.jsonl")),
+    (s5p8, load_jsonl(s5p8 / "out/results.jsonl")),
+    (s5p9, load_jsonl(s5p9 / "out/results.jsonl")),
+    (s5p10, load_jsonl(s5p10 / "out/results.jsonl")),
+    (s5p11, load_jsonl(s5p11 / "out/results.jsonl")),
+    (s5p12, load_jsonl(s5p12 / "out/results.jsonl")),
+    (s5p13, load_jsonl(s5p13 / "out/results.jsonl")),
+]
+p3_names = [
+    "h1_1_3_8_n26_audit_cnc_meta.json",
+    "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+    "j3_1_3_8_n26_second_cnc_refined_meta.json",
+] + [f"j3_1_3_8_n26_second_cnc_refined{i}_meta.json" for i in range(2, 31)]
+p3_metas = [json.loads((s5p13 / "out" / nm).read_text(encoding="utf-8")) for nm in p3_names]
+assert len(p3_metas) == 32 and len(p3_metas[0]["cubes"]) == 16 and len(p3_metas[-1]["cubes"]) == 1090
+assert exact_partition(p3_metas[0]["cubes"]), "Base 16-cube P3 partition failed exact_partition"
+for a, b in zip(p3_metas, p3_metas[1:]):
+    check_refinement(a["cubes"], b["cubes"], verify_both=False)
+assert exact_partition(p3_metas[-1]["cubes"]), "Final 1,090-cube P3 partition failed exact_partition"
+m_p3 = {}
+for sdir, rows in p3_sessions:
+    for x in rows:
+        if (
+            x.get("instance") == {"r": 1, "z": 3, "g": 8, "n": 26}
+            and x.get("encoder_file") == "mc_encoder_walk.py"
+            and x.get("result") == "UNSAT"
+            and x.get("drat_verified") is True
+            and x.get("drat_rc", 0) == 0
+            and x.get("cube")
+        ):
+            m_p3[frozenset(x["cube"])] = (sdir, x)
+p3_bytes = 0
+for c in p3_metas[-1]["cubes"]:
+    sdir, rec = m_p3[frozenset(c)]
+    verify_drat_row(sdir, rec)
+    p3_bytes += rec["proof_bytes"]
+assert p3_bytes == 71_561_983_037, f"Unexpected P3 proof bytes: {p3_bytes}"
+print("  PASS: all 5 closed continuation CnC partitions (16, 7, 22, 124 + 6-step chain, and 1,090 + 31-step chain) proved exact disjoint tautologies with 100% DRAT-verified leaf coverage, and all standalone closed claims verified against on-disk drat.log.")
+
+# 5c. Regenerate 11 representative continuation CNFs (no solver) and match exact 64-hex SHA-256
 reg_prim = [
     ("c3_374_30_p", 3, 7, 4, 30, p_374_p["base_cnf_sha256"]),
     ("c3_464_30_p", 4, 6, 4, 30, by3["h2_4_6_4_n30_bundle"]["cnf_sha256"]),
@@ -565,6 +616,7 @@ reg_sec = [
     ("c4_464_30_s", "second-check/table-entries/src/mc_encoder_plus.py", 4, 6, 4, 30, by4["j7_4_6_4_n30_second_replay"]["cnf_sha256"]),
     ("c4_346_44_p2", "continuations/session_5_part6/src/mc_encoder_p2.py", 3, 4, 6, 44, by4["j1_3_4_6_n44_third"]["cnf_sha256"]),
     ("c5_415_32_p2", "continuations/session_5_part6/src/mc_encoder_p2.py", 4, 1, 5, 32, p2b_metas[-1]["base_cnf_sha256"]),
+    ("c5_138_26_w", "second-check/table-entries/src/mc_encoder_walk.py", 1, 3, 8, 26, p3_metas[-1]["base_cnf_sha256"]),
 ]
 for name, script, r, z, g, n, expected in reg_sec:
     out_cnf = td / f"{name}.cnf"
@@ -575,7 +627,7 @@ for name, script, r, z, g, n, expected in reg_sec:
     )
     got = sha256_file(out_cnf)
     assert got == expected, f"CNF SHA-256 mismatch on {name}: {got} != {expected}"
-print("  PASS: regenerated 10/10 representative continuation CNFs (primary encoder.py, mc_encoder_plus.py, mc_encoder_p2.py); all 10 SHA-256 hashes match verbatim.")
+print("  PASS: regenerated 11/11 representative continuation CNFs (primary encoder.py, mc_encoder_plus.py, mc_encoder_p2.py, mc_encoder_walk.py); all 11 SHA-256 hashes match verbatim.")
 PY
 echo
 
