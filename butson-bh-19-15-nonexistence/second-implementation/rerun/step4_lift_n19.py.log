@@ -1,0 +1,29 @@
+Class 1 (11, 8) [row_only   ]: eqs=531, rank=318/342, nullity=24, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=6! Verified 7 exact GF(5) dual certificates!
+Class 1 (11, 8) [row_and_col]: eqs=873, rank=318/342, nullity=24, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=6! Verified 7 exact GF(5) dual certificates!
+Class 2 (11, 8) [row_only   ]: eqs=531, rank=338/342, nullity= 4, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 2 (11, 8) [row_and_col]: eqs=873, rank=338/342, nullity= 4, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 3 (11, 8) [row_only   ]: eqs=531, rank=326/342, nullity=16, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 3 (11, 8) [row_and_col]: eqs=873, rank=326/342, nullity=16, obstructed=True
+   -> KILLED via row_pair (0, 1) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 4 (10, 9) [row_only   ]: eqs=531, rank=330/342, nullity=12, obstructed=True
+   -> KILLED via row_pair (10, 15) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 4 (10, 9) [row_and_col]: eqs=873, rank=330/342, nullity=12, obstructed=True
+   -> KILLED via row_pair (10, 15) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 5 (10, 9) [row_only   ]: eqs=531, rank=330/342, nullity=12, obstructed=True
+   -> KILLED via row_pair (10, 14) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 5 (10, 9) [row_and_col]: eqs=873, rank=330/342, nullity=12, obstructed=True
+   -> KILLED via row_pair (10, 14) (r=0, |I|=13): need >=8 non-zeros, max possible=0! Verified 13 exact GF(5) dual certificates!
+Class 6 (10, 9) [row_only   ]: eqs=531, rank=304/342, nullity=38, obstructed=False
+Class 6 (10, 9) [row_and_col]: eqs=873, rank=304/342, nullity=38, obstructed=False
+
+=== SUMMARY ===
+Total projection classes: 6 | Killed by exact GF(5) Support-8/Support-4 certificates: 5/6
+
+real	0m40.058s
+user	0m39.096s
+sys	0m0.157s

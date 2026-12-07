@@ -1,0 +1,51 @@
+=== STEP 2: EXACT ADMISSIBLE GRAM GRAPHS M FOR BH(19, 15) ===
+
+[A] Forbidden induced subgraphs of M (exact integer Bareiss determinants):
+   FORBIDDEN I_5 (alpha >= 5)               (|V|=5): det =      -331776 < 0  (PSD=False)
+   FORBIDDEN P_4                            (|V|=4): det =        -3429 < 0  (PSD=False)
+   FORBIDDEN C_4                            (|V|=4): det =      -117504 < 0  (PSD=False)
+   FORBIDDEN K_{1,3} (claw)                 (|V|=4): det =       -74304 < 0  (PSD=False)
+   FORBIDDEN J(1,2,2) = K_1 v (K_2 U K_2)   (|V|=5): det =      -123201 < 0  (PSD=False)
+   FORBIDDEN J(3,1,1) = K_3 v (K_1 U K_1)   (|V|=5): det =      -104976 < 0  (PSD=False)
+   FORBIDDEN J(2,2,1) = K_2 v (K_2 U K_1)   (|V|=5): det =      -232551 < 0  (PSD=False)
+   FORBIDDEN J(1,4,1) = K_1 v (K_4 U K_1)   (|V|=6): det =      -518319 < 0  (PSD=False)
+
+[B] Surviving non-clique connected components (|V| <= 5, alpha = 2):
+   ALLOWED   P_3            = ('J', 1, 1, 1) (|V|=3): det =     1584 > 0  (PSD=True, rank=3)
+   ALLOWED   K_4-e          = ('J', 2, 1, 1) (|V|=4): det =     1296 > 0  (PSD=True, rank=4)
+   ALLOWED   Paw            = ('J', 1, 2, 1) (|V|=4): det =     7371 > 0  (PSD=True, rank=4)
+   ALLOWED   K1v(K3+K1)     = ('J', 1, 3, 1) (|V|=5): det =     4374 > 0  (PSD=True, rank=5)
+
+[C] Exhaustive enumeration of 19-vertex unions of allowed components with alpha(M) <= 4:
+   Total candidate graphs M generated: 127
+   Passing exact PSD (24I - 5J + 15M >= 0): 43
+   Passing exact PSD + Eisenstein norm det = x^2 - xy + y^2: 19
+     - Block-diagonal (pure cliques): 19
+     - With >= 1 non-clique component: 0
+
+[D] Complete list of admissible 19-vertex Gram graphs M (up to isomorphism):
+   1. [BD] K_19                             | omega=19 alpha=1 rank=19 | det = 3^36 * 199
+   2. [BD] K_18 + K_1                       | omega=18 alpha=2 rank=19 | det = 3^36 * 349
+   3. [BD] K_17 + K_2                       | omega=17 alpha=2 rank=19 | det = 3^35 * 1447
+   4. [BD] K_15 + K_3 + K_1                 | omega=15 alpha=3 rank=19 | det = 2^2 * 3^36 * 181
+   5. [BD] K_15 + K_2 + K_2                 | omega=15 alpha=3 rank=19 | det = 3^35 * 13^3
+   6. [BD] K_14 + K_5                       | omega=14 alpha=2 rank=19 | det = 3^35 * 2347
+   7. [BD] K_13 + K_6                       | omega=13 alpha=2 rank=19 | det = 3^37 * 283
+   8. [BD] K_12 + K_6 + K_1                 | omega=12 alpha=3 rank=19 | det = 3^36 * 13 * 73
+   9. [BD] K_12 + K_5 + K_2                 | omega=12 alpha=3 rank=19 | det = 3^35 * 7 * 421
+  10. [BD] K_12 + K_4 + K_3                 | omega=12 alpha=3 rank=19 | det = 3^39 * 37
+  11. [BD] K_11 + K_8                       | omega=11 alpha=2 rank=19 | det = 3^35 * 2797
+  12. [BD] K_11 + K_6 + K_2                 | omega=11 alpha=3 rank=19 | det = 3^35 * 19 * 163
+  13. [BD] K_11 + K_5 + K_3                 | omega=11 alpha=3 rank=19 | det = 2^2 * 3^35 * 13 * 61
+  14. [BD] K_10 + K_9                       | omega=10 alpha=2 rank=19 | det = 3^36 * 13 * 73
+  15. [BD] K_10 + K_6 + K_3                 | omega=10 alpha=3 rank=19 | det = 3^36 * 7 * 157
+  16. [BD] K_9 + K_9 + K_1                  | omega= 9 alpha=3 rank=19 | det = 2^10 * 3^36
+  17. [BD] K_9 + K_5 + K_5                  | omega= 9 alpha=3 rank=19 | det = 2^4 * 3^35 * 7 * 31
+  18. [BD] K_8 + K_8 + K_3                  | omega= 8 alpha=3 rank=19 | det = 3^35 * 43 * 79
+  19. [BD] K_8 + K_6 + K_5                  | omega= 8 alpha=3 rank=19 | det = 3^35 * 3547
+
+Completed in 0.18 s.
+
+real	0m0.215s
+user	0m0.190s
+sys	0m0.009s

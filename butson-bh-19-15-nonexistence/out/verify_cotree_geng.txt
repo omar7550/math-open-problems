@@ -1,0 +1,10 @@
+  n=1: connected=    1, (P4,C4,K13)-free= 1, violations=0
+  n=2: connected=    1, (P4,C4,K13)-free= 1, violations=0
+  n=3: connected=    2, (P4,C4,K13)-free= 2, violations=0
+  n=4: connected=    6, (P4,C4,K13)-free= 3, violations=0
+  n=5: connected=   21, (P4,C4,K13)-free= 5, violations=0
+  n=6: connected=  112, (P4,C4,K13)-free= 7, violations=0
+  n=7: connected=  853, (P4,C4,K13)-free=10, violations=0
+  n=8: connected=11117, (P4,C4,K13)-free=13, violations=0
+TOTAL: checked 12113 connected graphs (n=1..8), 42 (P4,C4,K13)-free, 0 violations.
+STATUS: PASS

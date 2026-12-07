@@ -1,0 +1,79 @@
+== 1. the eight forbidden induced subgraphs (claimed determinants in brackets)
+  I5        det =   -331776 [-331776]  psd = False
+  P4        det =     -3429 [-3429]  psd = False
+  C4        det =   -117504 [-117504]  psd = False
+  K13       det =    -74304 [-74304]  psd = False
+  J(1,2,2)  det =   -123201 [-123201]  psd = False
+  J(3,1,1)  det =   -104976 [-104976]  psd = False
+  J(2,2,1)  det =   -232551 [-232551]  psd = False
+  J(1,4,1)  det =   -518319 [-518319]  psd = False
+  all eight non-PSD with the claimed determinants: True
+== 2. brute force: every labelled graph on n <= 6 vertices; then one-vertex extensions to n = 7, 8
+  n=1: 1 labelled graphs, 1 with G PSD, violations of the structure theorem so far: 0
+  n=2: 2 labelled graphs, 2 with G PSD, violations of the structure theorem so far: 0
+  n=3: 8 labelled graphs, 8 with G PSD, violations of the structure theorem so far: 0
+  n=4: 64 labelled graphs, 45 with G PSD, violations of the structure theorem so far: 0
+  n=5: 1024 labelled graphs, 191 with G PSD, violations of the structure theorem so far: 0
+  n=6: 32768 labelled graphs, 697 with G PSD, violations of the structure theorem so far: 0
+  n=6: 13 isomorphism classes with G PSD
+  n=7: 832 one-vertex extensions of PSD graphs tested, 60 PSD, 15 classes kept, violations so far: 0
+  n=8: 1920 one-vertex extensions of PSD graphs tested, 49 PSD, 16 classes kept, violations so far: 0
+  structure theorem violated by some graph on <= 8 vertices: False
+== 3. all 19-vertex candidates
+  component P3: det G = 1584  psd = True
+  component K4-e: det G = 1296  psd = True
+  component paw: det G = 7371  psd = True
+  component J(1,3,1): det G = 4374  psd = True
+  candidates (unions of allowed components, alpha <= 4): 127
+  PSD: 43   of which with a non-clique component: [((16,), ('P3',))]
+  PSD and Eisenstein norm: 19
+    (19,)  det = 29868832424102825079 = 3^36 * 199
+    (18, 1)  det = 52383027718652693229 = 3^36 * 349
+    (17, 2)  det = 72395645758252576029 = 3^35 * 1447
+    (14, 5)  det = 117424036347352312329 = 3^35 * 2347
+    (13, 6)  det = 127430345367152253729 = 3^37 * 283
+    (11, 8)  det = 139938231641902180479 = 3^35 * 2797
+    (10, 9)  det = 142439808896852165829 = 3^36 * 13 * 73
+    (15, 3, 1)  det = 108668515955027363604 = 2^2 * 3^36 * 181
+    (15, 2, 2)  det = 109919304582502356279 = 3^35 * 13^3
+    (12, 6, 1)  det = 142439808896852165829 = 3^36 * 13 * 73
+    (12, 5, 2)  det = 147442963406752136529 = 3^35 * 7 * 421
+    (12, 4, 3)  det = 149944540661702121879 = 3^39 * 37
+    (11, 6, 2)  det = 154947695171602092579 = 3^35 * 19 * 163
+    (11, 5, 3)  det = 158700061054027070604 = 2^2 * 3^35 * 13 * 61
+    (10, 6, 3)  det = 164954004191402033979 = 3^36 * 7 * 157
+    (9, 9, 1)  det = 153696906544127099904 = 2^10 * 3^36
+    (9, 5, 5)  det = 173709524583726982704 = 2^4 * 3^35 * 7 * 31
+    (8, 8, 3)  det = 169957158701302004679 = 3^35 * 43 * 79
+    (8, 6, 5)  det = 177461890466151960729 = 3^35 * 3547
+  PSD but excluded by the norm condition:
+    (16, 3)  det = 3^36 * 599
+    (15, 4)  det = 3^37 * 233
+    (12, 7)  det = 3^36 * 29 * 31
+    (17, 1, 1)  det = 2^6 * 3^35 * 23
+    (16, 2, 1)  det = 3^35 * 1847
+    (14, 4, 1)  det = 3^35 * 2447
+    (14, 3, 2)  det = 3^35 * 11 * 227
+    (13, 5, 1)  det = 2^4 * 3^35 * 167
+    (13, 4, 2)  det = 3^35 * 41 * 67
+    (13, 3, 3)  det = 2^2 * 3^37 * 7 * 11
+    (11, 7, 1)  det = 2^2 * 3^35 * 743
+    (11, 4, 4)  det = 3^35 * 23 * 139
+    (10, 8, 1)  det = 3^35 * 11 * 277
+    (10, 7, 2)  det = 3^35 * 23 * 139
+    (10, 5, 4)  det = 3^35 * 3347
+    (9, 8, 2)  det = 3^35 * 17 * 191
+    (9, 7, 3)  det = 2^2 * 3^36 * 281
+    (9, 6, 4)  det = 3^37 * 383
+    (8, 7, 4)  det = 3^35 * 13 * 269
+    (7, 7, 5)  det = 2^2 * 3^35 * 19 * 47
+    (7, 6, 6)  det = 3^36 * 11 * 109
+    (16, 1, 1, 1)  det = 2^6 * 3^33 * 107
+    (15, 2, 1, 1)  det = 2^5 * 3^34 * 13
+    (16,) ('P3',) det = 2^4 * 3^33 * 353
+  closed-form PSD criterion for clique unions disagrees with elimination in 0 cases (t <= 5 blocks)
+== 4. comparison with out/step2_admissible_M.json
+  bundle: total_candidates = 127  psd_count = 43  admissible_count = 19  component kinds: {'K'}
+  identical lists (block sizes and determinants): True
+  in mine, not in bundle: []
+  in bundle, not in mine: []

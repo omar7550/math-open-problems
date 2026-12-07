@@ -1,0 +1,236 @@
+Built all K_a seeds (a=8..13): K8=103 K9=82 K10=20 K11=10 K12=3 K13=2 K14=0
+
+=== Testing a = 13 (2 seeds, need 6-clique in R_-(S)) ===
+Summary a=13: seeds=2 sum|R|=0 max|R|=0 max_omega=0/6 hits=0 nodes=0 (0.03 s)
+
+=== Testing a = 12 (3 seeds, need 7-clique in R_-(S)) ===
+Summary a=12: seeds=3 sum|R|=183 max|R|=102 max_omega=3/7 hits=0 nodes=5 (0.06 s)
+
+=== Testing a = 11 (10 seeds, need 8-clique in R_-(S)) ===
+   *** HIT on a=11 seed 6: |R|=560 found 7560 cliques of size 8!
+Summary a=11: seeds=10 sum|R|=1520 max|R|=560 max_omega=8/8 hits=7560 nodes=44360 (0.20 s)
+
+=== Testing a = 10 (20 seeds, need 9-clique in R_-(S)) ===
+   *** HIT on a=10 seed 2: |R|=792 found 50400 cliques of size 9!
+Summary a=10: seeds=20 sum|R|=4406 max|R|=868 max_omega=9/9 hits=50400 nodes=321202 (0.51 s)
+
+=== Testing a = 9 (82 seeds, need 10-clique in R_-(S)) ===
+   *** HIT on a=9 seed 30: |R|=1680 found 60480 cliques of size 10!
+   [a=9 seed 30/82] |R|=1680 omega=10 nodes=516241
+   *** HIT on a=9 seed 32: |R|=1680 found 60480 cliques of size 10!
+   [a=9 seed 32/82] |R|=1680 omega=10 nodes=516241
+   [a=9 seed 50/82] |R|=1044 omega=9 nodes=31535
+   [a=9 seed 59/82] |R|=3150 omega=9 nodes=1529928
+   [a=9 seed 60/82] |R|=2121 omega=5 nodes=4814
+   [a=9 seed 61/82] |R|=408 omega=4 nodes=11
+   [a=9 seed 62/82] |R|=408 omega=4 nodes=11
+   [a=9 seed 63/82] |R|=2094 omega=5 nodes=4470
+   [a=9 seed 70/82] |R|=24 omega=4 nodes=4
+   [a=9 seed 73/82] |R|=1176 omega=8 nodes=6036
+   [a=9 seed 74/82] |R|=378 omega=3 nodes=999
+   [a=9 seed 75/82] |R|=378 omega=3 nodes=999
+   [a=9 seed 76/82] |R|=378 omega=3 nodes=999
+   [a=9 seed 77/82] |R|=378 omega=3 nodes=999
+   [a=9 seed 78/82] |R|=378 omega=3 nodes=999
+   [a=9 seed 79/82] |R|=378 omega=3 nodes=995
+   [a=9 seed 80/82] |R|=2100 omega=4 nodes=7728
+Summary a=9: seeds=82 sum|R|=20001 max|R|=3150 max_omega=10/10 hits=120960 nodes=2623313 (6.14 s)
+
+=== Testing a = 8 (103 seeds, need 11-clique in R_-(S)) ===
+   *** HIT on a=8 seed 0: |R|=3696 found 120960 cliques of size 11!
+   [a=8 seed 0/103] |R|=3696 omega=11 nodes=5482268
+   [a=8 seed 1/103] |R|=756 omega=6 nodes=50663
+   *** HIT on a=8 seed 2: |R|=3696 found 120960 cliques of size 11!
+   [a=8 seed 2/103] |R|=3696 omega=11 nodes=5482268
+   [a=8 seed 3/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 4/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 5/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 6/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 7/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 8/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 9/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 10/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 11/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 12/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 13/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 14/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 15/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 16/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 17/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 18/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 19/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 20/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 21/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 22/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 23/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 24/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 25/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 26/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 27/103] |R|=2436 omega=10 nodes=75904
+   [a=8 seed 30/103] |R|=2436 omega=10 nodes=75904
+   [a=8 seed 36/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 37/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 38/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 39/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 40/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 41/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 42/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 43/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 44/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 45/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 46/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 47/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 48/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 49/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 50/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 51/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 52/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 53/103] |R|=756 omega=6 nodes=50663
+   [a=8 seed 56/103] |R|=1296 omega=9 nodes=35852
+   [a=8 seed 57/103] |R|=1296 omega=9 nodes=35852
+   [a=8 seed 60/103] |R|=126 omega=3 nodes=3
+   [a=8 seed 62/103] |R|=588 omega=3 nodes=307
+   [a=8 seed 70/103] |R|=126 omega=3 nodes=3
+   [a=8 seed 73/103] |R|=3906 omega=9 nodes=2332381
+   [a=8 seed 74/103] |R|=2373 omega=5 nodes=5354
+   [a=8 seed 75/103] |R|=510 omega=5 nodes=57
+   [a=8 seed 76/103] |R|=510 omega=5 nodes=57
+   [a=8 seed 77/103] |R|=2241 omega=5 nodes=4618
+   [a=8 seed 79/103] |R|=304 omega=5 nodes=46
+   [a=8 seed 80/103] |R|=183 omega=5 nodes=11
+   [a=8 seed 82/103] |R|=304 omega=5 nodes=46
+   [a=8 seed 90/103] |R|=1484 omega=8 nodes=5937
+   [a=8 seed 91/103] |R|=1484 omega=8 nodes=5937
+   [a=8 seed 92/103] |R|=462 omega=3 nodes=1002
+   [a=8 seed 93/103] |R|=462 omega=3 nodes=1002
+   [a=8 seed 94/103] |R|=462 omega=3 nodes=999
+   [a=8 seed 95/103] |R|=462 omega=3 nodes=999
+   [a=8 seed 96/103] |R|=462 omega=3 nodes=999
+   [a=8 seed 97/103] |R|=462 omega=3 nodes=999
+   [a=8 seed 98/103] |R|=855 omega=6 nodes=571
+   [a=8 seed 100/103] |R|=2184 omega=4 nodes=7996
+Summary a=8: seeds=103 sum|R|=71757 max|R|=3906 max_omega=11/11 hits=241920 nodes=15740364 (27.06 s)
+
+=== TOTAL 19x19 PROJECTIONS FOUND: 420840 ===
+Unique projection classes (up to equiv+conj): 6
+  Class 1: col_profiles_ok=1 blocks=8(x1) 11(x1) | GF(5) rank=318/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000112001022
+    0000000001012010202
+    0000000001102100220
+    0000000020012101200
+    0000000020102110002
+    0000000020110010220
+    0000000021002011020
+    0000000021010100022
+    0000000021100001202
+    2121010012221222111
+    2100201112221222111
+    1210020112221222111
+    1201102012221222111
+    1002011212221222111
+    0112100212221222111
+    0011221012221222111
+    0020112112221222111
+  Class 2: col_profiles_ok=1 blocks=8(x1) 11(x1) | GF(5) rank=338/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000112001022
+    0000000001012010202
+    0000000001102100220
+    0000000020012101200
+    0000000020102110002
+    0000000020110010220
+    0000000021002011020
+    0000000021010100022
+    0000000021100001202
+    2121010012221222111
+    2012101012221222111
+    1200112012221222111
+    1102200112221222111
+    1020021112221222111
+    0110120212221222111
+    0211002112221222111
+    0001211212221222111
+  Class 3: col_profiles_ok=1 blocks=8(x1) 11(x1) | GF(5) rank=326/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000112001022
+    0000000001012010202
+    0000000001102100220
+    0000000020012101200
+    0000000020102110002
+    0000000020110010220
+    0000000021002011020
+    0000000021010100022
+    0000000021100001202
+    2121010012221222111
+    2020101112221222111
+    1201201012221222111
+    1100022112221222111
+    1002110212221222111
+    0112001212221222111
+    0011122012221222111
+    0210210112221222111
+  Class 4: col_profiles_ok=1 blocks=9(x1) 10(x1) | GF(5) rank=330/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000011002122
+    0000000000101020212
+    0000000000120021120
+    0000000000210120102
+    0000000001002021102
+    0000000001010020221
+    0000000001100200122
+    0000000002001120120
+    0211110212222212011
+    1110212012222212011
+    0120121112222212011
+    1111021202222212011
+    2011201112222212011
+    2101111022222212011
+    1021112102222212011
+    1202011112222212011
+    1112100122222212011
+  Class 5: col_profiles_ok=1 blocks=9(x1) 10(x1) | GF(5) rank=330/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000011002122
+    0000000000101020212
+    0000000000120021120
+    0000000000210120102
+    0000000001002021102
+    0000000001010020221
+    0000000001100200122
+    0000000002001120120
+    0211110212222212011
+    1110212012222212011
+    2020111112222212011
+    1201211102222212011
+    2111121002222212011
+    1121001212222212011
+    1011102122222212011
+    1102120112222212011
+    0112011122222212011
+  Class 6: col_profiles_ok=1 blocks=9(x1) 10(x1) | GF(5) rank=304/342 (531 eqs)
+    0000000000000000000
+    0000000000000111222
+    0000000000011002122
+    0000000000101020212
+    0000000000120021120
+    0000000000210120102
+    0000000001002021102
+    0000000001010020221
+    0000000001100200122
+    0000000002001120120
+    0211110212222212011
+    1110212012222212011
+    2121101012222212011
+    2012011112222212011
+    0111221102222212011
+    1101011222222212011
+    1001122112222212011
+    1122110102222212011
+    1210101122222212011
+Total wall time: 409.34 s.

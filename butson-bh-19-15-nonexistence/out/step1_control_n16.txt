@@ -1,0 +1,44 @@
+=== STEP 1 CONTROL: BH(16, 15) (arXiv:2611.24322) ===
+
+[1] Lemma 2.4 admissible (a, b, c) types:
+   (14, 1, 1)  det_factor=19026
+   (11, 4, 1)  det_factor=32526
+   (11, 3, 2)  det_factor=33426
+   (10, 5, 1)  det_factor=35226
+   (10, 4, 2)  det_factor=36576
+   (8, 7, 1)  det_factor=37926
+   (8, 5, 3)  det_factor=41526
+   (7, 7, 2)  det_factor=40626
+   (6, 5, 5)  det_factor=44226
+Total admissible (a,b,c) = 9 (paper Lemma 2.4: 9)
+
+[2] Table 1 seed generation (up to monomial equivalence, without conjugation):
+   Type (1, 0, 0): 1 (paper: 1)
+   Type (2, 0, 0): 1 (paper: 1)
+   Type (3, 0, 0): 6 (paper: 6)
+   Type (4, 0, 0): 10 (paper: 10)
+   Type (5, 0, 0): 10 (paper: 10)
+   Type (6, 0, 0): 13 (paper: 13)
+   Type (7, 0, 0): 7 (paper: 7)
+   Type (8, 0, 0): 3 (paper: 3)
+   Type (9, 0, 0): 0 (paper: 0)
+   Type (6, 1, 0): 24 (paper: 24)
+   Type (6, 1, 1): 18 (paper: 18)
+   Seeds (6, 1, 1) up to conjugation: 10 (paper: 10)
+
+[3] Proposition 2.6 clique completion over the 10 seeds:
+   Seed 1: |R(S)|=24  omega=5  #8-cliques=0
+   Seed 2: |R(S)|= 9  omega=2  #8-cliques=0
+   Seed 3: |R(S)|= 6  omega=1  #8-cliques=0
+   Seed 4: |R(S)|=15  omega=8  #8-cliques=2
+   Seed 5: |R(S)|= 0  omega=0  #8-cliques=0
+   Seed 6: |R(S)|=15  omega=8  #8-cliques=2
+   Seed 7: |R(S)|=15  omega=8  #8-cliques=2
+   Seed 8: |R(S)|=15  omega=8  #8-cliques=2
+   Seed 9: |R(S)|=15  omega=8  #8-cliques=2
+   Seed 10: |R(S)|=21  omega=8  #8-cliques=4
+Total 16x16 projection matrices found = 14 (paper: 14)
+Unique classes (up to equivalence + conjugation) = 1 (paper: 1)
+   Rep 1 block sizes: 1(x1) 7(x1) 8(x1) | GF(5) rank = 240/240 (375 non-trivial eqs; +1 trivial = 376)
+
+Control finished in 0.59 s.

@@ -1,0 +1,39 @@
+== ranks, obstructions and certificates
+class 1: rank 318 (bundle 318) nullity 24; +10 pairs 83, -5 pairs 88; row pairs obstructed by my own row-space test: 100
+   certified pair (0,1) profile (13, 3, 3); 7 dual certificates, all verified: True (sign {'+'}); forced-zero columns in I0 by my own test: 7 of 13; nonzeros possible <= 6 < 8: True
+class 2: rank 338 (bundle 338) nullity 4; +10 pairs 83, -5 pairs 88; row pairs obstructed by my own row-space test: 106
+   certified pair (0,1) profile (13, 3, 3); 13 dual certificates, all verified: True (sign {'+'}); forced-zero columns in I0 by my own test: 13 of 13; nonzeros possible <= 0 < 8: True
+class 3: rank 326 (bundle 326) nullity 16; +10 pairs 83, -5 pairs 88; row pairs obstructed by my own row-space test: 55
+   certified pair (0,1) profile (13, 3, 3); 13 dual certificates, all verified: True (sign {'+'}); forced-zero columns in I0 by my own test: 13 of 13; nonzeros possible <= 0 < 8: True
+class 4: rank 330 (bundle 330) nullity 12; +10 pairs 81, -5 pairs 90; row pairs obstructed by my own row-space test: 9
+   certified pair (10,15) profile (13, 3, 3); 13 dual certificates, all verified: True (sign {'+'}); forced-zero columns in I0 by my own test: 13 of 13; nonzeros possible <= 0 < 8: True
+class 5: rank 330 (bundle 330) nullity 12; +10 pairs 81, -5 pairs 90; row pairs obstructed by my own row-space test: 9
+   certified pair (10,14) profile (13, 3, 3); 13 dual certificates, all verified: True (sign {'+'}); forced-zero columns in I0 by my own test: 13 of 13; nonzeros possible <= 0 < 8: True
+class 6: rank 304 (bundle 304) nullity 38; +10 pairs 81, -5 pairs 90; row pairs obstructed by my own row-space test: 0
+== class 6 reduction
+  rows 0..5 zero on columns 0..8: True
+  pairs among rows 0..5 all of profile (13,3,3): True
+  50 forced-zero certificates verified, and forced by my own null space: True  (count in file: 50 )
+  projection of the solution space on b[1..5][0..8]: dimension 20 ; implied relations: 25
+  25 relation certificates verified: True; rank of the bundle's relations 25, of mine 25, of both together 25 (equal spans: True)
+  vectors of F_5^9 with multiset {0,1,1,2,2,3,3,4,4}: 22680
+  vectors y with y - m*x valid for m = 0..4 (x fixed; all x are equivalent under coordinate permutations): 0
+  planted 4-row test, order [0, 1, 2, 3]: relations per level [0, 4, 9, 9], tuple counts [22680, 39344, 4, 4], solutions 4, all satisfy the relations: True, planted point found: True
+  planted 4-row test, order [2, 0, 3, 1]: relations per level [0, 4, 9, 9], tuple counts [22680, 39312, 8, 4], solutions 4, all satisfy the relations: True, planted point found: True
+  exhaustive search, rows in order [1, 2, 3, 4, 5]: relations per level [3, 3, 3, 7, 9]; valid 1-,2-,3-,4-,5-tuples [648, 12312, 3888, 1296, 0]; solutions 0  [15s]
+  exhaustive search, rows in order [2, 3, 4, 1, 5]: relations per level [3, 3, 7, 3, 9]; valid 1-,2-,3-,4-,5-tuples [648, 12312, 1296, 1296, 0]; solutions 0  [27s]
+  exhaustive search, rows in order [5, 4, 3, 2, 1]: relations per level [3, 3, 3, 7, 9]; valid 1-,2-,3-,4-,5-tuples [648, 12312, 3888, 1296, 0]; solutions 0  [50s]
+  row 1 alone: 3 implied relations, valid vectors: 648
+  row 2 alone: 3 implied relations, valid vectors: 648
+  row 3 alone: 3 implied relations, valid vectors: 648
+  row 4 alone: 3 implied relations, valid vectors: 648
+  row 5 alone: 3 implied relations, valid vectors: 648
+== ranks with the 342 column-difference equations added
+  class 1: rank rows only 318, with 342 column equations 318
+  class 2: rank rows only 338, with 342 column equations 338
+  class 3: rank rows only 326, with 342 column equations 326
+  class 4: rank rows only 330, with 342 column equations 330
+  class 5: rank rows only 330, with 342 column equations 330
+  class 6: rank rows only 304, with 342 column equations 304
+  own CNF for class 6: 1355 variables, 14311 clauses -> audit_class6.cnf
+  own CNF for the sub-problem on rows 1..4 (16 implied relations; exhaustive search finds 1296 solutions, tuple counts [648, 12312, 3888, 1296]): 750 variables, 8284 clauses

@@ -1,0 +1,6 @@
+Verified & saved 50 forced-zero + 25 linear GF(5) dual certificates to class6_gf5_dual_certs.json
+Wrote class6_rows1to5.cnf: 3290 vars, 11831 clauses, sha256=a406161ecc86e590079465df0658146cc3f415b79fa93a57d7e286cbb7f769a1
+
+real	0m1.322s
+user	0m1.301s
+sys	0m0.011s

@@ -1,0 +1,6 @@
+Cross-checking against pynauty (nauty2_8_8)...
+Seeds (1,220):           1220 / 1220 exact integer matches (mismatches: 0)
+Unique 19-row (12):      12 / 12 exact integer matches (mismatches: 0)
+Raw 19-row entries (24): 24 / 24 exact integer matches (mismatches: 0)
+TOTAL T2 (1,232 objects): 1232 / 1232 exact integer matches (mismatches: 0)
+Elapsed: 35.46s
