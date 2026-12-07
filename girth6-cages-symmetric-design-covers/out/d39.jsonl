@@ -1,0 +1,1 @@
+{"design": "had40_r0_c0", "v": 39, "k": 19, "lam": 9, "mode": "bal:Z3", "verdict": "UNKNOWN", "solver": "kissat", "seconds": 416.488, "encode_s": 0.6, "vars": 22230, "clauses": 569907, "time_limit": 2400, "proof": "none", "dual": false, "rc": -15}

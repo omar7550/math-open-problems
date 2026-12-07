@@ -1,0 +1,3 @@
+{"design": "PG33", "v": 40, "k": 13, "lam": 4, "mode": "reg:Z2xZ2", "verdict": "UNSAT", "solver": "kissat", "seconds": 131.646, "encode_s": 0.16, "vars": 14560, "clauses": 197161, "time_limit": 3000, "proof": "none", "dual": false}
+{"design": "PG33", "v": 40, "k": 13, "lam": 4, "mode": "reg:Z2xZ2", "verdict": "UNSAT", "solver": "cadical", "seconds": 216.315, "encode_s": 0.23, "vars": 14560, "clauses": 197161, "time_limit": 3000, "proof": "none", "dual": false}
+{"design": "PG33", "v": 40, "k": 13, "lam": 4, "mode": "perm", "verdict": "UNSAT", "solver": "kissat", "seconds": 881.7, "encode_s": 0.8, "vars": 58240, "clauses": 890557, "time_limit": 3000, "proof": "none", "dual": false}

@@ -1,0 +1,1 @@
+{"design": "PG33", "v": 40, "k": 13, "lam": 4, "mode": "perm", "verdict": "UNSAT", "solver": "kissat", "seconds": 690.997, "encode_s": 0.66, "vars": 58240, "clauses": 890557, "time_limit": 3000, "proof": "drat-verified", "dual": false, "drat_s": 358.5, "drat_bytes": 727445654, "cnf_sha256": "500144c7e955264eaab238a65db562960414d8b549f26d79d5a3633ee529cdc7"}

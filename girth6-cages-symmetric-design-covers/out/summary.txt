@@ -1,0 +1,102 @@
+file                         mode             solver           enc     counts / max seconds
+cms_cli_ctl.jsonl            bal:Z2           cryptominisat5-cli dual    {'SAT': 3, 'UNSAT': 1, 'verify:PASS': 3}  max_s=27.0 sum_s=29
+cms_ctl.jsonl                bal:Z2           cryptominisat    dual    {'SAT': 7, 'UNSAT': 3, 'verify:PASS': 7}  max_s=52.9 sum_s=85
+cms_ctl.jsonl                reg:Z2xZ2        cryptominisat    dual    {'SAT': 1, 'UNSAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+cms_ctl.jsonl                reg:Z2xZ2xZ2     cryptominisat    dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.1 sum_s=0
+cms_d31.jsonl                bal:Z2           cryptominisat    dual    {'SAT': 1, 'verify:PASS': 1}  max_s=2304.1 sum_s=2304
+cms_d40.jsonl                bal:Z2           cryptominisat    dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.5 sum_s=0
+cms_d40_nodual.jsonl         reg:Z2xZ2        cryptominisat    nodual  {'UNSAT': 1}  max_s=369.6 sum_s=370
+controls.jsonl               perm             cadical          dual    {'UNSAT': 78}  max_s=4.5 sum_s=36
+controls.jsonl               perm             kissat           dual    {'SAT': 8, 'UNSAT': 79, 'verify:PASS': 8}  max_s=10.6 sum_s=95
+controls.jsonl               perm             kissat           nodual  {'SAT': 2, 'verify:PASS': 2}  max_s=2.1 sum_s=2
+controls.jsonl               reg:D3           kissat           dual    {'UNSAT': 1}  max_s=0.2 sum_s=0
+controls.jsonl               reg:D3           kissat           nodual  {'SAT': 1, 'verify:PASS': 1}  max_s=0.2 sum_s=0
+controls.jsonl               reg:D4           kissat           dual    {'UNKNOWN': 1}  max_s=300.0 sum_s=300
+controls.jsonl               reg:D5           kissat           dual    {'UNKNOWN': 1}  max_s=300.0 sum_s=300
+controls.jsonl               reg:Dic2         kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.1 sum_s=0
+controls.jsonl               reg:Z10          kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=13.4 sum_s=13
+controls.jsonl               reg:Z2           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z2xZ2        kissat           dual    {'SAT': 1, 'UNSAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z2xZ2xZ2     kissat           dual    {'SAT': 1, 'UNKNOWN': 1, 'verify:PASS': 1}  max_s=300.0 sum_s=300
+controls.jsonl               reg:Z3           cadical          dual    {'SAT': 5, 'UNSAT': 87, 'verify:PASS': 5}  max_s=0.5 sum_s=9
+controls.jsonl               reg:Z3           kissat           dual    {'SAT': 7, 'UNSAT': 87, 'verify:PASS': 7}  max_s=1.4 sum_s=15
+controls.jsonl               reg:Z3xZ3        kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z4           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z4xZ2        kissat           dual    {'UNKNOWN': 1}  max_s=300.0 sum_s=300
+controls.jsonl               reg:Z5           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z6           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.0 sum_s=0
+controls.jsonl               reg:Z6           kissat           nodual  {'UNSAT': 1}  max_s=13.2 sum_s=13
+controls.jsonl               reg:Z7           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.1 sum_s=0
+controls.jsonl               reg:Z8           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.1 sum_s=0
+controls_proofs.jsonl        perm             kissat           nodual  {'UNSAT': 78, 'proof:drat-verified': 78}  max_s=25.9 sum_s=99
+controls_proofs.jsonl        reg:D3           kissat           dual    {'UNSAT': 1, 'proof:drat-verified': 1}  max_s=0.5 sum_s=0
+controls_proofs.jsonl        reg:Z2xZ2        kissat           dual    {'UNSAT': 1, 'proof:drat-verified': 1}  max_s=0.0 sum_s=0
+controls_proofs.jsonl        reg:Z3           kissat           dual    {'SAT': 3, 'UNSAT': 86, 'proof:drat-verified': 86, 'verify:PASS': 3}  max_s=4.7 sum_s=29
+d31.jsonl                    reg:D4           kissat           dual    {'UNKNOWN': 1}  max_s=495.8 sum_s=496
+d31.jsonl                    reg:Dic2         kissat           dual    {'UNKNOWN': 1}  max_s=489.8 sum_s=490
+d31.jsonl                    reg:Z2xZ2xZ2     kissat           dual    {'UNKNOWN': 1}  max_s=491.3 sum_s=491
+d31.jsonl                    reg:Z4xZ2        kissat           dual    {'UNKNOWN': 1}  max_s=491.2 sum_s=491
+d31.jsonl                    reg:Z8           kissat           dual    {'UNKNOWN': 1}  max_s=496.1 sum_s=496
+d31_lift.jsonl               lift:D4          kissat           nodual  {'UNSAT': 3}  max_s=0.8 sum_s=2
+d31_lift.jsonl               lift:Dic2        kissat           nodual  {'UNSAT': 3}  max_s=0.8 sum_s=2
+d31_lift.jsonl               lift:Z2xZ2xZ2    kissat           nodual  {'UNSAT': 7}  max_s=0.9 sum_s=3
+d31_lift.jsonl               lift:Z4xZ2       kissat           nodual  {'UNSAT': 3}  max_s=0.9 sum_s=2
+d31_lift.jsonl               lift:Z8          kissat           nodual  {'UNSAT': 1}  max_s=1.4 sum_s=1
+d39.jsonl                    bal:Z3           kissat           nodual  {'UNKNOWN': 1}  max_s=416.5 sum_s=416
+d40.jsonl                    perm             cadical          dual    {'UNSAT': 27}  max_s=4.8 sum_s=42
+d40.jsonl                    perm             kissat           dual    {'UNKNOWN': 2, 'UNSAT': 27}  max_s=900.1 sum_s=1313
+d40.jsonl                    reg:Z2xZ2        cadical          dual    {'UNKNOWN': 1, 'UNSAT': 27}  max_s=497.7 sum_s=505
+d40.jsonl                    reg:Z2xZ2        kissat           dual    {'UNKNOWN': 1, 'UNSAT': 27}  max_s=557.7 sum_s=588
+d40.jsonl                    reg:Z4           cadical          dual    {'UNSAT': 29}  max_s=0.6 sum_s=8
+d40.jsonl                    reg:Z4           kissat           dual    {'UNSAT': 29}  max_s=2.1 sum_s=30
+d40_nodual.jsonl             perm             cadical          nodual  {'UNKNOWN': 1}  max_s=329.6 sum_s=330
+d40_nodual.jsonl             perm             kissat           nodual  {'UNSAT': 27}  max_s=3.8 sum_s=45
+d40_nodual.jsonl             reg:Z2xZ2        kissat           nodual  {'UNSAT': 27}  max_s=0.7 sum_s=8
+d40_nodual.jsonl             reg:Z4           kissat           nodual  {'UNSAT': 29}  max_s=0.9 sum_s=9
+d40_proofs.jsonl             reg:Z2xZ2        kissat           dual    {'UNSAT': 27, 'proof:drat-verified': 27}  max_s=1.6 sum_s=20
+d40_proofs.jsonl             reg:Z4           kissat           dual    {'UNSAT': 29, 'proof:drat-verified': 29}  max_s=1.9 sum_s=22
+d40_proofs_nodual.jsonl      perm             kissat           nodual  {'UNSAT': 27, 'proof:drat-verified': 27}  max_s=7.9 sum_s=60
+d40_proofs_nodual.jsonl      reg:Z2xZ2        kissat           nodual  {'UNSAT': 28, 'proof:drat-verified': 28}  max_s=475.4 sum_s=485
+d40_proofs_nodual.jsonl      reg:Z4           kissat           nodual  {'UNSAT': 29, 'proof:drat-verified': 29}  max_s=1.0 sum_s=10
+gf2_ctl.jsonl                gf2              ?                dual    {'ERROR': 4}  max_s=0.0 sum_s=0
+gf2_ctl.jsonl                gf2              gf2-elimination  dual    {'CONSISTENT': 5}  max_s=0.0 sum_s=0
+gf2_d36a.jsonl               gf2              gf2-elimination  dual    {'UNSAT': 180, 'proof:parity-certificate': 180}  max_s=0.0 sum_s=3
+pg33_extra.jsonl             bal:Z2           kissat           dual    {'SAT': 1, 'verify:PASS': 1}  max_s=0.4 sum_s=0
+pg33_extra.jsonl             perm             cadical          dual    {'UNKNOWN': 1}  max_s=1014.5 sum_s=1015
+pg33_extra.jsonl             perm             kissat           dual    {'UNKNOWN': 1}  max_s=737.8 sum_s=738
+pg33_extra.jsonl             reg:Z2xZ2        cadical          dual    {'UNKNOWN': 1}  max_s=276.2 sum_s=276
+pg33_nodual.jsonl            perm             kissat           nodual  {'UNSAT': 1}  max_s=881.7 sum_s=882
+pg33_nodual.jsonl            reg:Z2xZ2        cadical          nodual  {'UNSAT': 1}  max_s=216.3 sum_s=216
+pg33_nodual.jsonl            reg:Z2xZ2        kissat           nodual  {'UNSAT': 1}  max_s=131.6 sum_s=132
+pg33_proofs.jsonl            perm             kissat           nodual  {'UNSAT': 1, 'proof:drat-verified': 1}  max_s=691.0 sum_s=691
+
+non-UNSAT lines outside the controls:
+  cms_cli_ctl.jsonl  JmI_8  bal:Z2  cryptominisat5-cli  SAT  0.324s PASS
+  cms_cli_ctl.jsonl  JmI_12  bal:Z2  cryptominisat5-cli  SAT  0.429s PASS
+  cms_cli_ctl.jsonl  PG33  bal:Z2  cryptominisat5-cli  SAT  0.945s PASS
+  cms_ctl.jsonl  JmI_4  bal:Z2  cryptominisat  SAT  0.003s PASS
+  cms_ctl.jsonl  JmI_8  bal:Z2  cryptominisat  SAT  0.014s PASS
+  cms_ctl.jsonl  JmI_10  bal:Z2  cryptominisat  SAT  0.014s PASS
+  cms_ctl.jsonl  JmI_6  bal:Z2  cryptominisat  SAT  0.023s PASS
+  cms_ctl.jsonl  JmI_12  bal:Z2  cryptominisat  SAT  0.04s PASS
+  cms_ctl.jsonl  J_4  reg:Z2xZ2  cryptominisat  SAT  0.046s PASS
+  cms_ctl.jsonl  J_8  reg:Z2xZ2xZ2  cryptominisat  SAT  0.05s PASS
+  cms_ctl.jsonl  PG22c  bal:Z2  cryptominisat  SAT  0.0s PASS
+  cms_ctl.jsonl  PG23c  bal:Z2  cryptominisat  SAT  0.042s PASS
+  cms_d31.jsonl  PG42c  bal:Z2  cryptominisat  SAT  2304.08s PASS
+  cms_d40.jsonl  PG33  bal:Z2  cryptominisat  SAT  0.473s PASS
+  d31.jsonl  PG42c  reg:Z2xZ2xZ2  kissat  UNKNOWN  491.319s 
+  d31.jsonl  PG42c  reg:Dic2  kissat  UNKNOWN  489.832s 
+  d31.jsonl  PG42c  reg:D4  kissat  UNKNOWN  495.75s 
+  d31.jsonl  PG42c  reg:Z8  kissat  UNKNOWN  496.051s 
+  d31.jsonl  PG42c  reg:Z4xZ2  kissat  UNKNOWN  491.221s 
+  d39.jsonl  had40_r0_c0  bal:Z3  kissat  UNKNOWN  416.488s 
+  d40.jsonl  srg40_28pI  perm  kissat  UNKNOWN  271.175s 
+  d40.jsonl  PG33  reg:Z2xZ2  cadical  UNKNOWN  497.738s 
+  d40.jsonl  PG33  reg:Z2xZ2  kissat  UNKNOWN  557.665s 
+  d40.jsonl  PG33  perm  kissat  UNKNOWN  900.073s 
+  d40_nodual.jsonl  PG33  perm  cadical  UNKNOWN  329.581s 
+  pg33_extra.jsonl  PG33  bal:Z2  kissat  SAT  0.372s PASS
+  pg33_extra.jsonl  PG33  reg:Z2xZ2  cadical  UNKNOWN  276.183s 
+  pg33_extra.jsonl  PG33  perm  cadical  UNKNOWN  1014.55s 
+  pg33_extra.jsonl  PG33  perm  kissat  UNKNOWN  737.756s 

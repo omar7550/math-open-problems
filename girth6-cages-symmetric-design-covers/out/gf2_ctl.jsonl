@@ -1,0 +1,9 @@
+{"design": "PG22c", "v": 7, "k": 4, "lam": 2, "mode": "gf2", "solver": "gf2-elimination", "proof": "none", "seconds": 0.0, "nvars": 28, "neqs": 42, "rank": 15, "nullity": 13, "free_dim": 0, "verdict": "CONSISTENT", "certificate": null}
+{"design": "PG23c", "v": 13, "k": 9, "lam": 6, "mode": "gf2", "solver": "gf2-elimination", "proof": "none", "seconds": 0.001, "nvars": 117, "neqs": 156, "rank": 65, "nullity": 52, "free_dim": 27, "verdict": "CONSISTENT", "certificate": null}
+{"design": "JmI_4", "v": 4, "k": 3, "lam": 2, "mode": "gf2", "solver": "gf2-elimination", "proof": "none", "seconds": 0.0, "nvars": 12, "neqs": 12, "rank": 5, "nullity": 7, "free_dim": 0, "verdict": "CONSISTENT", "certificate": null}
+{"design": "JmI_5", "mode": "gf2", "verdict": "ERROR", "error": "ValueError('needs lam = 2r with r odd')"}
+{"design": "JmI_6", "mode": "gf2", "verdict": "ERROR", "error": "ValueError('needs lam = 2r with r odd')"}
+{"design": "JmI_8", "v": 8, "k": 7, "lam": 6, "mode": "gf2", "solver": "gf2-elimination", "proof": "none", "seconds": 0.0, "nvars": 56, "neqs": 56, "rank": 27, "nullity": 29, "free_dim": 14, "verdict": "CONSISTENT", "certificate": null}
+{"design": "JmI_9", "mode": "gf2", "verdict": "ERROR", "error": "ValueError('needs lam = 2r with r odd')"}
+{"design": "JmI_10", "mode": "gf2", "verdict": "ERROR", "error": "ValueError('needs lam = 2r with r odd')"}
+{"design": "JmI_12", "v": 12, "k": 11, "lam": 10, "mode": "gf2", "solver": "gf2-elimination", "proof": "none", "seconds": 0.001, "nvars": 132, "neqs": 132, "rank": 65, "nullity": 67, "free_dim": 44, "verdict": "CONSISTENT", "certificate": null}

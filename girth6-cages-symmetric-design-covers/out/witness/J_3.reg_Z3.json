@@ -1,0 +1,1 @@
+{"design": "J_3", "rows": ["111", "111", "111"], "group": "Z3", "cayley_table": [[0, 1, 2], [1, 2, 0], [2, 0, 1]], "convention": "point (i,a) on line (c,b) iff b = a*g_ic; vertex ids i*m+a and v*m+c*m+b", "voltages": {"0,0": 0, "0,1": 0, "0,2": 0, "1,0": 0, "1,1": 1, "1,2": 2, "2,0": 0, "2,1": 2, "2,2": 1}}

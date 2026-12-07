@@ -1,0 +1,1 @@
+{"design": "PG33", "v": 40, "k": 13, "lam": 4, "mode": "reg:Z2xZ2", "solver": "cryptominisat", "seconds": 369.635, "vars": 10400, "time_limit": 3000, "proof": "none", "dual": false, "verdict": "UNSAT"}
