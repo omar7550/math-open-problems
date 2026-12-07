@@ -1,0 +1,4 @@
+'HoffmanSingletonPacking.six_edge_disjoint_hoffmanSingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoffmanSingletonPacking.six_edge_disjoint_srg_50_7_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoffmanSingletonPacking.hoffmanSingleton_isSRGWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoffmanSingletonPacking.srgCheck_eq' does not depend on any axioms

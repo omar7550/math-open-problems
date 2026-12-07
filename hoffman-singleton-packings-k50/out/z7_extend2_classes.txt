@@ -1,0 +1,16 @@
+EXT lines: 288, rebuilt and exactly re-verified as packings: 288, failed: 0
+distinct packings (as sets of copies, all containing H0): 144
+  total=6 leftover C3=21 C4=168 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=189 beta: m=2 s=1635420 t=0154105 | extra: m=1 s=2145603 t=0215606 | extra: m=1 s=3640512 t=0045256 | extra: m=1 s=5042361 t=0140430
+  total=6 leftover C3=21 C4=210 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=297 beta: m=2 s=3502461 t=0626651 | extra: m=1 s=1406325 t=0445262 | extra: m=1 s=5432601 t=0114146 | extra: m=1 s=6421530 t=0325466
+  total=6 leftover C3=35 C4=147 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=222 beta: m=2 s=3425601 t=0062436 | extra: m=1 s=1562304 t=0151531 | extra: m=1 s=4015632 t=0515422 | extra: m=1 s=6341250 t=0643453
+  total=6 leftover C3=42 C4=168 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=201 beta: m=2 s=1463025 t=0400600 | extra: m=1 s=2134605 t=0336120 | extra: m=1 s=5036142 t=0523105 | extra: m=1 s=6435210 t=0352505
+  total=6 leftover C3=42 C4=189 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=183 beta: m=2 s=2643015 t=0024364 | extra: m=1 s=1304625 t=0531134 | extra: m=1 s=5346201 t=0006631 | extra: m=1 s=6325140 t=0056546
+  total=6 leftover C3=42 C4=210 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=204 beta: m=4 s=2463510 t=0645405 | extra: m=1 s=1306524 t=0165034 | extra: m=1 s=4325061 t=0313552 | extra: m=1 s=5364102 t=0616123
+  total=6 leftover C3=56 C4=525 components (42, 8) : 12 lines | e.g. EXT total=6 chainL=2 nE=141 beta: m=2 s=6240153 t=0136444 | extra: m=1 s=1306254 t=0162061 | extra: m=1 s=2064153 t=0032341 | extra: m=1 s=4632051 t=0464356
+  total=6 leftover C3=56 C4=567 components (42, 8) : 12 lines | e.g. EXT total=6 chainL=2 nE=354 beta: m=1 s=3165204 t=0305042 | extra: m=1 s=2106543 t=0360246 | extra: m=1 s=4152360 t=0020426 | extra: m=1 s=6134025 t=0662644
+  total=6 leftover C3=63 C4=126 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=192 beta: m=4 s=3426510 t=0120110 | extra: m=1 s=1436502 t=0246666 | extra: m=1 s=4562031 t=0150244 | extra: m=1 s=5104263 t=0425131
+  total=6 leftover C3=77 C4=168 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=219 beta: m=4 s=1350246 t=0455325 | extra: m=1 s=2061543 t=0066354 | extra: m=1 s=4362150 t=0302415 | extra: m=1 s=5160324 t=0205263
+  total=6 leftover C3=84 C4=231 components (50,) : 24 lines | e.g. EXT total=6 chainL=2 nE=396 beta: m=2 s=2365410 t=0164122 | extra: m=1 s=1405623 t=0224310 | extra: m=1 s=3420561 t=0420133 | extra: m=1 s=5461302 t=0550104
+  total=6 leftover C3=84 C4=357 components (42, 8) : 12 lines | e.g. EXT total=6 chainL=2 nE=249 beta: m=2 s=1634250 t=0126125 | extra: m=1 s=2314650 t=0365500 | extra: m=1 s=3460152 t=0336333 | extra: m=1 s=4206351 t=0141050
+  total=6 leftover C3=98 C4=651 components (42, 8) : 12 lines | e.g. EXT total=6 chainL=2 nE=186 beta: m=1 s=3526140 t=0661663 | extra: m=1 s=1325064 t=0036624 | extra: m=1 s=4021635 t=0636204 | extra: m=1 s=5624301 t=0236064
+  total=6 leftover C3=105 C4=336 components (42, 8) : 24 lines | e.g. EXT total=6 chainL=2 nE=225 beta: m=1 s=3154062 t=0314526 | extra: m=1 s=2106534 t=0340534 | extra: m=1 s=5132640 t=0535661 | extra: m=1 s=6145203 t=0654326

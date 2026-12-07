@@ -1,0 +1,13 @@
+M0 (pair-orbits between rows):
+0 1 1 1 1 1 1   heptagon diff 0
+1 0 3 1 1 0 1   heptagon diff 0
+1 3 0 1 1 0 1   heptagon diff 0
+1 1 1 0 0 2 0   heptagon diff 2
+1 1 1 0 0 2 0   heptagon diff 1
+1 0 0 2 2 0 2   heptagon diff 0
+1 1 1 0 0 2 0   heptagon diff 3
+rho: d=1 row 4, d=2 row 3, d=3 row 6
+rows 1,2 interchangeable at pattern level: 1
+candidates per copy: 1 360 360 360 360 360 360
+nodes per level: 1 213 26166 1369220 4869224 24704 0
+PATTERN-LEVEL SOLUTIONS (copy 0 = H0, s(1)<s(2)): 0

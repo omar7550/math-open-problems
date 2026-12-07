@@ -1,0 +1,11 @@
+permutations whose contribution changes when rows 1,2 of H0 are swapped: 0
+copy 1: 360 candidates
+copy 2: 360 candidates
+copy 3: 360 candidates
+copy 4: 360 candidates
+copy 5: 360 candidates
+copy 6: 360 candidates
+copies (1,2,3): 127872 valid pairs, 33710256 valid triples
+copies (4,5,6): 125568 valid pairs, 33044544 valid triples
+left triples whose complement is a right triple: 0
+PATTERN-LEVEL SOLUTIONS OF THE 21 ROW-PAIR EQUATIONS (no heptagon conditions): 0

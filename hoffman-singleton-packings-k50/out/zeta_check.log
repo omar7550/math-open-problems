@@ -1,0 +1,5 @@
+zeta is a permutation of 0..49: True
+zeta maps H0 onto H0: True
+zeta alpha zeta^-1 = alpha^3
+rows of zeta: [0, 2, 1, 4, 6, 5, 3]  zeta(inf) = 49
+multiplier(s) of zeta on every row: [3]
