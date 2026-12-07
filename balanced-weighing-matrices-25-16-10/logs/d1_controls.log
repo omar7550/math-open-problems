@@ -1,0 +1,42 @@
+control 1: 78 generated matrices, 78 isomorphism classes: PASS
+control 2: Spence matrices 40, classes 40; generated classes with non-trivial group 40; the two sets of classes are equal: True; |Aut| distribution {1: 38, 2: 10, 3: 16, 4: 4, 6: 2, 8: 2, 12: 4, 24: 2}: PASS
+control 3: closed under duality: True; self-dual 22, dual pairs 28: PASS
+  mass t932_01 |Aut(T)|=1769472 blocks with this derived design=8  search solutions=1769472  formula=1769472  ok
+  mass t932_02 |Aut(T)|=80 blocks with this derived design=0  search solutions=0  formula=0  ok
+  mass t932_03 |Aut(T)|=128 blocks with this derived design=36  search solutions=512  formula=512  ok
+  mass t932_04 |Aut(T)|=384 blocks with this derived design=0  search solutions=0  formula=0  ok
+  mass t932_05 |Aut(T)|=512 blocks with this derived design=12  search solutions=1024  formula=1024  ok
+  mass t932_06 |Aut(T)|=384 blocks with this derived design=58  search solutions=9216  formula=9216  ok
+  mass t932_07 |Aut(T)|=864 blocks with this derived design=58  search solutions=24192  formula=24192  ok
+  mass t932_08 |Aut(T)|=1536 blocks with this derived design=32  search solutions=12288  formula=12288  ok
+  mass t932_09 |Aut(T)|=8 blocks with this derived design=32  search solutions=128  formula=128  ok
+  mass t932_10 |Aut(T)|=4 blocks with this derived design=48  search solutions=144  formula=144  ok
+  mass t932_11 |Aut(T)|=2 blocks with this derived design=78  search solutions=128  formula=128  ok
+  mass t932_12 |Aut(T)|=2 blocks with this derived design=62  search solutions=88  formula=88  ok
+  mass t932_13 |Aut(T)|=2 blocks with this derived design=30  search solutions=40  formula=40  ok
+  mass t932_14 |Aut(T)|=1 blocks with this derived design=280  search solutions=216  formula=216  ok
+  mass t932_15 |Aut(T)|=1 blocks with this derived design=262  search solutions=202  formula=202  ok
+  mass t932_16 |Aut(T)|=1 blocks with this derived design=116  search solutions=80  formula=80  ok
+  mass t932_17 |Aut(T)|=2 blocks with this derived design=62  search solutions=88  formula=88  ok
+  mass t932_18 |Aut(T)|=2 blocks with this derived design=86  search solutions=120  formula=120  ok
+  mass t932_19 |Aut(T)|=16 blocks with this derived design=62  search solutions=448  formula=448  ok
+  mass t932_20 |Aut(T)|=8 blocks with this derived design=78  search solutions=192  formula=192  ok
+  mass t932_21 |Aut(T)|=32 blocks with this derived design=16  search solutions=128  formula=128  ok
+  mass t932_22 |Aut(T)|=16 blocks with this derived design=0  search solutions=0  formula=0  ok
+  mass t932_23 |Aut(T)|=6 blocks with this derived design=60  search solutions=288  formula=288  ok
+  mass t932_24 |Aut(T)|=6 blocks with this derived design=56  search solutions=272  formula=272  ok
+  mass t932_25 |Aut(T)|=8 blocks with this derived design=96  search solutions=528  formula=528  ok
+  mass t932_26 |Aut(T)|=12 blocks with this derived design=0  search solutions=0  formula=0  ok
+  mass t932_27 |Aut(T)|=8 blocks with this derived design=78  search solutions=192  formula=192  ok
+  mass t932_28 |Aut(T)|=6 blocks with this derived design=22  search solutions=88  formula=88  ok
+  mass t932_29 |Aut(T)|=18 blocks with this derived design=36  search solutions=336  formula=336  ok
+  mass t932_30 |Aut(T)|=6 blocks with this derived design=4  search solutions=16  formula=16  ok
+  mass t932_31 |Aut(T)|=8 blocks with this derived design=0  search solutions=0  formula=0  ok
+  mass t932_32 |Aut(T)|=4 blocks with this derived design=44  search solutions=160  formula=160  ok
+  mass t932_33 |Aut(T)|=8 blocks with this derived design=18  search solutions=96  formula=96  ok
+  mass t932_34 |Aut(T)|=8 blocks with this derived design=98  search solutions=528  formula=528  ok
+  mass t932_35 |Aut(T)|=16 blocks with this derived design=22  search solutions=256  formula=256  ok
+  mass t932_36 |Aut(T)|=48 blocks with this derived design=0  search solutions=0  formula=0  ok
+control 4: mass formula for all 36 derived designs: PASS
+wrote data/d25.jsonl and out/d25_census_d1.tsv
+ALL CONTROLS PASS
