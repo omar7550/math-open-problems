@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 45,
+  "module_count": 46,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -46,6 +46,14 @@
       "folder": "claw-free-strongly-chordal-structure",
       "previous_repo": "omar7550/claw-free-strongly-chordal-structure",
       "imported_commit": "e03a1c273ec7be92f8a475a39ce9705d52da28c9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "convex-kn-3faces",
+      "previous_repo": null,
+      "imported_commit": null,
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true
