@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `46` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `47` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -35,6 +35,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`multicolor-loose-triangle-ramsey/`](./multicolor-loose-triangle-ramsey) | 6 | yes | `0d717cf4c4` | Uniformity-independent linear upper bounds for multicolor hypergraph loose triangle Ramsey numbers R_k(C_3^r) |
 | [`multicolor-path-ramsey/`](./multicolor-path-ramsey) | 6 | yes | `c3e36926db` | Refutation of the Omidi-Raeisi multicolor path Ramsey conjectures (t >= 4) and off-diagonal threshold bounds |
 | [`multicolor-short-path-ramsey/`](./multicolor-short-path-ramsey) | 6 | yes | `90c1776989` | Exact multicolor Ramsey numbers of P_6 and general short paths P_t for large number of colors, with standalone exact integer verifier |
+| [`nac-growth-minimally-rigid/`](./nac-growth-minimally-rigid) | 6 | yes | `native` | Strict sub-4^n upper bound (gamma < 3.8364), universal Matrix-Forest / spanning-tree bound, and (80+40*sqrt(3))^(1/5) > 2.72145 transfer-matrix lower bound for NAC-colourings of minimally rigid and sparse graphs (Clinch et al., J. Graph Theory 113(3) 2026, Section 6) |
 | [`pasch-octahedron-multicolor-ramsey/`](./pasch-octahedron-multicolor-ramsey) | 6 | yes | `f217f42400` | Proof and zero-float verification of quadratic multicolor Ramsey lower bounds for the Pasch configuration and even-parity octahedra |
 | [`power-enhanced-commuting-rgb-embeddings/`](./power-enhanced-commuting-rgb-embeddings) | 6 | yes | `e1778ffca8` | Complete characterization of 3-color and 4-color complete graph embeddings into Pow(G) <= EPow(G) <= Com(G) (Biswas-Cameron-Das-Dey JCTA 2024 Question 11.3) |
 | [`ramsey-goodness-fans-subquadratic/`](./ramsey-goodness-fans-subquadratic) | 6 | yes | `27e8d9d676` | Subquadratic Ramsey goodness thresholds for generalized fans K_1 + nH and ordinary fans F_n versus complete graphs K_p |
