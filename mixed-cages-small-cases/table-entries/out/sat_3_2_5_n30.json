@@ -1,0 +1,17 @@
+{
+  "n": 30,
+  "r": 3,
+  "z": 2,
+  "g": 5,
+  "solver": "kissat",
+  "root_mode": "eb",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "lex_pair_order": "row_major",
+  "num_vars": 35495,
+  "num_clauses": 291135,
+  "cnf_sha256": "981db2145c23f94ae5731f76109ab8a7473873bcda88d029a557e8e12915e18b",
+  "status": "TIMEOUT",
+  "elapsed_sec": 240.114
+}

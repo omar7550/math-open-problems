@@ -1,0 +1,6 @@
+# local, after g294_31_T2: orders that have ONE option set in the manifest, then T3 for (2,9,4)@31
+g284_26_T2 26 2 8 4 eb X 900
+g454_26_T2 26 4 5 4 eb X 900
+g384_28_T2 28 3 8 4 eb X 900
+g294_31_T3 31 2 9 4 eb XT 2400
+g284_25_T1 25 2 8 4 eb - 900

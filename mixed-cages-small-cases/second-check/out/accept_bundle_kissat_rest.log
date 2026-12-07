@@ -1,0 +1,11 @@
+(1,6,5) n=26             vertex_star/lex_max/False/tot/row_major        accepted  [62s]
+totals: {'accepted': 1}
+(2,3,5) n=25             eb/lex_max/True/tot/row_major                  accepted  [3s]
+(2,3,5) n=25             eb/lex_max/False/seq/row_major                 accepted  [6s]
+(2,3,5) n=25             eb/lex_min/False/tot/rev_row_major             accepted  [9s]
+(2,3,5) n=25             eb/lex_min/False/seq/rev_row_major             accepted  [13s]
+(2,3,5) n=25             eb/lex_min/False/tot/row_major                 accepted  [16s]
+(2,3,5) n=25             eb/lex_min/False/seq/row_major                 accepted  [19s]
+(2,3,5) n=25             vertex_star/lex_max/False/seq/row_major        accepted  [23s]
+(2,3,5) n=25             vertex_star/lex_max/False/tot/row_major        accepted  [27s]
+totals: {'accepted': 8}

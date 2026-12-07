@@ -1,0 +1,185 @@
+==== this host: process numbers recorded at launch and at each stop (out/pids.txt)
+h1 pid 2660486
+hA pid 2660913
+regen pid 2661594
+accept pid 2662931
+sem pid 2663756
+sem2 pid 2669480
+lane2 pid 2678508
+stopped lane2 2678508 2691742  2693862  at 11:16:25Z
+lane3 pid 2693889
+stopped lane3 2693889 2693894  at 11:22:15Z (restart with a lower cap)
+lane3b pid 2696011
+stopped lane3b 2696011 2696015  at 11:28:30Z (tree-only enumeration too slow; restart with a separate cap)
+lane3c pid 2697959
+h1x pid 2710419
+h2x waiter pid 2721385 (starts after h1x 2710419)
+stopped lane3c 2697959 2697963   2725397  at 12:27:49Z (its remaining items were run on the second machine)
+
+---- this host: lane2.log
+2026-12-01T11:04:28Z START accept_primary
+2026-12-01T11:04:39Z START accept_plus
+2026-12-01T11:04:48Z START core
+2026-12-01T11:05:18Z START enum
+2026-12-01T11:05:18Z START mutants
+
+---- this host: lane3.log
+2026-12-01T11:16:25Z START enum
+2026-12-01T11:22:15Z START enum
+2026-12-01T11:28:30Z START enum
+
+---- this host: lane_h1.log
+2026-12-01T10:41:55Z START h4_3_5_6_n40_p2
+2026-12-01T10:41:57Z END h4_3_5_6_n40_p2 rc=0
+2026-12-01T10:41:57Z START h4_5_6_5_n52_p2
+2026-12-01T10:42:03Z END h4_5_6_5_n52_p2 rc=0
+2026-12-01T10:42:03Z START h4_4_5_6_n55_p2
+2026-12-01T10:42:09Z END h4_4_5_6_n55_p2 rc=0
+2026-12-01T10:42:09Z START h2_3_7_4_n30_bundle_cnc_c00
+2026-12-01T10:42:10Z END h2_3_7_4_n30_bundle_cnc_c00 rc=0
+2026-12-01T10:42:10Z START h2_3_7_4_n30_bundle_cnc_c01
+2026-12-01T10:42:10Z END h2_3_7_4_n30_bundle_cnc_c01 rc=0
+2026-12-01T10:42:10Z START h2_3_7_4_n30_bundle_cnc_c02
+2026-12-01T10:42:11Z END h2_3_7_4_n30_bundle_cnc_c02 rc=0
+2026-12-01T10:42:11Z START h2_3_7_4_n30_bundle_cnc_c03
+2026-12-01T10:42:11Z END h2_3_7_4_n30_bundle_cnc_c03 rc=0
+2026-12-01T10:42:11Z START h2_3_7_4_n30_bundle_cnc_c04
+2026-12-01T10:42:12Z END h2_3_7_4_n30_bundle_cnc_c04 rc=0
+2026-12-01T10:42:12Z START h2_3_7_4_n30_bundle_cnc_c05
+2026-12-01T10:42:12Z END h2_3_7_4_n30_bundle_cnc_c05 rc=0
+2026-12-01T10:42:12Z START h2_3_7_4_n30_bundle_cnc_c08
+2026-12-01T10:42:13Z END h2_3_7_4_n30_bundle_cnc_c08 rc=0
+2026-12-01T10:42:13Z START h2_3_7_4_n30_bundle_cnc_c09
+2026-12-01T10:42:13Z END h2_3_7_4_n30_bundle_cnc_c09 rc=0
+2026-12-01T10:42:13Z START h2_3_7_4_n30_bundle_cnc_c10
+2026-12-01T10:42:14Z END h2_3_7_4_n30_bundle_cnc_c10 rc=0
+2026-12-01T10:42:14Z START h2_3_7_4_n30_bundle_cnc_c11
+2026-12-01T10:42:14Z END h2_3_7_4_n30_bundle_cnc_c11 rc=0
+2026-12-01T10:42:14Z START h2_3_7_4_n30_bundle_cnc_c12
+2026-12-01T10:42:15Z END h2_3_7_4_n30_bundle_cnc_c12 rc=0
+2026-12-01T10:42:15Z START h2_3_7_4_n30_bundle_cnc_c13
+2026-12-01T10:42:15Z END h2_3_7_4_n30_bundle_cnc_c13 rc=0
+2026-12-01T10:42:15Z LANE_DONE
+
+---- this host: lane_hA.log
+2026-12-01T10:43:44Z START h1_5_8_4_n38_audit
+2026-12-01T11:57:13Z END h1_5_8_4_n38_audit rc=0
+2026-12-01T11:57:13Z LANE_DONE
+
+---- this host: xlane_h1x.log
+2026-12-01T11:57:43Z START 457,-1075
+2026-12-01T11:57:44Z END 457,-1075 rc=0
+2026-12-01T11:57:44Z START 457,1075
+2026-12-01T11:57:45Z END 457,1075 rc=0
+2026-12-01T11:57:45Z START -457,1075
+2026-12-01T12:06:17Z END -457,1075 rc=0
+2026-12-01T12:06:17Z START -457,-1075,77
+2026-12-01T12:19:39Z END -457,-1075,77 rc=0
+2026-12-01T12:19:39Z DONE
+
+---- this host: xlane_h2x.log
+2026-12-01T12:19:42Z START -457,-1075,-77,515
+2026-12-01T12:39:22Z END -457,-1075,-77,515 rc=0
+2026-12-01T12:39:22Z DONE
+
+==== the second machine: process numbers recorded at launch and at each stop (out/pids.txt)
+m1 pid 26551
+m2 pid 26554
+m3 pid 26557
+m4 pid 29088
+m5 pid 29091
+accbig pid 29094
+x464 pid 31490
+stopped lane shells m4 29088 m5 29091 (current replays run to their end) at 11:20:49Z
+x1 pid 34366
+x2 pid 34458
+stopped waiter x2 34458 (wrong process count) at 11:21:27Z
+x2 pid 34510
+x3 pid 35689
+x4 pid 35692
+elane pid 36419
+stopped elane 36419 36804    at 11:47:45Z (slot given to an extra cube; second comparison batch ended after        2 cases)
+x5 pid 40257
+stopped orphan solver of the comparison batch, pid 40222, at 11:47:58Z
+stopped comparison batch python 36804 and its solver [] at 11:48:06Z
+stopped solver 34758 (unsplit cube -457,-1075 of the extra run; its four sub-cubes were all refuted by the solver) at 11:52:43Z
+stopped lane shell x3 35689 (its second item is run by lane x5; the current check runs to its end) at 11:52:55Z
+elane2 pid 41317
+enum3 pid 43164
+converse pid 44800
+stopped converse check 44800 (search too weak) at 12:06:36Z
+converse2 pid 45926
+stopped second comparison batch (shell 41317, python 41325, solver 46281) at 12:08:15Z: its last case, (2,2,5) at 20, had been run before
+cross pid 46434
+mlane pid 48712
+cross2 pid 51572
+cross3 pid 51575
+stopped cross-acceptance job 46434 and its solver 57083  at 12:46:21Z (cut-off; its second case, (3,1,5) at 26, has no result)
+stopped solver 57083 at 12:46:32Z (a kill of two process numbers held in one shell variable had not reached it)
+
+---- the second machine: lane_m1.log
+2026-12-01T10:41:20Z START h1_5_8_4_n38_audit
+2026-12-01T11:07:03Z END h1_5_8_4_n38_audit rc=0
+2026-12-01T11:07:03Z LANE_DONE
+
+---- the second machine: lane_m2.log
+2026-12-01T10:41:20Z START h2_3_7_4_n30_bundle_cnc_c07
+2026-12-01T10:50:21Z END h2_3_7_4_n30_bundle_cnc_c07 rc=0
+2026-12-01T10:50:21Z START h2_3_7_4_n30_bundle_cnc_c15
+2026-12-01T10:50:50Z END h2_3_7_4_n30_bundle_cnc_c15 rc=0
+2026-12-01T10:50:50Z START h2_3_7_4_n30_bundle_cnc_c14
+2026-12-01T10:51:03Z END h2_3_7_4_n30_bundle_cnc_c14 rc=0
+2026-12-01T10:51:03Z LANE_DONE
+
+---- the second machine: lane_m3.log
+2026-12-01T10:41:20Z START h2_3_7_4_n30_bundle_cnc_c06
+2026-12-01T10:47:28Z END h2_3_7_4_n30_bundle_cnc_c06 rc=0
+2026-12-01T10:47:28Z START h2_4_6_4_n30_bundle
+2026-12-01T10:51:34Z END h2_4_6_4_n30_bundle rc=0
+2026-12-01T10:51:34Z LANE_DONE
+
+---- the second machine: lane_m4.log
+2026-12-01T10:55:33Z START h1_1_3_8_n26_audit_cnc_c13_r2
+2026-12-01T11:13:20Z END h1_1_3_8_n26_audit_cnc_c13_r2 rc=0
+2026-12-01T11:13:20Z START h2_5_7_4_n36_bundle_cnc_c06
+2026-12-01T11:19:04Z END h2_5_7_4_n36_bundle_cnc_c06 rc=0
+2026-12-01T11:19:04Z START h2_5_7_4_n36_bundle_cnc_c07_s3
+
+---- the second machine: lane_m5.log
+2026-12-01T10:55:33Z START h1_1_3_8_n26_audit_cnc_c11_r2
+2026-12-01T11:04:59Z END h1_1_3_8_n26_audit_cnc_c11_r2 rc=0
+2026-12-01T11:04:59Z START h1_1_3_8_n26_audit_cnc_c14_s2
+2026-12-01T11:12:39Z END h1_1_3_8_n26_audit_cnc_c14_s2 rc=0
+2026-12-01T11:12:39Z START h1_1_3_8_n26_audit_cnc_c10
+2026-12-01T11:17:39Z END h1_1_3_8_n26_audit_cnc_c10 rc=0
+2026-12-01T11:17:39Z START h1_1_5_6_n28_audit_cnc_c08
+
+---- the second machine: xlane_x1.log
+2026-12-01T11:20:49Z START 457,-1075
+2026-12-01T11:20:49Z END 457,-1075 rc=0
+2026-12-01T11:20:49Z START -457,1075
+2026-12-01T11:24:31Z END -457,1075 rc=0
+2026-12-01T11:24:31Z DONE
+
+---- the second machine: xlane_x2.log
+2026-12-01T11:22:17Z START 457,1075
+2026-12-01T11:22:18Z END 457,1075 rc=0
+2026-12-01T11:22:18Z START -457,-1075
+2026-12-01T11:52:40Z END -457,-1075 rc=0
+2026-12-01T11:52:40Z DONE
+
+---- the second machine: xlane_x3.log
+2026-12-01T11:26:04Z START -457,-1075,-77,-515,-1076
+
+---- the second machine: xlane_x4.log
+2026-12-01T11:26:04Z START -457,-1075,-77,515
+2026-12-01T11:34:40Z END -457,-1075,-77,515 rc=0
+2026-12-01T11:34:40Z START -457,-1075,-77,-515,1076
+2026-12-01T12:02:07Z END -457,-1075,-77,-515,1076 rc=0
+2026-12-01T12:02:07Z DONE
+
+---- the second machine: xlane_x5.log
+2026-12-01T11:47:45Z START -457,-1075,77
+2026-12-01T11:53:23Z END -457,-1075,77 rc=0
+2026-12-01T11:53:23Z DONE
+

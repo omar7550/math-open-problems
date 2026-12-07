@@ -1,0 +1,15 @@
+# local: last (decisive) orders of further exact values, audit encoder with implied counts, T3
+g344_20_T3p 20 3 4 4 eb XT 600 mc_encoder_plus.py
+g354_22_T3p 22 3 5 4 eb XT 600 mc_encoder_plus.py
+g384_30_T3p 30 3 8 4 eb XT 900 mc_encoder_plus.py
+g454_27_T3p 27 4 5 4 eb XT 900 mc_encoder_plus.py
+g474_31_T3p 31 4 7 4 eb XT 900 mc_encoder_plus.py
+g484_31_T3p 31 4 8 4 eb XT 900 mc_encoder_plus.py
+g554_28_T3p 28 5 5 4 eb XT 900 mc_encoder_plus.py
+g194_28_T3p 28 1 9 4 eb XT 900 mc_encoder_plus.py
+g564_32_T3p 32 5 6 4 eb XT 900 mc_encoder_plus.py
+g654_31_T3p 31 6 5 4 eb XT 900 mc_encoder_plus.py
+g664_35_T3p 35 6 6 4 eb XT 900 mc_encoder_plus.py
+g594_38_T3p 38 5 9 4 eb XT 900 mc_encoder_plus.py
+g764_36_T3p 36 7 6 4 eb XT 900 mc_encoder_plus.py
+g774_40_T3p 40 7 7 4 eb XT 900 mc_encoder_plus.py

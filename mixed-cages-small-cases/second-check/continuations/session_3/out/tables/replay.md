@@ -1,0 +1,32 @@
+| claim | run | instance | encoder file | host | formula SHA-256 equal | solver (exit code) | conflicts here / worker | solver CPU s here / record | proof bytes here | proof SHA-256 equal | drat-trim here | check s here / record | checker counts equal to the worker's log |
+|---|---|---|---|---|---|---|---:|---:|---:|---|---|---:|---|
+| A | `h1_5_8_4_n38_audit` | (5,8,4) n=38 | `mc_encoder_plus.py` | the second machine | yes | UNSAT (20) | 10514883 / 10514883 | 730.58 / 3135.69 | 1382394106 | **equal** | VERIFIED | 811.26 / 3578.45 | yes |
+| A | `h1_5_8_4_n38_audit` | (5,8,4) n=38 | `mc_encoder_plus.py` | this host | yes | UNSAT (20) | 10514883 / 10514883 | 2044.98 / 3135.69 | 1382394106 | **equal** | VERIFIED | 2356.60 / 3578.45 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c00` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29135 | **equal** | VERIFIED | 0.15 / 0.23 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c01` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.07 | 29135 | **equal** | VERIFIED | 0.15 / 0.25 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c02` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29135 | **equal** | VERIFIED | 0.14 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c03` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29135 | **equal** | VERIFIED | 0.14 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c04` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 30877 | **equal** | VERIFIED | 0.14 / 0.27 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c05` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 30877 | **equal** | VERIFIED | 0.14 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c06` | (3,7,4) n=30 | `encoder.py` | the second machine | yes | UNSAT (20) | 4601463 / 4601463 | 217.45 / 496.15 | 608677949 | **equal** | VERIFIED | 149.84 / 411.24 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c07` | (3,7,4) n=30 | `encoder.py` | the second machine | yes | UNSAT (20) | 6292506 / 6292506 | 318.55 / 756.81 | 830851793 | **equal** | VERIFIED | 221.40 / 611.67 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c08` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.04 | 29988 | **equal** | VERIFIED | 0.15 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c09` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29988 | **equal** | VERIFIED | 0.14 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c10` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29988 | **equal** | VERIFIED | 0.15 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c11` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29988 | **equal** | VERIFIED | 0.15 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c12` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29988 | **equal** | VERIFIED | 0.14 / 0.22 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c13` | (3,7,4) n=30 | `encoder.py` | this host | yes | UNSAT (20) | 0 / 0 | 0.03 / 0.03 | 29988 | **equal** | VERIFIED | 0.15 / 0.17 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c14` | (3,7,4) n=30 | `encoder.py` | the second machine | yes | UNSAT (20) | 210805 / 210805 | 8.87 / 17.83 | 29395255 | **equal** | VERIFIED | 4.19 / 12.13 | yes |
+| B | `h2_3_7_4_n30_bundle_cnc_c15` | (3,7,4) n=30 | `encoder.py` | the second machine | yes | UNSAT (20) | 514324 / 514324 | 19.90 / 46.73 | 62815581 | **equal** | VERIFIED | 8.88 / 26.95 | yes |
+| C | `h2_4_6_4_n30_bundle` | (4,6,4) n=30 | `encoder.py` | the second machine | yes | UNSAT (20) | 2877690 / 2877690 | 147.27 / 376.40 | 408468754 | **equal** | VERIFIED | 98.55 / 318.30 | yes |
+| D | `h4_3_4_6_n38_p2` | (3,4,6) n=38 | `mc_encoder_p2.py` | this host | yes | UNSAT (20) | 29 / 29 | 0.48 / 0.47 | 5794281 | **equal** | VERIFIED | 0.78 / 1.62 | yes |
+| D | `h4_3_5_6_n40_p2` | (3,5,6) n=40 | `mc_encoder_p2.py` | this host | yes | UNSAT (20) | 46 / 46 | 0.56 / 0.52 | 6646877 | **equal** | VERIFIED | 0.98 / 1.62 | yes |
+| D | `h4_4_5_6_n55_p2` | (4,5,6) n=55 | `mc_encoder_p2.py` | this host | yes | UNSAT (20) | 14 / 14 | 1.48 / 1.37 | 18165225 | **equal** | VERIFIED | 2.52 / 4.54 | yes |
+| D | `h4_5_6_5_n52_p2` | (5,6,5) n=52 | `mc_encoder_p2.py` | this host | yes | UNSAT (20) | 48 / 48 | 1.37 / 1.37 | 9593007 | **equal** | VERIFIED | 1.79 / 3.05 | yes |
+| E | `h1_1_3_8_n26_audit_cnc_c10` | (1,3,8) n=26 | `mc_encoder_walk.py` | the second machine | yes | UNSAT (20) | 2637235 / 2637235 | 110.00 / 341.01 | 314373128 | **equal** | VERIFIED | 189.35 / 668.72 | yes |
+| E | `h1_1_3_8_n26_audit_cnc_c11_r2` | (1,3,8) n=26 | `mc_encoder_walk.py` | the second machine | yes | UNSAT (20) | 5521549 / 5521549 | 274.21 / 634.18 | 676395989 | **equal** | VERIFIED | 290.83 / 1053.15 | yes |
+| E | `h1_1_3_8_n26_audit_cnc_c13_r2` | (1,3,8) n=26 | `mc_encoder_walk.py` | the second machine | yes | UNSAT (20) | 8182164 / 8182164 | 394.69 / 946.64 | 988024754 | **equal** | VERIFIED | 499.76 / 1712.32 | yes |
+| E | `h1_1_3_8_n26_audit_cnc_c14_s2` | (1,3,8) n=26 | `mc_encoder_walk.py` | the second machine | yes | UNSAT (20) | 3882170 / 3882170 | 182.56 / 495.15 | 464663886 | **equal** | VERIFIED | 276.59 / 904.99 | yes |
+| E | `h1_1_5_6_n28_audit_cnc_c08` | (1,5,6) n=28 | `mc_encoder_walk.py` | the second machine | yes | UNSAT (20) | 2417972 / 2417972 | 98.86 / 266.89 | 304440669 | **equal** | VERIFIED | 176.21 / 653.02 | yes |
+| E | `h2_5_7_4_n36_bundle_cnc_c06` | (5,7,4) n=36 | `encoder.py` | the second machine | yes | UNSAT (20) | 3822526 / 3822526 | 212.34 / 672.18 | 475696976 | **equal** | VERIFIED | 131.70 / 475.88 | yes |
+| E | `h2_5_7_4_n36_bundle_cnc_c07_s3` | (5,7,4) n=36 | `encoder.py` | the second machine | yes | UNSAT (20) | 4092801 / 4092801 | 237.61 / 588.61 | 486148781 | **equal** | VERIFIED | 140.25 / 383.11 | yes |

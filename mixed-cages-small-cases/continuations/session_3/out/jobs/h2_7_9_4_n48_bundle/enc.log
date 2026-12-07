@@ -1,0 +1,2 @@
+elapsed_sec=1.03
+Wrote $SCRATCH/work/h2_7_9_4_n48_bundle/f.cnf: vars=118666, clauses=532217, root=eb, sym=lex_max, rev=True

@@ -1,0 +1,6 @@
+section 4.3 text: Z_30(+-10; 1,4,7,13,16,19) -> ok | girth 3
+section 4.5 table: Z_30(+-5; 4,9,14,19,24,29) -> ok | girth 5
+certificate cayley_2_6_5_n30.json: edge differences [5, 25] arc differences [4, 9, 14, 19, 24, 29]
+Exoo graph: edges inside N+(v): [2] inside N-(v): [2] out/in degrees [3] [3]
+twisted circulant: edges inside N+(v): [0] inside N-(v): [0]
+=> not isomorphic, and not isomorphic to the converse: True

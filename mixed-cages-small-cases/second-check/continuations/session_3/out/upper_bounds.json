@@ -1,0 +1,340 @@
+{
+ "cert_3_7_4_n32": {
+  "file": "../table-entries/certs/cayley_3_7_4_n32.json",
+  "sha256": "bc91147b14b6b964cea4a729db3dc89b6b838a8b9df24846d3a92290cdec365b",
+  "sha256_equal_manifest_of_that_bundle": true,
+  "description": "Cayley(Z32; SE=[7, 16, 25], SA=[3, 5, 12, 19, 21, 28, 30])",
+  "edges": 48,
+  "arcs": 224,
+  "file_equals_circulant_rebuilt_from_its_jumps": true,
+  "edge_jumps": [
+   7,
+   16,
+   25
+  ],
+  "arc_jumps": [
+   3,
+   5,
+   12,
+   19,
+   21,
+   28,
+   30
+  ],
+  "checks": {
+   "mc_graph.check": [
+    true,
+    "ok: n=32, (3,7)-regular, girth 4"
+   ],
+   "p2lib.own_check": [
+    true,
+    "ok n=32 (3,7)-regular girth 4"
+   ],
+   "verifier.py": [
+    true,
+    "PASS: {\"edge_degrees\": [3], \"girth\": 4, \"in_degrees\": [7], \"n\": 32, \"num_arcs\": 224, \"num_edges\": 48, \"out_degrees\": [7], \"witness_cycle\": [0, 3, 1, 4]}"
+   ],
+   "verify_witness_bruteforce.py": [
+    true,
+    "BRUTEFORCE PASS: cayley_3_7_4_n32.json is a valid (3,7,4)-mixed graph on n=32 vertices (edges=48, arcs=224, no cycles of length 3..3, 4-cycle witness=[0, 3, 1, "
+   ],
+   "all_ok": true
+  }
+ },
+ "built": {
+  "ub_3_7_4_n32_jjkp_sec2_cube": {
+   "what": "JJKP Section 2 with the cube Q_3 (order 8 >= z = 7)",
+   "n": 32,
+   "r": 3,
+   "z": 7,
+   "g": 4,
+   "edges": 48,
+   "arcs": 224,
+   "sha256": "3c2c294a035907e0727039bcecf7d2b72e05a9ec0816b90c9d6ed4db58e41c1f",
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=32, (3,7)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=32 (3,7)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [3], \"girth\": 4, \"in_degrees\": [7], \"n\": 32, \"num_arcs\": 224, \"num_edges\": 48, \"out_degrees\": [7], \"witness_cycle\": [0, 1, 3, 2]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: ub_3_7_4_n32_jjkp_sec2_cube.json is a valid (3,7,4)-mixed graph on n=32 vertices (edges=48, arcs=224, no cycles of length 3..3, 4-cycle witness"
+    ],
+    "all_ok": true
+   }
+  },
+  "ub_3_7_4_n32_jjkp_sec2_moebius": {
+   "what": "JJKP Section 2 with the Moebius ladder on 8 vertices",
+   "n": 32,
+   "r": 3,
+   "z": 7,
+   "g": 4,
+   "edges": 48,
+   "arcs": 224,
+   "sha256": "dd23b30d5bf5e164601bcd652607d56c7bc7aa4ca5d2f319495da35d5e00b59d",
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=32, (3,7)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=32 (3,7)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [3], \"girth\": 4, \"in_degrees\": [7], \"n\": 32, \"num_arcs\": 224, \"num_edges\": 48, \"out_degrees\": [7], \"witness_cycle\": [0, 1, 5, 4]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: ub_3_7_4_n32_jjkp_sec2_moebius.json is a valid (3,7,4)-mixed graph on n=32 vertices (edges=48, arcs=224, no cycles of length 3..3, 4-cycle witn"
+    ],
+    "all_ok": true
+   }
+  },
+  "ub_4_6_4_n32_dp_thm22": {
+   "what": "source paper, Theorem 2.2 (2r + 4z = 32)",
+   "n": 32,
+   "r": 4,
+   "z": 6,
+   "g": 4,
+   "edges": 64,
+   "arcs": 192,
+   "sha256": "1ed414416644655a5042a313c6d271c053bb5478b75a2e7b9b8490cb783297fc",
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=32, (4,6)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=32 (4,6)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [4], \"girth\": 4, \"in_degrees\": [6], \"n\": 32, \"num_arcs\": 192, \"num_edges\": 64, \"out_degrees\": [6], \"witness_cycle\": [0, 16, 1, 17]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: ub_4_6_4_n32_dp_thm22.json is a valid (4,6,4)-mixed graph on n=32 vertices (edges=64, arcs=192, no cycles of length 3..3, 4-cycle witness=[0, 1"
+    ],
+    "all_ok": true
+   }
+  },
+  "ub_4_6_4_n32_adg22_k44": {
+   "what": "arXiv:2009.13709, upper-bound theorem with K_{4,4} (4 * 8 = 32, z = 6 <= 8)",
+   "n": 32,
+   "r": 4,
+   "z": 6,
+   "g": 4,
+   "edges": 64,
+   "arcs": 192,
+   "sha256": "50ca98a9df6fe93d772a4fd36100465274aa2d19bf4dc7343e747e56c76a8159",
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=32, (4,6)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=32 (4,6)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [4], \"girth\": 4, \"in_degrees\": [6], \"n\": 32, \"num_arcs\": 192, \"num_edges\": 64, \"out_degrees\": [6], \"witness_cycle\": [0, 4, 1, 5]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: ub_4_6_4_n32_adg22_k44.json is a valid (4,6,4)-mixed graph on n=32 vertices (edges=64, arcs=192, no cycles of length 3..3, 4-cycle witness=[0, "
+    ],
+    "all_ok": true
+   }
+  }
+ },
+ "certs": {
+  "cayley_2_7_4_n28.json": {
+   "sha256": "533b68de920fc3343565dec701459b9fb22c36bb2beedb66af03d4498151a375",
+   "n": 28,
+   "r": 2,
+   "z": 7,
+   "g": 4,
+   "edges": 28,
+   "arcs": 196,
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=28, (2,7)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=28 (2,7)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [2], \"girth\": 4, \"in_degrees\": [7], \"n\": 28, \"num_arcs\": 196, \"num_edges\": 28, \"out_degrees\": [7], \"witness_cycle\": [0, 1, 2, 3]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: cayley_2_7_4_n28.json is a valid (2,7,4)-mixed graph on n=28 vertices (edges=28, arcs=196, no cycles of length 3..3, 4-cycle witness=[0, 1, 2, "
+    ],
+    "all_ok": true
+   },
+   "earlier_file": "../table-entries/certs/cayley_2_7_4_n28.json",
+   "earlier_sha256": "533b68de920fc3343565dec701459b9fb22c36bb2beedb66af03d4498151a375",
+   "byte_identical_to_earlier": true,
+   "same_graph_as_earlier": true,
+   "same_graph_as_second_audit_built": {
+    "cert_2_7_4_n28_as_filed.json": true
+   }
+  },
+  "witness_Mzg_1_3_8_n28.json": {
+   "sha256": "ffd19c5b81c56c6fcbec6652914754a0c9041567c03be88017775f583a846d01",
+   "n": 28,
+   "r": 1,
+   "z": 3,
+   "g": 8,
+   "edges": 14,
+   "arcs": 84,
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=28, (1,3)-regular, girth 8"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=28 (1,3)-regular girth 8"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [1], \"girth\": 8, \"in_degrees\": [3], \"n\": 28, \"num_arcs\": 84, \"num_edges\": 14, \"out_degrees\": [3], \"witness_cycle\": [0, 1, 16, 18, 20, 22,"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: witness_Mzg_1_3_8_n28.json is a valid (1,3,8)-mixed graph on n=28 vertices (edges=14, arcs=84, no cycles of length 3..7, 8-cycle witness=[0, 1,"
+    ],
+    "all_ok": true
+   },
+   "earlier_file": "../followup/certs/witness_Mzg_1_3_8_n28.json",
+   "earlier_sha256": "10c38bc5ff5c6b9d5683dcc5b921b847e3cfe8aefc5fd1c7df275cafa78b2903",
+   "byte_identical_to_earlier": false,
+   "same_graph_as_earlier": true,
+   "same_graph_as_second_audit_built": {
+    "ub_1_3_8_n28_M.json": true
+   }
+  },
+  "witness_Mzg_1_5_6_n30.json": {
+   "sha256": "5576aa8e77a52678049a4c37bf7a9696e57d33900332b661fb96c244f9650a4c",
+   "n": 30,
+   "r": 1,
+   "z": 5,
+   "g": 6,
+   "edges": 15,
+   "arcs": 150,
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=30, (1,5)-regular, girth 6"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=30 (1,5)-regular girth 6"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [1], \"girth\": 6, \"in_degrees\": [5], \"n\": 30, \"num_arcs\": 150, \"num_edges\": 15, \"out_degrees\": [5], \"witness_cycle\": [0, 1, 4, 7, 10, 13]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: witness_Mzg_1_5_6_n30.json is a valid (1,5,6)-mixed graph on n=30 vertices (edges=15, arcs=150, no cycles of length 3..5, 6-cycle witness=[0, 1"
+    ],
+    "all_ok": true
+   },
+   "earlier_file": "../followup/certs/witness_Mzg_1_5_6_n30.json",
+   "earlier_sha256": "17eb0d7f37215037a6a8164526c31d981ded88973788b6909c47536199dc46db",
+   "byte_identical_to_earlier": false,
+   "same_graph_as_earlier": true,
+   "same_graph_as_second_audit_built": {
+    "ub_1_5_6_n30_M.json": true
+   }
+  },
+  "witness_adg3_5_8_4_n40.json": {
+   "sha256": "b7ec2a284ed4bbcc7068c9f5cd1a93e4acffb96fd40ae9a8cec3bf7ee039dba5",
+   "n": 40,
+   "r": 5,
+   "z": 8,
+   "g": 4,
+   "edges": 100,
+   "arcs": 320,
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=40, (5,8)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=40 (5,8)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [5], \"girth\": 4, \"in_degrees\": [8], \"n\": 40, \"num_arcs\": 320, \"num_edges\": 100, \"out_degrees\": [8], \"witness_cycle\": [0, 5, 1, 6]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: witness_adg3_5_8_4_n40.json is a valid (5,8,4)-mixed graph on n=40 vertices (edges=100, arcs=320, no cycles of length 3..3, 4-cycle witness=[0,"
+    ],
+    "all_ok": true
+   },
+   "earlier_file": "../followup/certs/witness_adg3_5_8_4_n40.json",
+   "earlier_sha256": "5c3f73a39fac28829cbf09cedd21c53463e0d32a41c0d213e732fe18ecd6be8c",
+   "byte_identical_to_earlier": false,
+   "same_graph_as_earlier": true,
+   "same_graph_as_second_audit_built": {
+    "ub_5_8_4_n40_adg22.json": true
+   }
+  },
+  "witness_jj25_6_7_4_n40.json": {
+   "sha256": "3da1cc1b53ddaa78abdbd3ef6426b1c23874c0bd63b0540a7b2b842fdaccef1f",
+   "n": 40,
+   "r": 6,
+   "z": 7,
+   "g": 4,
+   "edges": 120,
+   "arcs": 280,
+   "checks": {
+    "mc_graph.check": [
+     true,
+     "ok: n=40, (6,7)-regular, girth 4"
+    ],
+    "p2lib.own_check": [
+     true,
+     "ok n=40 (6,7)-regular girth 4"
+    ],
+    "verifier.py": [
+     true,
+     "PASS: {\"edge_degrees\": [6], \"girth\": 4, \"in_degrees\": [7], \"n\": 40, \"num_arcs\": 280, \"num_edges\": 120, \"out_degrees\": [7], \"witness_cycle\": [0, 20, 1, 33]}"
+    ],
+    "verify_witness_bruteforce.py": [
+     true,
+     "BRUTEFORCE PASS: witness_jj25_6_7_4_n40.json is a valid (6,7,4)-mixed graph on n=40 vertices (edges=120, arcs=280, no cycles of length 3..3, 4-cycle witness=[0,"
+    ],
+    "all_ok": true
+   },
+   "earlier_file": "../followup/certs/witness_jj25_6_7_4_n40.json",
+   "earlier_sha256": "42b48b042299de56990d838ea0e988ed0a864237a170461ecd2359bf73739980",
+   "byte_identical_to_earlier": false,
+   "same_graph_as_earlier": true,
+   "same_graph_as_second_audit_built": {
+    "ub_6_7_4_n40_jj25.json": false,
+    "ub_6_7_4_n40_dp_thm22.json": true
+   }
+  }
+ }
+}

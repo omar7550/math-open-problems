@@ -1,0 +1,74 @@
+Excerpts of arXiv:2610.14110v1 (LaTeX source mtcagesg4-15.tex, SHA-256 8e81324e41e06284dd2ef38a5ebb276f1163f36c071a412fc976af8cd2e758af,
+fetched 2026-12-01) used by the audit of session_3.  Numbering as in the excerpts of the second audit
+(../../followup/audit/prior_art/source_paper_excerpts.txt): Theorem 2.2, Theorem 6.3, two conjectures.
+
+---- Theorem 2.2 (statement, lines 754-756) ----
+\begin{theorem}\textup{\cite{JJ25}}\label{JJ_bound}
+For $r,z\geq 1$, we have $n(r,z,4) \leq 2r+4z.$
+\end{theorem}
+
+---- Theorem 6.3 (statement, lines 1528-1534) ----
+\begin{theorem}\label{thm:2z-2}
+We have $n(1,2,4)= 8$. Also, for $(r,z)\neq (1,2)$, we get:
+\begin{align*}
+r\leq 2z-2\implies &n(r,z,4)\geq 3r+2z+2,\\
+r\geq 2z-2\implies &n(r,z,4) = 2r+4z. 
+\end{align*}
+\end{theorem}
+
+---- first conjecture (lines 794-796) ----
+\begin{conjecture}\textup{\cite{BCW70}}\label{conj:BCW}
+For $z\geq 1$ and $g\geq 2$, $n(0,z,g)= z(g-1)+1$.
+\end{conjecture}
+
+---- second conjecture (lines 1175-1180) ----
+\begin{conjecture}\label{conj:1zg}
+$n(1,z,g) = N(z,g)=\begin{cases}
+z(g-1)+2 & \textup{$z$ even,}\\
+(z+1)(g-1) & \textup{$z$ odd.}\\
+\end{cases}$  
+\end{conjecture}
+
+---- literature table, row adg3 (line 297) ----
+{\sc adg3}& $n\leq g\cdot n(r,0,g)$ & $r\geq 2$, $1\leq z \leq n(r,0,g)$ & \cite{ADG22} & 2022\\
+
+---- literature table, row dp6 (lines 401-406) ----
+{\sc dp6}& $n\geq 3r+2z+2$ & 
+\begin{tabular}{@{}l@{}}
+$r\leq 2z-2$, $g=4$, \\
+$(r,z)\neq (1,2)$
+\end{tabular} & T\ref{thm:2z-2} & 2026\\
+\hline
+
+---- literature table, row dp7 (lines 407-412) ----
+{\sc dp7}& $n= 2r+4z$ & $r\geq 2z-2$, $g=4$ & T\ref{thm:2z-2} & 2026\\
+\hline
+{\sc dp8}& $n\geq 31$ & $r=4$, $z=1$, $g=5$  & Tb\ref{tab:g=5} & 2026\\
+\hline
+{\sc dp9}& $n\geq 42$ & $r=5$, $z=1$, $g=5$  & Tb\ref{tab:g=5} & 2026\\
+\hline
+
+---- lines that cite JJ25 or JJKP25: [226, 234, 347, 349, 351, 353, 358, 360, 365, 371, 374, 380, 749, 754] ----
+226: \cite{JJ25} (see [{\sc jj1}] in Table~\ref{tab:ref2}) and generalizes
+234: Jajcay \cite{JJ25} ([{\sc jj2}], [{\sc jj3}]).  We complement the
+347: {\sc jj1}& $n\leq 2r+4z$ & $r\geq 2$, $z\geq 1$, $g=4$ & \cite{JJ25} & 2025\\
+349: {\sc jj2}& $n\leq zg$ &$r=1$, $z=2k \geq 2$ & \cite{JJ25} & 2025\\
+351: {\sc jj3}& $n\leq (z+1)g$ &$r=1$, $z=2k+1 \geq 3$ & \cite{JJ25} & 2025\\
+353: % {\sc jj4}& $n \leq 2(q^{2}+q+1)$ &$r=q-1$, $z=1$, $g=6$, $q\geq 6$ & \cite{JJ25} & 2025\\
+358: \end{tabular} & \cite{JJ25} & 2025\\
+360: % {\sc jj5}& $n \leq 2(q^{3}+q^{2}+q+1)$ &$r=q-1$, $z=1$, $g=8$, $q \geq 8$& \cite{JJ25} & 2025\\
+365: \end{tabular} & \cite{JJ25} & 2025\\
+371: \end{tabular} & \cite{JJ25} & 2025\\
+374: $r=q>7$, $z\leq \left\lfloor \frac{q-2}{4} \right\rfloor$, $g=5$ & \cite{JJKP25} & 2025\\
+380: \end{tabular} & \cite{JJKP25} & 2025\\
+749: Jajcayov\'a and Jajcay \cite{JJ25} gave a construction of an
+754: \begin{theorem}\textup{\cite{JJ25}}\label{JJ_bound}
+
+---- Table 4 (n(r,z,4)), rows r = 3, 4, 5 (lines 1707-1709; columns z = 1..9) ----
+3 & \cellshbb{10}{}{2}  & \cellshb{14}{2}{20\smp}  & \cellb{18}{4}{20\smp}  & \cell{20}{4}{+}  & \cell{22}{4}{+}  & \cell{24}{4}{+}  & \cell{26}{4}{+}  & \cell{26}{2}{+}  & \cell{28}{2}{+} \\\hline
+4 & \cellshbb{12}{}{4}  & \cellshb{16}{2}{20\smp}  & \cellshb{20}{4}{20\smp}  & \cell{21}{3}{+}  & \cell{23}{3}{+}  & \cell{25}{3}{+}  & \cell{27}{3}{+}  & \cell{29}{3}{+}  & \cell{31}{3}{+} \\\hline
+5 & \cellshbb{14}{}{4}  & \cellshb{18}{2}{20\smp}  & \cellshb{22}{4}{20\smp}  & \cell{24}{4}{+}  & \cell{26}{4}{+}  & \cell{28}{4}{+}  & \cell{30}{4}{+}  & \cell{32}{4}{+}  & \cell{34}{4}{+} \\\hline
+
+Reading used in the audit: (3,7,4) is the cell \cell{26}{4}{+}, i.e. 26+ with excess 4; (4,6,4) is \cell{25}{3}{+};
+(5,8,4) is \cell{32}{4}{+}.  Theorem 6.3 at r = 3, z = 7: r <= 2z-2 = 12 holds and r >= 2z-2 fails, so the theorem
+gives n(3,7,4) >= 3*3 + 2*7 + 2 = 25 and no value.  At r = 4, z = 6: n(4,6,4) >= 26.  Theorem 2.2: n <= 2r + 4z = 34 and 32.

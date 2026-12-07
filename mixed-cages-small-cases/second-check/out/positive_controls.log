@@ -1,0 +1,35 @@
+## accept circulant C24(+-4;1,9,17) in audit formula (2,3,5) n=24 root=eb lex=
+{"accepted": true, "status": "SAT", "clauses_checked": 144680, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept circulant C24(+-4;1,9,17) in audit formula (2,3,5) n=24 root=eb lex=X
+{"accepted": true, "status": "SAT", "clauses_checked": 147080, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept circulant C24(+-4;1,9,17) in audit formula (2,3,5) n=24 root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept circulant C24(+-4;1,9,17) in audit formula (2,3,5) n=24 root=star lex=
+{"accepted": true, "status": "SAT", "clauses_checked": 144672, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept the 26-vertex (1,6,5) graph, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 200648, "violated": 0, "verifier": "ok: n=26, (1,6)-regular, girth 5", "isomorphic_to_input": true}
+## accept the 30-vertex (2,3,6) graph, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 3753788, "violated": 0, "verifier": "ok: n=30, (2,3)-regular, girth 6", "isomorphic_to_input": true}
+## accept the 25-vertex (2,3,5) graph, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 173902, "violated": 0, "verifier": "ok: n=25, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept graph 0 of found24, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept graph 5 of found24, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept graph 11 of found24, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept graph 17 of found24, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## accept graph 23 of found24, root=eb lex=XT
+{"accepted": true, "status": "SAT", "clauses_checked": 150246, "violated": 0, "verifier": "ok: n=24, (2,3)-regular, girth 5", "isomorphic_to_input": true}
+## (2,1,5) n=13: all models, three tiers
+{"n": 13, "r": 2, "z": 1, "g": 5, "root": "eb", "lex": "", "labelled": 8, "status": "c exhausted 8", "classes_girth_g": 1, "classes_girth_more": 0, "invalid_models": 0, "sec": 0.03}
+{"n": 13, "r": 2, "z": 1, "g": 5, "root": "eb", "lex": "X", "labelled": 8, "status": "c exhausted 8", "classes_girth_g": 1, "classes_girth_more": 0, "invalid_models": 0, "sec": 0.04}
+{"n": 13, "r": 2, "z": 1, "g": 5, "root": "eb", "lex": "XT", "labelled": 1, "status": "c exhausted 1", "classes_girth_g": 1, "classes_girth_more": 0, "invalid_models": 0, "sec": 0.02}
+## find a (2,3,5)-graph on 24 vertices with the audit encoder (CaDiCaL), root=eb lex=XT
+## NOTE: the optional star-tier enumeration at n=13 (limit 200000 models) was stopped by the auditor after 80 s; it is not a result.
+{"status": "SAT", "sec": 279.13, "verified": true, "verifier": "ok: n=24, (2,3)-regular, girth 5"}
+## find a (2,3,6)-graph on 30 vertices and a (1,6,5)-graph on 26 vertices
+{"status": "SAT", "sec": 2.76, "verified": true, "verifier": "ok: n=26, (1,6)-regular, girth 5"}
+{"status": "SAT", "sec": 371.97, "verified": true, "verifier": "ok: n=30, (2,3)-regular, girth 6"}
+chain5 finished

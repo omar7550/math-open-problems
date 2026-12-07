@@ -1,0 +1,14 @@
+{
+  "enum_json": "tf_235_24_enum_6666_B_tot.json",
+  "sym_break": "lex_min",
+  "use_reversal": false,
+  "card_method": "tot",
+  "base_clauses_verified": 30938,
+  "blocking_clauses_verified": 2592,
+  "all_in_24_cage_set": true,
+  "blocked_cnf_sha256": "b2f461c4f5bd0e53e7a43deb97e40b5b0e73a8b89cb2845932ddc971ff651c3f",
+  "proof_sha256": "9f5ad7a9e9ac003c983aed62b88b8f034a0a79a7c22874cccc03f0d655469a1a",
+  "drat_verified": true,
+  "min_blocked_per_cage": 2,
+  "max_blocked_per_cage": 432
+}

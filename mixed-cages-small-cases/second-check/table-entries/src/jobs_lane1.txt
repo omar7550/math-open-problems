@@ -1,0 +1,9 @@
+# girth 4, audit encoder mc_encoder.py (explicit triangle clauses, Sinz counters)
+g444_23_T1 23 4 4 4 eb - 900
+g444_23_T2 23 4 4 4 eb X 900
+g284_27_T2 27 2 8 4 eb X 900
+g284_27_T1 27 2 8 4 eb - 900
+g294_31_T2 31 2 9 4 eb X 1800
+g394_34_T2 34 3 9 4 eb X 1800
+g1194_56_T2 56 11 9 4 eb X 1800
+g884_47_T2 47 8 8 4 eb X 2400

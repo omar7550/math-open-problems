@@ -1,0 +1,357 @@
+{
+  "instance": {
+    "r": 4,
+    "z": 1,
+    "g": 5,
+    "n": 32
+  },
+  "encoder_file": "mc_encoder_p2.py",
+  "encoder_sha256": "886c106e7221d839ccf5b5738c0559e419374fa452598221a172e8b60ccc1b3b",
+  "base_cnf_sha256": "4731b485cb8b621f66ee4e17da4c141f24d0b7aa50c804a6cd9b3be15d864d2e",
+  "inductive_exact_disjoint_tautology_verified": true,
+  "base_rows": 64,
+  "refinement_steps": [
+    {
+      "from": "p2b_4_1_5_n32_second_cnc_meta.json",
+      "to": "p2b_4_1_5_n32_second_cnc_refined1_meta.json",
+      "splits": [
+        {
+          "parent_index": 15,
+          "children": 13,
+          "extra_vars": 12,
+          "rows": 4096
+        }
+      ]
+    },
+    {
+      "from": "p2b_4_1_5_n32_second_cnc_refined1_meta.json",
+      "to": "p2b_4_1_5_n32_second_cnc_refined2_meta.json",
+      "splits": [
+        {
+          "parent_index": 18,
+          "children": 10,
+          "extra_vars": 9,
+          "rows": 512
+        }
+      ]
+    },
+    {
+      "from": "p2b_4_1_5_n32_second_cnc_refined2_meta.json",
+      "to": "p2b_4_1_5_n32_second_cnc_refined3_meta.json",
+      "splits": [
+        {
+          "parent_index": 30,
+          "children": 10,
+          "extra_vars": 9,
+          "rows": 512
+        },
+        {
+          "parent_index": 33,
+          "children": 10,
+          "extra_vars": 9,
+          "rows": 512
+        }
+      ]
+    }
+  ],
+  "latest_partition": "p2b_4_1_5_n32_second_cnc_refined3_meta.json",
+  "num_cubes": 55,
+  "verified_cubes": 43,
+  "open_cubes": 12,
+  "complete": false,
+  "total_verified_proof_bytes": 4033439620,
+  "open_list": [
+    {
+      "cube_index": 18,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        194,
+        494
+      ],
+      "interrupted_drat_tag": "p2b_4_1_5_n32_second_cnc_c15_5n_6e_x30e"
+    },
+    {
+      "cube_index": 21,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        194,
+        -494,
+        -1425,
+        -1456,
+        495
+      ],
+      "interrupted_drat_tag": "p2b_4_1_5_n32_second_cnc_c15_5n_6e_x30n_x31e"
+    },
+    {
+      "cube_index": 27,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        194,
+        -494,
+        -1425,
+        -1456,
+        -495,
+        -1426,
+        -1487,
+        -117,
+        -619,
+        -1430
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 30,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        218,
+        494
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 33,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        218,
+        -494,
+        -1425,
+        -1456,
+        495
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 36,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        218,
+        -494,
+        -1425,
+        -1456,
+        -495,
+        -1426,
+        -1487,
+        117
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 39,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        218,
+        -494,
+        -1425,
+        -1456,
+        -495,
+        -1426,
+        -1487,
+        -117,
+        -619,
+        -1430
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 42,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        -218,
+        -742,
+        -1403,
+        241,
+        494
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 45,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        -218,
+        -742,
+        -1403,
+        241,
+        -494,
+        -1425,
+        -1456,
+        495
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 48,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        -218,
+        -742,
+        -1403,
+        241,
+        -494,
+        -1425,
+        -1456,
+        -495,
+        -1426,
+        -1487,
+        117
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 51,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        -218,
+        -742,
+        -1403,
+        241,
+        -494,
+        -1425,
+        -1456,
+        -495,
+        -1426,
+        -1487,
+        -117,
+        -619,
+        -1430
+      ],
+      "interrupted_drat_tag": null
+    },
+    {
+      "cube_index": 54,
+      "cube": [
+        -116,
+        -618,
+        -1399,
+        -143,
+        -649,
+        -1400,
+        -169,
+        -680,
+        -1401,
+        -194,
+        -711,
+        -1402,
+        -218,
+        -742,
+        -1403,
+        -241,
+        -773,
+        -1404
+      ],
+      "interrupted_drat_tag": null
+    }
+  ]
+}

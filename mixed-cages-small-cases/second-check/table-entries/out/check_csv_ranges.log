@@ -1,0 +1,4 @@
+ledger rows with a raised lower bound or exact_settled: 71
+admissible orders in [EB, printed entry) that have NO row in table.csv: 0 []
+orders below the printed entry whose row is not (0 solutions, progress 1): []
+csv row AT the printed entry for the 61 exact/improved rows: {('0+', 'progress<1'): 60, 'no row': 1}

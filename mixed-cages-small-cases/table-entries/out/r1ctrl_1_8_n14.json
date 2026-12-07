@@ -1,0 +1,138 @@
+{
+  "encoder": "encoder_r1_high_g.py",
+  "n": 14,
+  "r": 1,
+  "z": 1,
+  "g": 8,
+  "solver": "kissat",
+  "root_mode": "eb",
+  "sym_break": "lex_max",
+  "use_reversal": true,
+  "card_method": "tot",
+  "num_vars": 6866,
+  "num_clauses": 47660,
+  "cnf_sha256": "f3cc41be4f6234c35660980524a57596c0d97c0456904011a62eba1462e29961",
+  "status": "SAT",
+  "elapsed_sec": 0.029,
+  "verified": true,
+  "verification": {
+    "n": 14,
+    "num_edges": 7,
+    "num_arcs": 14,
+    "edge_degrees": [
+      1
+    ],
+    "out_degrees": [
+      1
+    ],
+    "in_degrees": [
+      1
+    ],
+    "girth": 8,
+    "witness_cycle": [
+      0,
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "graph": {
+    "n": 14,
+    "r": 1,
+    "z": 1,
+    "g": 8,
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "arcs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        13,
+        6
+      ]
+    ]
+  },
+  "canonical_d6": "&MW?G?GOAB??E?P??K?g?AC?BG?C?PH?C?_"
+}

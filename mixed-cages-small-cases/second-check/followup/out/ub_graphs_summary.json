@@ -1,0 +1,378 @@
+{
+ "all_ok": true,
+ "graphs": [
+  {
+   "graph": "ub_5_8_4_n40_adg22",
+   "params": [
+    5,
+    8,
+    4
+   ],
+   "order": 40,
+   "source": "arXiv:2009.13709 Theorem 'upper_bound': 4 copies of K_{5,5}, 8 of the 10 arc 1-factors j_i -> (j+k)_{i+1}, k = 0..7",
+   "mc_graph_check": [
+    true,
+    "ok: n=40, (5,8)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 40,
+     "degree_triples": [
+      [
+       5,
+       8,
+       8
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      5,
+      1,
+      6,
+      0
+     ],
+     "edges": 100,
+     "arcs": 320
+    }
+   ],
+   "sha256": "1963d0e3b73cee01b9d890ed9d707cd4b22504392ff99f6c14538fb96eac796a",
+   "same_construction_all_zprime_1_to_10_own_check": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true
+   }
+  },
+  {
+   "graph": "ub_6_7_4_n40_jj25",
+   "params": [
+    6,
+    7,
+    4
+   ],
+   "order": 40,
+   "source": "Jajcayova-Jajcay 2025, Theorem 3.3: K_{20,20}, matchings x_i y_{i+k} (k = 0..5) undirected, the 14-regular rest oriented along a closed Eulerian trail",
+   "mc_graph_check": [
+    true,
+    "ok: n=40, (6,7)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 40,
+     "degree_triples": [
+      [
+       6,
+       7,
+       7
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      20,
+      2,
+      21,
+      0
+     ],
+     "edges": 120,
+     "arcs": 280
+    }
+   ],
+   "sha256": "9776dd0658f2e92e97e119c9859ac0a39bcb104e77724ecbf162e7aad04a5f7e",
+   "components_of_2z_factor": 1
+  },
+  {
+   "graph": "ub_6_7_4_n40_dp_thm22",
+   "params": [
+    6,
+    7,
+    4
+   ],
+   "order": 40,
+   "source": "arXiv:2610.14110v1, Theorem 2.2 (the same bound with an explicit rule): x_i ~ y_{i+a} (a = 0..5), x_i -> y_{i+a} (a = 6..12), y_{i+a} -> x_i (a = 13..19), indices mod 20",
+   "mc_graph_check": [
+    true,
+    "ok: n=40, (6,7)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 40,
+     "degree_triples": [
+      [
+       6,
+       7,
+       7
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      20,
+      1,
+      21,
+      0
+     ],
+     "edges": 120,
+     "arcs": 280
+    }
+   ],
+   "sha256": "5a05c8b040e4a039c57ab2d997e41d06d77da6f2b7242693bb71a48efcc39214"
+  },
+  {
+   "graph": "ub_11_6_4_n46_jj25",
+   "params": [
+    11,
+    6,
+    4
+   ],
+   "order": 46,
+   "source": "Jajcayova-Jajcay 2025, Theorem 3.3 with r = 11, z = 6 (K_{23,23})",
+   "mc_graph_check": [
+    true,
+    "ok: n=46, (11,6)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 46,
+     "degree_triples": [
+      [
+       11,
+       6,
+       6
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      23,
+      2,
+      24,
+      0
+     ],
+     "edges": 253,
+     "arcs": 276
+    }
+   ],
+   "sha256": "0b53d0f8b9af3d3b7ed3354a7b02c7a8b6e387e9286ed543002fd142b9557f70",
+   "components_of_2z_factor": 1
+  },
+  {
+   "graph": "ub_11_6_4_n46_dp_thm22",
+   "params": [
+    11,
+    6,
+    4
+   ],
+   "order": 46,
+   "source": "arXiv:2610.14110v1, Theorem 2.2 with r = 11, z = 6",
+   "mc_graph_check": [
+    true,
+    "ok: n=46, (11,6)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 46,
+     "degree_triples": [
+      [
+       11,
+       6,
+       6
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      23,
+      1,
+      24,
+      0
+     ],
+     "edges": 253,
+     "arcs": 276
+    }
+   ],
+   "sha256": "2667a1cb7784609b4c4d543fe3202a30765ff4dd6eebd1ff738dc17756917c29"
+  },
+  {
+   "graph": "ub_1_5_6_n30_M",
+   "params": [
+    1,
+    5,
+    6
+   ],
+   "order": 30,
+   "source": "arXiv:2610.14110v1 Definition 4.1 / Theorem 4.2: circulant M(5,6)",
+   "mc_graph_check": [
+    true,
+    "ok: n=30, (1,5)-regular, girth 6"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 30,
+     "degree_triples": [
+      [
+       1,
+       5,
+       5
+      ]
+     ],
+     "girth": 6,
+     "shortest_cycle": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      0
+     ],
+     "edges": 15,
+     "arcs": 150
+    }
+   ],
+   "sha256": "9b2a2710058deffc0eaaf17a233b226eee248bdd7a8d4ff0fbd5c899e9d8e1d2",
+   "N": 30,
+   "m": 15,
+   "arc_jumps": [
+    1,
+    2,
+    3,
+    16,
+    17
+   ],
+   "edge_jump": 15
+  },
+  {
+   "graph": "ub_1_3_8_n28_M",
+   "params": [
+    1,
+    3,
+    8
+   ],
+   "order": 28,
+   "source": "arXiv:2610.14110v1 Definition 4.1 / Theorem 4.2: circulant M(3,8)",
+   "mc_graph_check": [
+    true,
+    "ok: n=28, (1,3)-regular, girth 8"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 28,
+     "degree_triples": [
+      [
+       1,
+       3,
+       3
+      ]
+     ],
+     "girth": 8,
+     "shortest_cycle": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      0
+     ],
+     "edges": 14,
+     "arcs": 84
+    }
+   ],
+   "sha256": "915b60d42086bcecf1a41bcd6d0337e1783133d9a6bdcce721ea3f1e1cf4dde1",
+   "N": 28,
+   "m": 14,
+   "arc_jumps": [
+    1,
+    2,
+    15
+   ],
+   "edge_jump": 14
+  },
+  {
+   "graph": "cert_2_7_4_n28_as_filed",
+   "params": [
+    2,
+    7,
+    4
+   ],
+   "order": 28,
+   "source": "certificate cayley_2_7_4_n28.json of the first tranche (circulant Z_28, edges +-8, arcs 1 mod 4)",
+   "mc_graph_check": [
+    true,
+    "ok: n=28, (2,7)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 28,
+     "degree_triples": [
+      [
+       2,
+       7,
+       7
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      1,
+      2,
+      3,
+      0
+     ],
+     "edges": 28,
+     "arcs": 196
+    }
+   ],
+   "sha256": "ba47d74eed57eae77498780e79578abc3f8325a014aea20f17e5c1bfc4e03520",
+   "cert_file_sha256": "533b68de920fc3343565dec701459b9fb22c36bb2beedb66af03d4498151a375"
+  },
+  {
+   "graph": "ub_2_7_4_n28_C4_C7",
+   "params": [
+    2,
+    7,
+    4
+   ],
+   "order": 28,
+   "source": "four copies of C_7 with all 49 arcs between consecutive copies (the construction of arXiv:2009.13709 / Ann. Comb. 2025 Section 2 with a 7-cycle in place of an (r,4)-graph)",
+   "mc_graph_check": [
+    true,
+    "ok: n=28, (2,7)-regular, girth 4"
+   ],
+   "own_check": [
+    true,
+    {
+     "n": 28,
+     "degree_triples": [
+      [
+       2,
+       7,
+       7
+      ]
+     ],
+     "girth": 4,
+     "shortest_cycle": [
+      7,
+      14,
+      21,
+      0
+     ],
+     "edges": 28,
+     "arcs": 196
+    }
+   ],
+   "sha256": "f0aba2f83ba29d25a273510e21e2c483daf67a10fdd7c5c6f58d72e208532ce4",
+   "certificate_is_this_graph_under_x_to_(x mod 4, x mod 7)": true
+  }
+ ]
+}

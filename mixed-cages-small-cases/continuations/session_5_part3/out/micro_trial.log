@@ -1,0 +1,22 @@
+[2026-12-02T06:23:23Z] START mt_224_11_second (micro_trial: (2,2,4) n=11, mc_encoder_plus.py, T3+ (root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:23Z] DONE mt_224_11_second: UNSAT wall=0.03s cpu=0.03s drat=0.11s drat_rc=0 proof=0.1MB verified=True
+[2026-12-02T06:23:23Z] START mt_224_11_primary (micro_trial: (2,2,4) n=11, encoder.py, Option A (eb, lex_max, reversal, tot), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:23Z] DONE mt_224_11_primary: UNSAT wall=0.03s cpu=0.03s drat=0.11s drat_rc=0 proof=0.1MB verified=True
+[2026-12-02T06:23:23Z] START mt_224_12_second (micro_trial: (2,2,4) n=12, mc_encoder_plus.py, T3+ (root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:23Z] DONE mt_224_12_second: SAT wall=0.06s cpu=0.03s drat=0.0s drat_rc=None proof=0.0MB verified=False sat_all_ok=True
+[2026-12-02T06:23:23Z] START mt_224_12_primary (micro_trial: (2,2,4) n=12, encoder.py, Option A (eb, lex_max, reversal, tot), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:23Z] DONE mt_224_12_primary: SAT wall=0.06s cpu=0.03s drat=0.0s drat_rc=None proof=0.0MB verified=False sat_all_ok=True
+[2026-12-02T06:23:24Z] START mt_136_14_second (micro_trial: (1,3,6) n=14, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:24Z] DONE mt_136_14_second: UNSAT wall=0.06s cpu=0.05s drat=0.17s drat_rc=0 proof=0.4MB verified=True
+[2026-12-02T06:23:24Z] START mt_136_14_primary (micro_trial: (1,3,6) n=14, encoder_r1_high_g.py, Option A (r1_high_g, eb, lex_max, reversal, tot), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:24Z] DONE mt_136_14_primary: UNSAT wall=0.03s cpu=0.02s drat=0.17s drat_rc=0 proof=0.2MB verified=True
+[2026-12-02T06:23:24Z] START mt_126_12_second (micro_trial: (1,2,6) n=12, mc_encoder_walk.py, T3 (walk, root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:24Z] DONE mt_126_12_second: SAT wall=0.02s cpu=0.01s drat=0.0s drat_rc=None proof=0.0MB verified=False sat_all_ok=True
+[2026-12-02T06:23:24Z] START mt_126_12_primary (micro_trial: (1,2,6) n=12, encoder_r1_high_g.py, Option A (r1_high_g, eb, lex_max, reversal, tot), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:24Z] DONE mt_126_12_primary: SAT wall=0.01s cpu=0.01s drat=0.0s drat_rc=None proof=0.0MB verified=False sat_all_ok=True
+[2026-12-02T06:23:24Z] START mt_115_9_third (micro_trial: (1,1,5) n=9, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:25Z] DONE mt_115_9_third: UNSAT wall=0.01s cpu=0.0s drat=0.11s drat_rc=0 proof=0.0MB verified=True
+[2026-12-02T06:23:25Z] START mt_115_10_third (micro_trial: (1,1,5) n=10, mc_encoder_p2.py, T3+ (p2, root=eb, lex=XT), tl=60s, load=1.38 1.24 2.39)
+[2026-12-02T06:23:25Z] DONE mt_115_10_third: SAT wall=0.03s cpu=0.03s drat=0.0s drat_rc=None proof=0.0MB verified=False sat_all_ok=True
+CnC test PASS: 16 tautological cubes (pair_4way)
+ALL 10 MICRO-TRIAL CASES + CNC TAUTOLOGY CHECK PASSED!

@@ -1,0 +1,93 @@
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c 
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c 
+c Version 4.0.4 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+c gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 -W -Wall -O3 -DNDEBUG
+c Mon Nov 30 23:34:34 EST 2026 Linux this host 7.0.0-44-generic x86_64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   <scratch>/g2_2_5_6_n32_audit/proof.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   <scratch>/g2_2_5_6_n32_audit/f.cnf
+c
+c parsed 'p cnf 154697 5375701' header
+c closing input after reading 166054432 bytes (158 MB)
+c finished parsing after 1.28 seconds
+c
+c ---- [ solving ] -----------------------------------------------------------
+c [... 172 search lines omitted by the audit ...]
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c          27.58   75.59 %  probe
+c          18.32   50.22 %  preprocess
+c          18.22   49.95 %  congruence
+c           9.74   26.70 %  simplify
+c           7.04   19.29 %  search
+c           6.52   17.86 %  factor
+c           4.55   12.46 %  focused
+c           2.49    6.83 %  stable
+c           1.44    3.95 %  vivify
+c           1.28    3.52 %  parse
+c           0.75    2.05 %  substitute
+c           0.37    1.01 %  sweep
+c           0.17    0.45 %  backbone
+c           0.12    0.34 %  walking
+c           0.11    0.31 %  transitive
+c           0.10    0.27 %  lucky
+c           0.05    0.15 %  reduce
+c =============================================
+c          36.49  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c chronological:                          138                1 %  conflicts
+c conflicts:                            13436              368.25 per second
+c congruent:                              269                0 %  variables
+c decisions:                            60509                4.50 per conflict
+c factored:                                 5                0 %  variables
+c iterations:                              76                0 %  variables
+c propagations:                      94459866          2588912    per second
+c reductions:                               7             1919    interval
+c reordered:                                1            13436    interval
+c rephased:                                 3             4479    interval
+c restarts:                               723               19    interval
+c substituted:                            270                0 %  variables
+c switched:                                 6             2239    interval
+c vivified:                              1066               31 %  checks
+c walks:                                    1            13436    interval
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 2 used 6137 clauses 25.46% accumulated 69.29% tier1
+c focused glue 3 used 3200 clauses 13.28% accumulated 82.57%
+c focused glue 4 used 1809 clauses  7.50% accumulated 90.07% tier2
+c
+c stable glue 3   used 2077 clauses 10.35% accumulated 57.46% tier1
+c stable glue 4   used 1715 clauses  8.54% accumulated 66.00%
+c stable glue 5-7 used 3667 clauses 18.27% accumulated 84.27%
+c stable glue 8   used  672 clauses  3.35% accumulated 87.62%
+c stable glue 9   used  593 clauses  2.95% accumulated 90.57% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:        385552384 bytes        368 MB
+c process-time:                            36s              36.49 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20

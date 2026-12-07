@@ -1,0 +1,265 @@
+[
+  {
+    "instance": {
+      "r": 5,
+      "z": 8,
+      "g": 4,
+      "n": 40
+    },
+    "cert_file": "certs/witness_adg3_5_8_4_n40.json",
+    "cert_sha256": "b7ec2a284ed4bbcc7068c9f5cd1a93e4acffb96fd40ae9a8cec3bf7ee039dba5",
+    "num_edges": 100,
+    "num_arcs": 320,
+    "source": "G. Araujo-Pardo, C. M. De la Cruz, D. Gonzalez-Moreno, arXiv:2009.13709 (order 8r for z <= 2r)",
+    "construction": "C_4[K_{r,r}] minus (2r - z) inter-fiber perfect matchings",
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 40,
+          "num_edges": 100,
+          "num_arcs": 320,
+          "edge_degrees": [
+            5
+          ],
+          "out_degrees": [
+            8
+          ],
+          "in_degrees": [
+            8
+          ],
+          "girth": 4,
+          "witness_cycle": [
+            0,
+            5,
+            1,
+            6
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "returncode": 0,
+        "stdout": "BRUTEFORCE PASS: witness_adg3_5_8_4_n40.json is a valid (5,8,4)-mixed graph on n=40 vertices (edges=100, arcs=320, no cycles of length 3..3, 4-cycle witness=[0, 5, 1, 6])",
+        "stderr": ""
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=40, (5,8)-regular, girth 4"
+      },
+      "all_ok": true
+    }
+  },
+  {
+    "instance": {
+      "r": 6,
+      "z": 7,
+      "g": 4,
+      "n": 40
+    },
+    "cert_file": "certs/witness_jj25_6_7_4_n40.json",
+    "cert_sha256": "3da1cc1b53ddaa78abdbd3ef6426b1c23874c0bd63b0540a7b2b842fdaccef1f",
+    "num_edges": 120,
+    "num_arcs": 280,
+    "source": "T. B. Jajcayova and R. Jajcay, Art Discrete Appl. Math. (2025), Theorem 3.3 (quoted as Theorem 2.2 in arXiv:2610.14110)",
+    "construction": "Bipartite mixed (r, z, 4)-graph on 2(r + 2z) vertices",
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 40,
+          "num_edges": 120,
+          "num_arcs": 280,
+          "edge_degrees": [
+            6
+          ],
+          "out_degrees": [
+            7
+          ],
+          "in_degrees": [
+            7
+          ],
+          "girth": 4,
+          "witness_cycle": [
+            0,
+            20,
+            1,
+            33
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "returncode": 0,
+        "stdout": "BRUTEFORCE PASS: witness_jj25_6_7_4_n40.json is a valid (6,7,4)-mixed graph on n=40 vertices (edges=120, arcs=280, no cycles of length 3..3, 4-cycle witness=[0, 20, 1, 21])",
+        "stderr": ""
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=40, (6,7)-regular, girth 4"
+      },
+      "all_ok": true
+    }
+  },
+  {
+    "instance": {
+      "r": 1,
+      "z": 5,
+      "g": 6,
+      "n": 30
+    },
+    "cert_file": "certs/witness_Mzg_1_5_6_n30.json",
+    "cert_sha256": "5576aa8e77a52678049a4c37bf7a9696e57d33900332b661fb96c244f9650a4c",
+    "num_edges": 15,
+    "num_arcs": 150,
+    "source": "C. M. De la Cruz and M. A. Pizana, arXiv:2610.14110, Theorem 4.2",
+    "construction": "Circulant M(5, 6) on Z_30",
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 30,
+          "num_edges": 15,
+          "num_arcs": 150,
+          "edge_degrees": [
+            1
+          ],
+          "out_degrees": [
+            5
+          ],
+          "in_degrees": [
+            5
+          ],
+          "girth": 6,
+          "witness_cycle": [
+            0,
+            1,
+            4,
+            7,
+            10,
+            13
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "returncode": 0,
+        "stdout": "BRUTEFORCE PASS: witness_Mzg_1_5_6_n30.json is a valid (1,5,6)-mixed graph on n=30 vertices (edges=15, arcs=150, no cycles of length 3..5, 6-cycle witness=[0, 1, 4, 7, 10, 13])",
+        "stderr": ""
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=30, (1,5)-regular, girth 6"
+      },
+      "all_ok": true
+    }
+  },
+  {
+    "instance": {
+      "r": 1,
+      "z": 3,
+      "g": 8,
+      "n": 28
+    },
+    "cert_file": "certs/witness_Mzg_1_3_8_n28.json",
+    "cert_sha256": "ffd19c5b81c56c6fcbec6652914754a0c9041567c03be88017775f583a846d01",
+    "num_edges": 14,
+    "num_arcs": 84,
+    "source": "C. M. De la Cruz and M. A. Pizana, arXiv:2610.14110, Theorem 4.2",
+    "construction": "Circulant M(3, 8) on Z_28",
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 28,
+          "num_edges": 14,
+          "num_arcs": 84,
+          "edge_degrees": [
+            1
+          ],
+          "out_degrees": [
+            3
+          ],
+          "in_degrees": [
+            3
+          ],
+          "girth": 8,
+          "witness_cycle": [
+            0,
+            1,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "returncode": 0,
+        "stdout": "BRUTEFORCE PASS: witness_Mzg_1_3_8_n28.json is a valid (1,3,8)-mixed graph on n=28 vertices (edges=14, arcs=84, no cycles of length 3..7, 8-cycle witness=[0, 1, 3, 5, 7, 9, 11, 13])",
+        "stderr": ""
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=28, (1,3)-regular, girth 8"
+      },
+      "all_ok": true
+    }
+  },
+  {
+    "instance": {
+      "r": 2,
+      "z": 7,
+      "g": 4,
+      "n": 28
+    },
+    "cert_file": "certs/cayley_2_7_4_n28.json",
+    "prior_cert_file": "table-entries/certs/cayley_2_7_4_n28.json",
+    "cert_sha256": "533b68de920fc3343565dec701459b9fb22c36bb2beedb66af03d4498151a375",
+    "num_edges": 28,
+    "num_arcs": 196,
+    "source": "Lexicographic product of directed C_4 with C_7 (Jajcayova-Jajcay-Kiss-Porupsanszki, Ann. Comb. 30 (2026) 797-815, Sec. 2 applied to C_7); byte-identical copy of table-entries/certs/cayley_2_7_4_n28.json",
+    "construction": "Circulant Z_28(SE=[8, 20]; SA=[1, 5, 9, 13, 17, 21, 25])",
+    "verification": {
+      "verifier_py": {
+        "ok": true,
+        "info": {
+          "n": 28,
+          "num_edges": 28,
+          "num_arcs": 196,
+          "edge_degrees": [
+            2
+          ],
+          "out_degrees": [
+            7
+          ],
+          "in_degrees": [
+            7
+          ],
+          "girth": 4,
+          "witness_cycle": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "verify_witness_bruteforce_py": {
+        "ok": true,
+        "returncode": 0,
+        "stdout": "BRUTEFORCE PASS: cayley_2_7_4_n28.json is a valid (2,7,4)-mixed graph on n=28 vertices (edges=28, arcs=196, no cycles of length 3..3, 4-cycle witness=[0, 1, 2, 3])",
+        "stderr": ""
+      },
+      "mc_graph_py": {
+        "ok": true,
+        "message": "ok: n=28, (2,7)-regular, girth 4"
+      },
+      "all_ok": true
+    },
+    "prior_file_verification_all_ok": true
+  }
+]

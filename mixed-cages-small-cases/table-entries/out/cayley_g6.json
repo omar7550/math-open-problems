@@ -1,0 +1,56 @@
+{
+  "targets_scanned": 12,
+  "max_n": 75,
+  "include_nonabelian": true,
+  "elapsed_sec": 473.054,
+  "num_hits": 2,
+  "hits": [
+    {
+      "r": 3,
+      "z": 2,
+      "g": 6,
+      "paper_n": 38,
+      "effective_lb": 38,
+      "printed_ub": 84,
+      "cayley_n": 48,
+      "group": "Z8:k3_Z6",
+      "SE": [
+        3,
+        5,
+        24
+      ],
+      "SA": [
+        10,
+        14
+      ],
+      "girth_verified": 6,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_3_2_6_n48.json"
+    },
+    {
+      "r": 3,
+      "z": 3,
+      "g": 6,
+      "paper_n": 40,
+      "effective_lb": 40,
+      "printed_ub": 84,
+      "cayley_n": 54,
+      "group": "Z3:k2_Z18",
+      "SE": [
+        9,
+        28,
+        45
+      ],
+      "SA": [
+        5,
+        23,
+        41
+      ],
+      "girth_verified": 6,
+      "meets_lb": false,
+      "improves_ub": true,
+      "cert_file": "cayley_3_3_6_n54.json"
+    }
+  ]
+}

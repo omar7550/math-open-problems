@@ -1,0 +1,25 @@
+step 1 done
+orbit of graph 0 done {'index': 0, 'aut_order': 10368, 'labelled_copies_on_H': 48, 'models_B_lexmin_norev': 2, 'models_A_lexmax_rev': 1} 15.3
+orbit of graph 1 done {'index': 1, 'aut_order': 864, 'labelled_copies_on_H': 576, 'models_B_lexmin_norev': 16, 'models_A_lexmax_rev': 8} 30.5
+orbit of graph 2 done {'index': 2, 'aut_order': 288, 'labelled_copies_on_H': 1728, 'models_B_lexmin_norev': 32, 'models_A_lexmax_rev': 16} 44.8
+orbit of graph 3 done {'index': 3, 'aut_order': 48, 'labelled_copies_on_H': 10368, 'models_B_lexmin_norev': 96, 'models_A_lexmax_rev': 48} 56.4
+orbit of graph 4 done {'index': 4, 'aut_order': 4, 'labelled_copies_on_H': 124416, 'models_B_lexmin_norev': 432, 'models_A_lexmax_rev': 216} 66.0
+orbit of graph 5 done {'index': 5, 'aut_order': 432, 'labelled_copies_on_H': 1152, 'models_B_lexmin_norev': 24, 'models_A_lexmax_rev': 12} 75.9
+orbit of graph 6 done {'index': 6, 'aut_order': 72, 'labelled_copies_on_H': 6912, 'models_B_lexmin_norev': 72, 'models_A_lexmax_rev': 36} 87.2
+orbit of graph 7 done {'index': 7, 'aut_order': 144, 'labelled_copies_on_H': 3456, 'models_B_lexmin_norev': 48, 'models_A_lexmax_rev': 24} 100.1
+orbit of graph 8 done {'index': 8, 'aut_order': 144, 'labelled_copies_on_H': 3456, 'models_B_lexmin_norev': 36, 'models_A_lexmax_rev': 18} 113.1
+orbit of graph 9 done {'index': 9, 'aut_order': 12, 'labelled_copies_on_H': 41472, 'models_B_lexmin_norev': 216, 'models_A_lexmax_rev': 108} 125.0
+orbit of graph 10 done {'index': 10, 'aut_order': 24, 'labelled_copies_on_H': 20736, 'models_B_lexmin_norev': 144, 'models_A_lexmax_rev': 72} 136.5
+orbit of graph 11 done {'index': 11, 'aut_order': 24, 'labelled_copies_on_H': 20736, 'models_B_lexmin_norev': 144, 'models_A_lexmax_rev': 72} 148.3
+orbit of graph 12 done {'index': 12, 'aut_order': 144, 'labelled_copies_on_H': 3456, 'models_B_lexmin_norev': 48, 'models_A_lexmax_rev': 24} 160.5
+orbit of graph 13 done {'index': 13, 'aut_order': 144, 'labelled_copies_on_H': 3456, 'models_B_lexmin_norev': 48, 'models_A_lexmax_rev': 24} 172.1
+orbit of graph 14 done {'index': 14, 'aut_order': 24, 'labelled_copies_on_H': 20736, 'models_B_lexmin_norev': 144, 'models_A_lexmax_rev': 72} 181.3
+orbit of graph 15 done {'index': 15, 'aut_order': 48, 'labelled_copies_on_H': 10368, 'models_B_lexmin_norev': 96, 'models_A_lexmax_rev': 48} 189.6
+orbit of graph 16 done {'index': 16, 'aut_order': 576, 'labelled_copies_on_H': 864, 'models_B_lexmin_norev': 16, 'models_A_lexmax_rev': 8} 198.1
+orbit of graph 17 done {'index': 17, 'aut_order': 48, 'labelled_copies_on_H': 10368, 'models_B_lexmin_norev': 96, 'models_A_lexmax_rev': 48} 208.6
+orbit of graph 18 done {'index': 18, 'aut_order': 16, 'labelled_copies_on_H': 31104, 'models_B_lexmin_norev': 144, 'models_A_lexmax_rev': 72} 216.9
+orbit of graph 19 done {'index': 19, 'aut_order': 8, 'labelled_copies_on_H': 62208, 'models_B_lexmin_norev': 162, 'models_A_lexmax_rev': 81} 225.1
+orbit of graph 20 done {'index': 20, 'aut_order': 8, 'labelled_copies_on_H': 62208, 'models_B_lexmin_norev': 288, 'models_A_lexmax_rev': 144} 233.1
+orbit of graph 21 done {'index': 21, 'aut_order': 96, 'labelled_copies_on_H': 5184, 'models_B_lexmin_norev': 64, 'models_A_lexmax_rev': 32} 240.7
+orbit of graph 22 done {'index': 22, 'aut_order': 16, 'labelled_copies_on_H': 31104, 'models_B_lexmin_norev': 192, 'models_A_lexmax_rev': 96} 248.6
+orbit of graph 23 done {'index': 23, 'aut_order': 128, 'labelled_copies_on_H': 3888, 'models_B_lexmin_norev': 32, 'models_A_lexmax_rev': 16} 256.1

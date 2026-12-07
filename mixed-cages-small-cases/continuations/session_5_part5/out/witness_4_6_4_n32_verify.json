@@ -1,0 +1,37 @@
+{
+  "verifier_py": {
+    "ok": true,
+    "info": {
+      "n": 32,
+      "num_edges": 64,
+      "num_arcs": 192,
+      "edge_degrees": [
+        4
+      ],
+      "out_degrees": [
+        6
+      ],
+      "in_degrees": [
+        6
+      ],
+      "girth": 4,
+      "witness_cycle": [
+        0,
+        16,
+        1,
+        17
+      ]
+    }
+  },
+  "verify_witness_bruteforce_py": {
+    "ok": true,
+    "stdout": "BRUTEFORCE PASS: witness_4_6_4_n32.json is a valid (4,6,4)-mixed graph on n=32 vertices (edges=64, arcs=192, no cycles of length 3..3, 4-cycle witness=[0, 16, 1, 17])",
+    "stderr": "",
+    "returncode": 0
+  },
+  "mc_graph_py": {
+    "ok": true,
+    "message": "ok: n=32, (4,6)-regular, girth 4"
+  },
+  "all_ok": true
+}

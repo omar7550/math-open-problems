@@ -1,0 +1,5 @@
+own graph: ok: n=24, (2,3)-regular, girth 5
+isomorphic to bundle graph number: [8]
+converse isomorphic to bundle graph number: [8]
+self-converse: True
+own (1,6,5) n=26 graph: ok: n=26, (1,6)-regular, girth 5 | isomorphic to M(6,5): True

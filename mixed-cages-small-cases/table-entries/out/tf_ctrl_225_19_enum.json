@@ -1,0 +1,285 @@
+{
+  "results": [
+    {
+      "parts": [
+        19
+      ],
+      "n": 19,
+      "r": 2,
+      "z": 2,
+      "g": 5,
+      "sym_break": "lex_max",
+      "use_reversal": true,
+      "card_method": "tot",
+      "num_vars": 3379,
+      "num_clauses_base": 11375,
+      "solve_calls": 2,
+      "blocked_clauses_count": 1,
+      "exhausted": true,
+      "non_isomorphic_count": 1,
+      "elapsed_sec": 0.593,
+      "graphs": [
+        {
+          "n": 19,
+          "r": 2,
+          "z": 2,
+          "g": 5,
+          "parts": [
+            19
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              17,
+              18
+            ]
+          ],
+          "arcs": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              7,
+              14
+            ],
+            [
+              7,
+              15
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              9,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              5
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              17,
+              6
+            ],
+            [
+              18,
+              6
+            ],
+            [
+              18,
+              7
+            ]
+          ],
+          "canonical_d6": "&R]??P??x?@_Oo_OgC?`c?PH?oo?Oa_EOCDo@O@Oo@OG?QQAO__aCc@ODOOOc@?",
+          "girth_verified": 5,
+          "witness_cycle": [
+            0,
+            1,
+            9,
+            17,
+            18
+          ]
+        }
+      ],
+      "final_unsat_cert": {
+        "status": "UNSAT",
+        "elapsed_sec": 0.48,
+        "cnf_sha256": "f6f787f7db814ee995de28d0240cecbea3928ce7977fae2f34611606fc10fbf2",
+        "proof_sha256": "21621f53a2391b968602612a89be191837d1e4a1536461e8dfeeaf52d0320e22",
+        "proof_bytes": 1059256,
+        "drat_verified": true,
+        "drat_elapsed_sec": 0.339,
+        "drat_tail": "c 1248 RAT lemmas in core; 2475 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.331 seconds"
+      }
+    }
+  ]
+}

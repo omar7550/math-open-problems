@@ -1,0 +1,90 @@
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c 
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c 
+c Version 4.0.4 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+c gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -W -Wall -O3 -DCOMPACT -DNDEBUG
+c Tue Dec 1 11:40:08 CET 2026 Linux the compute server 6.8.0-151-generic x86_64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   <scratch>/work/j1_4_5_6_n57_third/proof.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   <scratch>/work/j1_4_5_6_n57_third/f.cnf
+c
+c parsed 'p cnf 1084250 2776131' header
+c closing input after reading 54264413 bytes (52 MB)
+c finished parsing after 0.69 seconds
+c
+c ---- [ solving ] -----------------------------------------------------------
+c
+c seconds  switched rate     size/glue tier1    binary             remaining
+c         MB reductions conflicts size  tier2        irredundant
+c          level restarts redundant glue  trail              variables
+c
+c *  0.69 185 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 1191172 1522454 670931 62%
+c (  0.78 190 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 1191172 1522454 670931 62%
+c .  0.95 145 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 916621 525411 670931 62%
+c c  1.30 141 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 917773 519154 670200 62%
+c d  1.38 142 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 916311 519154 670200 62%
+c )  1.54 146 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 915217 519154 670200 62%
+c {  1.61 147 0 0 0  0 0   0   0 0.0 0 0 2 6 0% 915217 519154 670200 62%
+c i  1.66 147 269 0 0  0 30  30   8 1.7 3 2 2 6 8% 915234 519154 670198 62%
+c i  1.66 147 255 0 0  0 26  34   8 1.7 3 2 2 6 8% 915237 519154 670089 62%
+c i  1.66 147 245 0 0  0 24  38   8 1.8 3 1 2 6 7% 915237 519154 669494 62%
+c }  1.68 147 215 0 0  0 18  57  11 1.7 3 1 2 3 6% 915243 519154 635037 59%
+c 0  1.68 147 215 0 0  0 18  57  11 1.7 3 1 2 3 6% 915243 519154 635037 59%
+c
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c           0.76   45.44 %  preprocess
+c           0.69   40.90 %  parse
+c           0.60   35.57 %  probe
+c           0.35   20.91 %  congruence
+c           0.17    9.85 %  lucky
+c           0.16    9.39 %  substitute
+c           0.08    4.64 %  sweep
+c           0.06    3.71 %  search
+c           0.06    3.71 %  focused
+c           0.01    0.63 %  backbone
+c           0.00    0.00 %  simplify
+c =============================================
+c           1.68  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c chronological:                           17               30 %  conflicts
+c conflicts:                               57               33.97 per second
+c congruent:                              731                0 %  variables
+c decisions:                              931               16.33 per conflict
+c iterations:                               7                0 %  variables
+c propagations:                       2391280          1425111    per second
+c substituted:                            731                0 %  variables
+c switched:                                 0                0    interval
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 2 used 9 clauses 56.25% accumulated 68.75% tier1
+c focused glue 3 used 5 clauses 31.25% accumulated 100.00% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:        212193280 bytes        202 MB
+c process-time:                             2s               1.68 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20

@@ -1,0 +1,52 @@
+ledger rows 233 declared 233 counts {'exact_order_count_open': 96, 'exact_settled': 34, 'improved_both': 3, 'exact_from_paper_thms': 7, 'improved_lb_sat': 24, 'exact_prev_tranche': 3, 'improved_ub': 9, 'unknown': 54, 'explicit_witness_for_stated_bound': 3}
+recount    {'exact_order_count_open': 96, 'exact_settled': 34, 'improved_both': 3, 'exact_from_paper_thms': 7, 'improved_lb_sat': 24, 'exact_prev_tranche': 3, 'improved_ub': 9, 'unknown': 54, 'explicit_witness_for_stated_bound': 3}
+paper '+' entries (r>=1): 233  ledger: 233  missing in ledger: []  extra in ledger: []
+rows whose paper_lb or EB disagree with the LaTeX source: []
+
+-- girth 4: ledger against Theorem 6.3 + parity (rows where the ledger's final value contradicts the theorem)
+   (0 rows)
+
+-- order ranges: every admissible order from the starting bound to final_lb-1 must be in the manifest
+entries with raised lower bound: 70 ; starting above the printed table entry: 42
+gaps: [((1, 6, 5), 'start 24 final_lb 26 missing [24]'), ((2, 3, 6), 'start 27 final_lb 30 missing [27, 28, 29]')]
+orders in the needed ranges with ONE option set: 137 of 198
+decisive (last) orders with one option set: [((1, 6, 5), 24), ((2, 3, 6), 29)]
+
+-- authors' table.csv: for each ledger row, is every order below the printed entry exhausted?
+rows not fully exhausted below the printed entry: [] (0)
+
+-- the 34 exact_settled rows: paper cell / csv at printed order / needed orders / option sets at each
+(1, 9, 4) paper 28_6^+ | csv@28 ('0+', '4.85 days', '0.007891136934136405') | ub_src 30 [ahm6]/Thm 4.2 | final 30 30 | need [(28, 2)]
+(2, 6, 4) paper 24_6^+ | csv@24 None | ub_src 28 Thm 2.2 [jj1] | final 24 24 | need []
+(2, 8, 4) paper 25_3^+ | csv@25 ('0+', '1.00 h', '0.1048928026582443') | ub_src 36 Thm 2.2 [jj1] | final 28 28 | need [(25, 1), (26, 1), (27, 2)]
+(2, 9, 4) paper 27_3^+ | csv@27 ('0+', '1.00 h', '0.09310713542559727') | ub_src 40 Thm 2.2 [jj1] | final 32 32 | need [(27, 1), (28, 1), (29, 1), (30, 1), (31, 2)]
+(3, 4, 4) paper 20_4^+ | csv@20 ('0+', '1.00 h', '0.02126026687538298') | ub_src 22 Thm 2.2 [jj1] | final 22 22 | need [(20, 2)]
+(3, 5, 4) paper 22_4^+ | csv@22 ('0+', '1.00 h', '0.0003491695085152116') | ub_src 24 [adg3] arXiv:2009.13709 | final 24 24 | need [(22, 2)]
+(3, 8, 4) paper 26_2^+ | csv@26 ('0+', '1.00 h', '0.7638486985850672') | ub_src 38 Thm 2.2 [jj1] | final 32 32 | need [(28, 1), (30, 2)]
+(3, 9, 4) paper 28_2^+ | csv@28 ('0+', '1.00 h', '0.7594231810829208') | ub_src 42 Thm 2.2 [jj1] | final 36 36 | need [(30, 1), (32, 1), (34, 2)]
+(4, 4, 4) paper 21_3^+ | csv@21 ('0+', '1.00 h', '0.5994194078019014') | ub_src 24 Thm 2.2 [jj1] | final 24 24 | need [(22, 2), (23, 2)]
+(4, 5, 4) paper 23_3^+ | csv@23 ('0+', '1.00 h', '0.1068215136483887') | ub_src 28 Thm 2.2 [jj1] | final 28 28 | need [(24, 1), (25, 1), (26, 1), (27, 2)]
+(4, 7, 4) paper 27_3^+ | csv@27 ('0+', '1.00 h', '0.08346426703774319') | ub_src 32 [adg3] arXiv:2009.13709 | final 32 32 | need [(28, 1), (29, 1), (30, 1), (31, 2)]
+(4, 8, 4) paper 29_3^+ | csv@29 ('0+', '1.00 h', '0.05284732787054216') | ub_src 32 [adg3] arXiv:2009.13709 | final 32 32 | need [(30, 1), (31, 2)]
+(5, 5, 4) paper 26_4^+ | csv@26 ('0+', '1.00 h', '0.2011569227804351') | ub_src 30 Thm 2.2 [jj1] | final 30 30 | need [(28, 2)]
+(5, 6, 4) paper 28_4^+ | csv@28 ('0+', '1.00 h', '0.01703989302253342') | ub_src 34 Thm 2.2 [jj1] | final 34 34 | need [(30, 1), (32, 2)]
+(5, 9, 4) paper 34_4^+ | csv@34 ('0+', '1.00 h', '0.009481627351183242') | ub_src 40 [adg3] arXiv:2009.13709 | final 40 40 | need [(36, 1), (38, 2)]
+(6, 5, 4) paper 28_4^+ | csv@28 ('0+', '1.00 h', '0.9844514029544956') | ub_src 32 Thm 2.2 [jj1] | final 32 32 | need [(30, 1), (31, 2)]
+(6, 6, 4) paper 29_3^+ | csv@29 ('0+', '1.00 h', '0.3429206400372103') | ub_src 36 Thm 2.2 [jj1] | final 36 36 | need [(32, 1), (33, 1), (34, 1), (35, 2)]
+(7, 6, 4) paper 34_6^+ | csv@34 ('0+', '1.00 h', '0.09804193652728538') | ub_src 38 Thm 2.2 [jj1] | final 38 38 | need [(36, 2)]
+(7, 7, 4) paper 34_4^+ | csv@34 ('0+', '1.00 h', '0.07384126984126985') | ub_src 42 Thm 2.2 [jj1] | final 42 42 | need [(38, 1), (40, 2)]
+(7, 8, 4) paper 34_2^+ | csv@34 ('0+', '1.00 h', '0.6897174874007576') | ub_src 46 Thm 2.2 [jj1] | final 46 46 | need [(40, 1), (42, 1), (44, 2)]
+(8, 6, 4) paper 35_5^+ | csv@35 ('0+', '1.00 h', '0.9834504955568503') | ub_src 40 Thm 2.2 [jj1] | final 40 40 | need [(38, 1), (39, 2)]
+(8, 7, 4) paper 37_5^+ | csv@37 ('0+', '1.00 h', '0.1878308801273326') | ub_src 44 Thm 2.2 [jj1] | final 44 44 | need [(40, 1), (41, 1), (42, 1), (43, 2)]
+(8, 8, 4) paper 36_2^+ | csv@36 ('0+', '1.00 h', '0.7340165128039314') | ub_src 48 Thm 2.2 [jj1] | final 48 48 | need [(42, 1), (43, 1), (44, 1), (45, 1), (46, 1), (47, 2)]
+(9, 7, 4) paper 40_6^+ | csv@40 ('0+', '1.00 h', '0.9701716623437356') | ub_src 46 Thm 2.2 [jj1] | final 46 46 | need [(44, 2)]
+(9, 8, 4) paper 42_6^+ | csv@42 ('0+', '1.00 h', '0.05882712471671793') | ub_src 50 Thm 2.2 [jj1] | final 50 50 | need [(46, 1), (48, 2)]
+(9, 9, 4) paper 40_2^+ | csv@40 ('0+', '1.10 h', '0.06944444444444445') | ub_src 54 Thm 2.2 [jj1] | final 54 54 | need [(48, 1), (50, 1), (52, 2)]
+(10, 7, 4) paper 42_6^+ | csv@42 ('0+', '1.01 h', '0.5079365079365079') | ub_src 48 Thm 2.2 [jj1] | final 48 48 | need [(46, 1), (47, 2)]
+(10, 8, 4) paper 43_5^+ | csv@43 ('0+', '1.18 h', '0.1818181818181818') | ub_src 52 Thm 2.2 [jj1] | final 52 52 | need [(48, 1), (49, 1), (50, 1), (51, 2)]
+(10, 9, 4) paper 44_4^+ | csv@44 ('0+', '1.25 h', '0.1628571428571429') | ub_src 56 Thm 2.2 [jj1] | final 56 56 | need [(50, 1), (51, 1), (52, 1), (53, 1), (54, 1), (55, 2)]
+(11, 8, 4) paper 46_6^+ | csv@46 ('0+', '1.19 h', '0.1485714285714286') | ub_src 54 Thm 2.2 [jj1] | final 54 54 | need [(52, 2)]
+(11, 9, 4) paper 46_4^+ | csv@46 ('0+', '1.24 h', '0.1571428571428571') | ub_src 58 Thm 2.2 [jj1] | final 58 58 | need [(54, 1), (56, 2)]
+(2, 6, 5) paper 27_4^+ | csv@27 ('0+', '1.00 h', '0.005929314695758584') | ub_src 116 [adg2] p=29 | final 30 30 | need [(27, 1), (28, 1), (29, 2)]
+(1, 4, 7) paper 24_6^+ | csv@24 ('0+', '1.00 h', '0.02020691872191301') | ub_src 26 Thm 4.2 [dp2/dp3] | final 26 26 | need [(24, 2)]
+(1, 4, 8) paper 26_6^+ | csv@26 ('0+', '1.00 h', '0.01872916886882766') | ub_src 30 Thm 4.2 [dp2/dp3] | final 30 30 | need [(26, 1), (28, 2)]

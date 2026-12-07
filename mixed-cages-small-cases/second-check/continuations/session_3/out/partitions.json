@@ -1,0 +1,1219 @@
+{
+ "P1": {
+  "h1_1_3_8_n26_audit_cnc_meta.json": {
+   "cubes": 16,
+   "split_variables": [
+    147,
+    165,
+    493,
+    518,
+    782,
+    783
+   ],
+   "assignments": 64,
+   "satisfied_cube_count_histogram": {
+    "1": 64
+   },
+   "exact_partition": true
+  },
+  "h1_1_3_8_n26_audit_cnc_refined_meta.json": {
+   "cubes": 22,
+   "split_variables": [
+    147,
+    165,
+    182,
+    493,
+    518,
+    543,
+    782,
+    783,
+    784
+   ],
+   "assignments": 512,
+   "satisfied_cube_count_histogram": {
+    "1": 512
+   },
+   "exact_partition": true
+  },
+  "h1_1_5_6_n28_audit_cnc_meta.json": {
+   "cubes": 16,
+   "split_variables": [
+    116,
+    138,
+    504,
+    531,
+    869,
+    870
+   ],
+   "assignments": 64,
+   "satisfied_cube_count_histogram": {
+    "1": 64
+   },
+   "exact_partition": true
+  },
+  "h1_6_7_4_n39_audit_cnc_meta.json": {
+   "cubes": 16,
+   "split_variables": [
+    101,
+    136,
+    845,
+    883,
+    1808,
+    1809
+   ],
+   "assignments": 64,
+   "satisfied_cube_count_histogram": {
+    "1": 64
+   },
+   "exact_partition": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_meta.json": {
+   "cubes": 16,
+   "split_variables": [
+    22,
+    50,
+    457,
+    486,
+    1074,
+    1075
+   ],
+   "assignments": 64,
+   "satisfied_cube_count_histogram": {
+    "1": 64
+   },
+   "exact_partition": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_meta.json": {
+   "cubes": 16,
+   "split_variables": [
+    26,
+    60,
+    656,
+    691,
+    1541,
+    1542
+   ],
+   "assignments": 64,
+   "satisfied_cube_count_histogram": {
+    "1": 64
+   },
+   "exact_partition": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_refined2_meta.json": {
+   "cubes": 22,
+   "split_variables": [
+    26,
+    60,
+    99,
+    131,
+    656,
+    691,
+    732,
+    767,
+    1541,
+    1542,
+    1753,
+    1754
+   ],
+   "assignments": 4096,
+   "satisfied_cube_count_histogram": {
+    "1": 4096
+   },
+   "exact_partition": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_refined_meta.json": {
+   "cubes": 19,
+   "split_variables": [
+    26,
+    60,
+    99,
+    656,
+    691,
+    732,
+    1541,
+    1542,
+    1753
+   ],
+   "assignments": 512,
+   "satisfied_cube_count_histogram": {
+    "1": 512
+   },
+   "exact_partition": true
+  }
+ },
+ "P2": {
+  "h1_1_3_8_n26_audit_cnc_refined_meta.json": {
+   "parent_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "parent_cubes": 16,
+   "refined_cubes": 22,
+   "split_parent_indices_found": [
+    14,
+    15
+   ],
+   "split_indices_declared": [
+    14,
+    15
+   ],
+   "sub_cubes_per_split": {
+    "14": 4,
+    "15": 4
+   },
+   "list_is_parent_with_blocks": true,
+   "each_block_partitions_its_cube": true,
+   "same_base": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_refined2_meta.json": {
+   "parent_file": "h2_5_7_4_n36_bundle_cnc_refined_meta.json",
+   "parent_cubes": 19,
+   "refined_cubes": 22,
+   "split_parent_indices_found": [
+    7
+   ],
+   "split_indices_declared": [
+    7
+   ],
+   "sub_cubes_per_split": {
+    "7": 4
+   },
+   "list_is_parent_with_blocks": true,
+   "each_block_partitions_its_cube": true,
+   "same_base": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_refined_meta.json": {
+   "parent_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "parent_cubes": 16,
+   "refined_cubes": 19,
+   "split_parent_indices_found": [
+    7
+   ],
+   "split_indices_declared": [
+    7
+   ],
+   "sub_cubes_per_split": {
+    "7": 4
+   },
+   "list_is_parent_with_blocks": true,
+   "each_block_partitions_its_cube": true,
+   "same_base": true
+  }
+ },
+ "P3": {
+  "h2_3_7_4_n30_bundle_cnc_meta.json": {
+   "prepared_file": "src/prebuilt_3_7_4_n30_bundle_cnc_meta.json",
+   "earlier_file": "g3_3_7_4_n30_bundle_cnc_meta.json",
+   "same_cubes_base_and_encoder": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_meta.json": {
+   "prepared_file": "src/prebuilt_5_7_4_n36_bundle_cnc_meta.json",
+   "earlier_file": "g3_5_7_4_n36_bundle_cnc_meta.json",
+   "same_cubes_base_and_encoder": true
+  }
+ },
+ "P4": {
+  "h1_6_7_4_n39_audit_cnc_c00": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c00",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 0,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_6_7_4_n39_audit_cnc_c01": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c01",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 1,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_6_7_4_n39_audit_cnc_c04": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c04",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 4,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_6_7_4_n39_audit_cnc_c05": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c05",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 5,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_6_7_4_n39_audit_cnc_c03": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c03",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 3,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_6_7_4_n39_audit_cnc_c02": {
+   "tag": "h1_6_7_4_n39_audit_cnc_c02",
+   "cnc_parent": "h1_6_7_4_n39_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_6_7_4_n39_audit_cnc_meta.json",
+   "cube_index": 2,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c00": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c00",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 0,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c01": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c01",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 1,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c00": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c00",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 0,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c04": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c04",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 4,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c01": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c01",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 1,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c02": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c02",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 2,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c03": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c03",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 3,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c06": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c06",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 6,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c05": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c05",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 5,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c00": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c00",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 0,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c09": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c09",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 9,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c07": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c07",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c01": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c01",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 1,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c02": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c02",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 2,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c03": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c03",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 3,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_5_6_n28_audit_cnc_c08": {
+   "tag": "h1_1_5_6_n28_audit_cnc_c08",
+   "cnc_parent": "h1_1_5_6_n28_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_5_6_n28_audit_cnc_meta.json",
+   "cube_index": 8,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c04": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c04",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 4,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c06": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c06",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 6,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c08": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c08",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 8,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c05": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c05",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 5,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c09": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c09",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 9,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c07": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c07",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c11": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c11",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 11,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c13": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c13",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 13,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c02": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c02",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 2,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c03": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c03",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 3,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c04": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c04",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 4,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c05": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c05",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 5,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c12": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c12",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 12,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c08": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c08",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 8,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c09": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c09",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 9,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c10": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c10",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 10,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c11": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c11",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 11,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c12": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c12",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 12,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c13": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c13",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 13,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c14": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c14",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 14,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c10": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c10",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 10,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c06": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c06",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 6,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c07": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c07",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c11_r2": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c11_r2",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_r2",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 11,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_3_7_4_n30_bundle_cnc_c15": {
+   "tag": "h2_3_7_4_n30_bundle_cnc_c15",
+   "cnc_parent": "h2_3_7_4_n30_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_3_7_4_n30_bundle_cnc_meta.json",
+   "cube_index": 15,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c00": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c00",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 0,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c01": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c01",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 1,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c02": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c02",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 2,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c03": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c03",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 3,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c04": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c04",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 4,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c05": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c05",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 5,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c14_r2": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c14_r2",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_r2",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 14,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c13_r2": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c13_r2",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_r2",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 13,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c08": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c08",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 8,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c09": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c09",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 9,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c10": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c10",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 10,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c11": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c11",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 11,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c12": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c12",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 12,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c13": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c13",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 13,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c14": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c14",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 14,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c15_r2": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c15_r2",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_r2",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_meta.json",
+   "cube_index": 15,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c15": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c15",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 15,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c06": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c06",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 6,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c14_s0": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c14_s0",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 14,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c14_s1": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c14_s1",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 15,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c14_s3": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c14_s3",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 17,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c14_s2": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c14_s2",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 16,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c15_s1": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c15_s1",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 19,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h1_1_3_8_n26_audit_cnc_c15_s0": {
+   "tag": "h1_1_3_8_n26_audit_cnc_c15_s0",
+   "cnc_parent": "h1_1_3_8_n26_audit_cnc_refined",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h1_1_3_8_n26_audit_cnc_refined_meta.json",
+   "cube_index": 18,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07_s2": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07_s2",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_refined_meta.json",
+   "cube_index": 9,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07_s1": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07_s1",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_refined_meta.json",
+   "cube_index": 8,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07_s0": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07_s0",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc_refined",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_refined_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07_s3": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07_s3",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc_refined",
+   "result": "UNSAT",
+   "verified": true,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_refined_meta.json",
+   "cube_index": 10,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  },
+  "h2_5_7_4_n36_bundle_cnc_c07_s0_t0": {
+   "tag": "h2_5_7_4_n36_bundle_cnc_c07_s0_t0",
+   "cnc_parent": "h2_5_7_4_n36_bundle_cnc_refined2",
+   "result": "UNKNOWN",
+   "verified": false,
+   "partition_file": "h2_5_7_4_n36_bundle_cnc_refined2_meta.json",
+   "cube_index": 7,
+   "cube_equal_partition_file": true,
+   "parent_name_consistent": true
+  }
+ },
+ "P5": {
+  "h1_1_3_8_n26_audit_cnc": {
+   "instance": {
+    "r": 1,
+    "z": 3,
+    "g": 8,
+    "n": 26
+   },
+   "encoder_file": "mc_encoder_walk.py",
+   "files": {
+    "h1_1_3_8_n26_audit_cnc_meta.json": {
+     "cubes": 16,
+     "settled": 14,
+     "open": [
+      14,
+      15
+     ],
+     "open_cubes_with_records": {
+      "14": [
+       "h1_1_3_8_n26_audit_cnc_c14_r2"
+      ],
+      "15": [
+       "h1_1_3_8_n26_audit_cnc_c15_r2"
+      ]
+     }
+    },
+    "h1_1_3_8_n26_audit_cnc_refined_meta.json": {
+     "cubes": 22,
+     "settled": 17,
+     "open": [
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "open_cubes_with_records": {
+      "17": [
+       "h1_1_3_8_n26_audit_cnc_c14_s3"
+      ],
+      "18": [
+       "h1_1_3_8_n26_audit_cnc_c15_s0"
+      ],
+      "19": [
+       "h1_1_3_8_n26_audit_cnc_c15_s1"
+      ],
+      "20": [],
+      "21": []
+     }
+    }
+   },
+   "complete": false
+  },
+  "h1_1_5_6_n28_audit_cnc": {
+   "instance": {
+    "r": 1,
+    "z": 5,
+    "g": 6,
+    "n": 28
+   },
+   "encoder_file": "mc_encoder_walk.py",
+   "files": {
+    "h1_1_5_6_n28_audit_cnc_meta.json": {
+     "cubes": 16,
+     "settled": 7,
+     "open": [
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "open_cubes_with_records": {
+      "5": [
+       "h1_1_5_6_n28_audit_cnc_c05"
+      ],
+      "7": [
+       "h1_1_5_6_n28_audit_cnc_c07"
+      ],
+      "9": [
+       "h1_1_5_6_n28_audit_cnc_c09"
+      ],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": []
+     }
+    }
+   },
+   "complete": false
+  },
+  "h1_6_7_4_n39_audit_cnc": {
+   "instance": {
+    "r": 6,
+    "z": 7,
+    "g": 4,
+    "n": 39
+   },
+   "encoder_file": "mc_encoder_plus.py",
+   "files": {
+    "h1_6_7_4_n39_audit_cnc_meta.json": {
+     "cubes": 16,
+     "settled": 0,
+     "open": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "open_cubes_with_records": {
+      "0": [
+       "h1_6_7_4_n39_audit_cnc_c00"
+      ],
+      "1": [
+       "h1_6_7_4_n39_audit_cnc_c01"
+      ],
+      "2": [
+       "h1_6_7_4_n39_audit_cnc_c02"
+      ],
+      "3": [
+       "h1_6_7_4_n39_audit_cnc_c03"
+      ],
+      "4": [
+       "h1_6_7_4_n39_audit_cnc_c04"
+      ],
+      "5": [
+       "h1_6_7_4_n39_audit_cnc_c05"
+      ],
+      "6": [],
+      "7": [],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": []
+     }
+    }
+   },
+   "complete": false
+  },
+  "h2_3_7_4_n30_bundle_cnc": {
+   "instance": {
+    "r": 3,
+    "z": 7,
+    "g": 4,
+    "n": 30
+   },
+   "encoder_file": "encoder.py",
+   "files": {
+    "h2_3_7_4_n30_bundle_cnc_meta.json": {
+     "cubes": 16,
+     "settled": 16,
+     "open": [],
+     "open_cubes_with_records": {}
+    }
+   },
+   "complete": true
+  },
+  "h2_5_7_4_n36_bundle_cnc": {
+   "instance": {
+    "r": 5,
+    "z": 7,
+    "g": 4,
+    "n": 36
+   },
+   "encoder_file": "encoder.py",
+   "files": {
+    "h2_5_7_4_n36_bundle_cnc_meta.json": {
+     "cubes": 16,
+     "settled": 15,
+     "open": [
+      7
+     ],
+     "open_cubes_with_records": {
+      "7": [
+       "h2_5_7_4_n36_bundle_cnc_c07"
+      ]
+     }
+    },
+    "h2_5_7_4_n36_bundle_cnc_refined_meta.json": {
+     "cubes": 19,
+     "settled": 18,
+     "open": [
+      7
+     ],
+     "open_cubes_with_records": {
+      "7": [
+       "h2_5_7_4_n36_bundle_cnc_c07_s0"
+      ]
+     }
+    },
+    "h2_5_7_4_n36_bundle_cnc_refined2_meta.json": {
+     "cubes": 22,
+     "settled": 18,
+     "open": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "open_cubes_with_records": {
+      "7": [
+       "h2_5_7_4_n36_bundle_cnc_c07_s0_t0"
+      ],
+      "8": [],
+      "9": [],
+      "10": []
+     }
+    }
+   },
+   "complete": false
+  }
+ },
+ "all_checks_pass": true
+}

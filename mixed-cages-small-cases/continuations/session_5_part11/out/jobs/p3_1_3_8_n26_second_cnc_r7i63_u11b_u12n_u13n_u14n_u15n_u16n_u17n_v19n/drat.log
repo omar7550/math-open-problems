@@ -1,0 +1,18 @@
+
+c turning on binary mode checking
+
+c parsing input formula with 59484 variables and 406981 clauses
+
+c finished parsing, read 22029213 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 46953 of 406981 clauses in core                            
+
+c 119314 of 383909 lemmas in core using 5725795 resolution steps
+
+c 23969 RAT lemmas in core; 68341 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 201.532 seconds
