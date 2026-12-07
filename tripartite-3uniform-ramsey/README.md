@@ -2,7 +2,7 @@
 
 Complete exact determination of two-color off-diagonal and diagonal $3$-uniform complete tripartite Ramsey numbers $R(K_{1,1,c_1}^{(3)}, K_{1,1,c_2}^{(3)}; 3)$, resolving Conjecture 1 of Mishra and Pal (*JGAA* 17(6), 2013), clarifying Section 7.1(g) of Radziszowski's Dynamic Survey DS1 (rev. #18, 2026), and establishing multicolor large-set characterizations, exact Lu–Teirlinck infinite families, and the complete classification of the $v = 7$ Cayley exceptional locus.
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (Complete 2-Color Off-Diagonal Formula):** For all integers $c_1, c_2 \ge 1$,
    $$

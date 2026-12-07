@@ -12,7 +12,7 @@ Self-contained mathematical paper and exact-integer verification suite refuting 
 
 ## Repository Layout
 
-- `PAPER.md` — Complete mathematical proofs of Theorems 1–3 and Lemmas 1–4.
+- `PAPER.pdf` — Complete mathematical proofs of Theorems 1–3 and Lemmas 1–4.
 - `src/verify_grid_cut_complex.py` — Pure-Python exact-integer verifier (`itertools.combinations` only; zero floating-point operations or assertions) covering all six verification suites.
 - `verify.sh` — Three-stage deterministic verification harness performing file-inventory/manifest/SHA-256 integrity checks (including clean-checkout `.git` hygiene), exact-arithmetic AST lint on the verifier, and dual `python3 -I -B` / `python3 -I -B -O` reproducibility checks.
 - `CHECKSUMS.sha256` — Strict SHA-256 manifest of the five release files.

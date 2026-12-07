@@ -18,7 +18,7 @@ Self-contained mathematical proofs and an exact integer Python verifier for exac
 
 ## Files
 
-- `PAPER.md` — Complete mathematical paper with proofs, exact scope attribution, and primary references.
+- `PAPER.pdf` — Complete mathematical paper with proofs, exact scope attribution, and primary references.
 - `src/verify_short_path_ramsey.py` — Standalone Python 3 standard-library exact-integer verifier (zero floats, zero `assert` statements, zero true-division operators) verifying all finite algebraic checks, Table 1 divisibility conditions ($k \mid v$ and $g \mid v$), explicit colorings ($K_{25}, K_{27}, K_{35}, K_{52}$), and Proposition 6.1.
 - `verify.sh` — CWD-independent verification runner executing the verifier under both `python3 -I -B` and `python3 -I -B -O`.
 - `CHECKSUMS.sha256` — SHA-256 checksums for all tracked files.

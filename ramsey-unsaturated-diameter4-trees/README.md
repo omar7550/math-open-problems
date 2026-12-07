@@ -1,6 +1,6 @@
 # Refuting the Balister–Lehel–Schelp Bipartite-Chord Conjecture at Diameter Four
 
-This repository accompanies the paper **`PAPER.md`**, which refutes **Conjecture 5** of Balister, Lehel, and Schelp (*J. Graph Theory* **51** (2006), 22–32; Radziszowski Dynamic Survey DS1 rev. #18, §§5.4(h), 5.18(d)) at the minimum possible diameter $\operatorname{diam}(T) = 4$, proves **Conjecture 4** for the same infinite family of trees, classifies all four bipartite-chord automorphism orbits of $T_\Delta := T(2, 1; \Delta - 2)$, and proves **Conjecture 5** for the diameter-$4$ unbalanced spider family $U_\Delta := T(1, 1; \Delta - 2)$.
+This repository accompanies the paper **`PAPER.pdf`**, which refutes **Conjecture 5** of Balister, Lehel, and Schelp (*J. Graph Theory* **51** (2006), 22–32; Radziszowski Dynamic Survey DS1 rev. #18, §§5.4(h), 5.18(d)) at the minimum possible diameter $\operatorname{diam}(T) = 4$, proves **Conjecture 4** for the same infinite family of trees, classifies all four bipartite-chord automorphism orbits of $T_\Delta := T(2, 1; \Delta - 2)$, and proves **Conjecture 5** for the diameter-$4$ unbalanced spider family $U_\Delta := T(1, 1; \Delta - 2)$.
 
 ## Summary of Main Results
 
@@ -19,7 +19,7 @@ For $\Delta \ge 4$, let $T_\Delta := T(2, 1; \Delta - 2)$ be the diameter-$4$ tr
 
 | File | Description |
 |---|---|
-| `PAPER.md` | Self-contained mathematical paper with complete proofs of Theorems 1.1–1.3, Corollary 1.4, and Proposition 1.5 |
+| `PAPER.pdf` | Self-contained mathematical paper with complete proofs of Theorems 1.1–1.3, Corollary 1.4, and Proposition 1.5 |
 | `src/verify_bls_trees.py` | Pure Python 3 standard-library exact integer and exhaustive bitmask verifier |
 | `verify.sh` | Reproducible runner executing the verifier under both `python3 -I -B` and `python3 -I -B -O` |
 | `CHECKSUMS.sha256` | SHA-256 manifest for all repository files |
@@ -33,7 +33,7 @@ For $\Delta \ge 4$, let $T_\Delta := T(2, 1; \Delta - 2)$ be the diameter-$4$ tr
 - exhaustive bitmask backtracking checks of $G_1(\Delta)$ ($4 \le \Delta \le 10$) and $G_2(\Delta)$ (even $6 \le \Delta \le 14$), together with edge-verified positive embeddings; and
 - the listed integer threshold inequalities and proof-threshold boundaries ($\Delta_0 = 23, 32, 34$, checked up to $\Delta = 200$).
 
-The general theorems for all $\Delta \ge \Delta_0$ rest on the analytic proofs in `PAPER.md`.
+The general theorems for all $\Delta \ge \Delta_0$ rest on the analytic proofs in `PAPER.pdf`.
 
 ```sh
 sha256sum -c --strict CHECKSUMS.sha256

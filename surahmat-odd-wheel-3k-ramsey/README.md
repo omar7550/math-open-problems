@@ -9,7 +9,7 @@ Here $W_s = K_1 + C_{s-1}$ denotes the wheel of order $s$ (vertex-order conventi
 
 ## Contents
 
-- `PAPER.md` — Complete, self-contained pure combinatorial proofs of Theorems 1 and 2.
+- `PAPER.pdf` — Complete, self-contained pure combinatorial proofs of Theorems 1 and 2.
 - `verify.sh` — One-command verification script (`python3 -I src/verify_general_k.py`).
 - `src/verify_general_k.py` — Standalone zero-float, zero-`assert` Python verifier checking the lower-bound structure properties ($2K_{3k-1}, 2K_{3k-2}$), Lemma 2.1(2) blue-$C_{2k}$ cycles ($k = 3 \dots 50$), Lemma 2.2(1)–(2) path constructions, the Lemma 2.3 tight boundary ($32{,}768$ labeled $6$-vertex graphs), small-$k$ exhaustive checks of Lemmas 2.4 and 2.5, and the Step 2 ($s \ge 2, |B| \ge 2k - 1$) and Step 3 cut-parameter arithmetic across $k \le 100$.
 - `CHECKSUMS.sha256` — SHA-256 digests of all release files.

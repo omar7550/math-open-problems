@@ -11,8 +11,8 @@
 
 | Audit Area / Claim | Verdict | Notes |
 |---|---|---|
-| `CHECKSUMS.sha256` cryptographic byte verification (`sha256sum -c`) | **PASS** | `sha256sum -c CHECKSUMS.sha256 --quiet` exited `0` on all **255/255** manifest entries; all 11 `src/` encoder/verifier SHA-256s match `REPORT.md`, `RESEARCH_REPORT.md`, and `session_3/REPORT.md` verbatim. |
-| `out/results.jsonl` vs. `out/jobs/*/drat.log` & `solver.log` integrity | **PASS** | All 78 records verified: 51 DRAT-verified UNSAT, 3 UNSAT with interrupted `drat-trim` (`drat_rc=-15`, empty `drat.log`, excluded), 24 `UNKNOWN` (excluded). Every aggregate byte/wall/CPU/drat sum in `REPORT.md` matches to the exact last digit. |
+| `CHECKSUMS.sha256` cryptographic byte verification (`sha256sum -c`) | **PASS** | `sha256sum -c CHECKSUMS.sha256 --quiet` exited `0` on all **255/255** manifest entries; all 11 `src/` encoder/verifier SHA-256s match `REPORT.pdf`, `RESEARCH_REPORT.pdf`, and `session_3/REPORT.pdf` verbatim. |
+| `out/results.jsonl` vs. `out/jobs/*/drat.log` & `solver.log` integrity | **PASS** | All 78 records verified: 51 DRAT-verified UNSAT, 3 UNSAT with interrupted `drat-trim` (`drat_rc=-15`, empty `drat.log`, excluded), 24 `UNKNOWN` (excluded). Every aggregate byte/wall/CPU/drat sum in `REPORT.pdf` matches to the exact last digit. |
 | **Headline:** `n(5,7,4) = 38` (one encoder family at order `36`; safe two-encoder bound `n(5,7,4) >= 36`) | **PASS** | 22-cube Boolean partition independently proved tautological & disjoint; identical base CNF SHA-256 (`75e027335934...`) across `session_3` (18 cubes) and `session_4` (4 cubes); all 4 new cubes verified in `drat.log`/`solver.log`/`enc.log`; `certs/witness_jj25_5_7_4_n38.json` independently verified from scratch (exact `n=38`, `(5,7)`-regular, exact mixed girth `4`). |
 | **J1:** Dual-encoder closure of `n(3,4,6) >= 46`, `n(3,5,6) >= 48`, `n(5,6,5) >= 64`, `n(4,5,6) >= 61` | **PASS WITH CAVEATS** | All 16 remaining admissible orders DRAT-verified UNSAT via `mc_encoder_p2.py` and properly attributed to the second-family variant. **Caveat (scope, disclosed in prior audit):** at girth 6, `mc_encoder_p2.py`'s 5-cycle encoding shares the two-step closed-walk idea with `encoder.py`, and full model-set equivalence was only tested up to `r <= 2, n <= 20` (per `session_3/audit/AUDIT.md` §5.2/§5.6). |
 | **J5:** `n(3,7,4) = 32` (`7/7` second-encoder cubes at order `30` replayed) | **PASS** | 7-cube partition independently proved tautological & disjoint; all 7 cubes match `session_3/audit/out/extra.jsonl` byte-for-byte in proof bytes, proof SHA-256, CNF SHA-256, and conflict counts. |
@@ -26,9 +26,9 @@
 
 ## 2. Audit Methodology
 
-- **Read and cross-checked in full:** `REPORT.md`, `RESEARCH_REPORT.md`, `CHECKSUMS.sha256` (`sha256sum -c CHECKSUMS.sha256` verified `255/255 OK`, exit `0`), `out/results.jsonl` (all 78 records), `certs/witness_jj25_5_7_4_n38.json` (all 1,459 lines), `out/j2_5_7_4_n36_primary_cnc_meta.json`, `out/j5_3_7_4_n30_audit7_cnc_meta.json`, `out/j3_1_3_8_n26_second_cnc_refined7_meta.json`, `out/j6_6_7_4_n39_second_cnc3_meta.json`, `out/witnesses_verification.json`, `out/micro_trial.log`, `out/driver.log`, `src/run_tranche.py`, `src/build_reports.py`, `src/fill_cpu_from_logs.py`, `src/build_witnesses.py`, `src/make_queue.py`, `src/subsplit_cubes.py`, `src/queue.jsonl`, `src/queue_initial.jsonl`, `src/driver.sh`, `src/mc_encoder.py`, and `src/mc_encoder_plus.py`.
+- **Read and cross-checked in full:** `REPORT.pdf`, `RESEARCH_REPORT.pdf`, `CHECKSUMS.sha256` (`sha256sum -c CHECKSUMS.sha256` verified `255/255 OK`, exit `0`), `out/results.jsonl` (all 78 records), `certs/witness_jj25_5_7_4_n38.json` (all 1,459 lines), `out/j2_5_7_4_n36_primary_cnc_meta.json`, `out/j5_3_7_4_n30_audit7_cnc_meta.json`, `out/j3_1_3_8_n26_second_cnc_refined7_meta.json`, `out/j6_6_7_4_n39_second_cnc3_meta.json`, `out/witnesses_verification.json`, `out/micro_trial.log`, `out/driver.log`, `src/run_tranche.py`, `src/build_reports.py`, `src/fill_cpu_from_logs.py`, `src/build_witnesses.py`, `src/make_queue.py`, `src/subsplit_cubes.py`, `src/queue.jsonl`, `src/queue_initial.jsonl`, `src/driver.sh`, `src/mc_encoder.py`, and `src/mc_encoder_plus.py`.
 - **Logs inspected:** All 54 `out/jobs/*/drat.log` files (51 verified + 3 interrupted), plus `solver.log` and `enc.log` across J1 (hardest orders), J2 (all 4 cubes), J5 (all 7 cubes), J7 (replay), and J8 (`(8,9,4)` n=50 and interrupted `(4,1,5)` n=32).
-- **Cross-tranche provenance inspected:** `session_3/out/results.jsonl`, `session_3/audit/out/extra.jsonl`, `session_3/audit/out/extra_3_7_4_n30_partition.json`, `session_3/audit/AUDIT.md`, `table-entries/REPORT.md`, `table-entries/audit/AUDIT.md`, and `followup/REPORT.md`.
+- **Cross-tranche provenance inspected:** `session_3/out/results.jsonl`, `session_3/audit/out/extra.jsonl`, `session_3/audit/out/extra_3_7_4_n30_partition.json`, `session_3/audit/AUDIT.md`, `table-entries/REPORT.pdf`, `table-entries/audit/AUDIT.md`, and `followup/REPORT.pdf`.
 
 ---
 
@@ -38,7 +38,7 @@
 Across all **78** records in `out/results.jsonl`:
 - **51 DRAT-verified `UNSAT` runs** (`16` J1 + `4` J2 + `7` J5 + `1` J7 + `1` J8 + `22` J3):
   - Every single one of the 51 corresponding `out/jobs/<tag>/drat.log` files contains `s VERIFIED`, zero errors, `drat_rc == 0`, `drat_formula_matches == true`, `drat_proof_bytes_match == true`, and exact matching variable count, clause count, and proof byte length.
-  - Independent summation across all 51 records matches `REPORT.md` line 10 to the exact last digit:
+  - Independent summation across all 51 records matches `REPORT.pdf` line 10 to the exact last digit:
     - Proof bytes: `365,330,393` (J1) + `1,255,500,343` (J2) + `5,711,273,708` (J5) + `1,565,262,935` (J7) + `283,938,105` (J8) + `8,245,554,436` (J3) = **`17,426,859,920`** bytes.
     - Wall-clock solve time: `318.78 + 1715.76 + 7690.21 + 2126.87 + 695.29 + 10215.36` = **`22,762.27 s`**.
     - Solver CPU time: `318.14 + 1715.42 + 7689.31 + 2126.62 + 573.78 + 10005.21` = **`22,428.48 s`**.
@@ -47,14 +47,14 @@ Across all **78** records in `out/results.jsonl`:
   - `j3_1_3_8_n26_second_cnc_refined6_i41_s1` (`solve_sec=350.93`, `cpu=322.37`, `drat_sec=390.18`, `drat_rc=-15`)
   - `j3_1_3_8_n26_second_cnc_refined6_i41_s2` (`solve_sec=358.33`, `cpu=301.78`, `drat_sec=169.83`, `drat_rc=-15`)
   - `j8_4_1_5_n32_primary_run` (`solve_sec=1785.73`, `cpu=1489.87`, `drat_sec=1807.22`, `drat_rc=-15`; `solver.log` shows `10,446,383` conflicts, `c exit 20`)
-  - All three have empty `drat.log` (manifest SHA-256 `e3b0c44298fc...`), `drat_verified: false`, `drat_verdict: "NO_VERDICT"`, and exact sums `2494.99 s` wall / `2114.02 s` CPU / `2367.23 s` interrupted `drat-trim` (exact match to `REPORT.md` line 12). None is counted toward any bound.
+  - All three have empty `drat.log` (manifest SHA-256 `e3b0c44298fc...`), `drat_verified: false`, `drat_verdict: "NO_VERDICT"`, and exact sums `2494.99 s` wall / `2114.02 s` CPU / `2367.23 s` interrupted `drat-trim` (exact match to `REPORT.pdf` line 12). None is counted toward any bound.
 - **24 `UNKNOWN` runs (excluded from all claims):**
   - 23 solver wall-limit exits (`solver_rc=0`) + 1 driver-cutoff exit (`j3_..._i41_s3`, `solver_rc=-15`).
-  - Independent summation matches `REPORT.md` line 13 exactly: **`27,518.10 s`** wall, **`25,795.88 s`** CPU.
-- **Encoder/verifier provenance:** All 11 `src/` encoder/verifier SHA-256 hashes listed in `REPORT.md` lines 149–159 and `RESEARCH_REPORT.md` lines 21–31 match `CHECKSUMS.sha256` and `session_3/REPORT.md` verbatim.
+  - Independent summation matches `REPORT.pdf` line 13 exactly: **`27,518.10 s`** wall, **`25,795.88 s`** CPU.
+- **Encoder/verifier provenance:** All 11 `src/` encoder/verifier SHA-256 hashes listed in `REPORT.pdf` lines 149–159 and `RESEARCH_REPORT.pdf` lines 21–31 match `CHECKSUMS.sha256` and `session_3/REPORT.pdf` verbatim.
 
 ### 3.2 Headline Claim: `n(5,7,4) = 38` (One Encoder Family at Order `36`; Safe Two-Encoder Bound `>= 36`) — **PASS**
-1. **Lower orders (`30, 32, 34`) & parity (`37`):** Confirmed refuted by both encoder families in `table-entries/REPORT.md`; `n = 37` is impossible because `r = 5` is odd (`r * n` must be even).
+1. **Lower orders (`30, 32, 34`) & parity (`37`):** Confirmed refuted by both encoder families in `table-entries/REPORT.pdf`; `n = 37` is impossible because `r = 5` is odd (`r * n` must be even).
 2. **Base CNF identity at order `36`:** Base formula generated by `encoder.py` Option A (`60,350` variables, `235,165` clauses) has identical SHA-256 `75e0273359348a89e86cc89ec2e38c3ce7e1f323d607d9165c63f3e02474f79b` across `session_3/out/results.jsonl`, `out/j2_5_7_4_n36_primary_cnc_meta.json`, and all 4 J2 `enc.log` / `results.jsonl` records.
 3. **22-cube Boolean partition tautology (independently proved):**
    Let $T_1 = (26, 656, 1541)$, $T_2 = (60, 691, 1542)$, $T_3 = (99, 732, 1753)$, $T_4 = (131, 767, 1754)$. For any triple $(a,b,c)$, the 4 clauses $\{a\}$, $\{\neg a, b\}$, $\{\neg a, \neg b, c\}$, $\{\neg a, \neg b, \neg c\}$ form an exact disjoint Boolean partition (complete decision tree) of $\{0,1\}^3$.
@@ -64,7 +64,7 @@ Across all **78** records in `out/results.jsonl`:
    - Branch `s0` is partitioned 4-way on $T_4$ into `t0` (`[..., 99, 131]`), `t1` (`[..., 99, -131, 767]`), `t2` (`[..., 99, -131, -767, 1754]`), `t3` (`[..., 99, -131, -767, -1754]`).
    - Replacing 1 leaf by 4, then 1 of those by 4, yields $16 - 1 + 4 - 1 + 4 = 22$ pairwise-disjoint cubes whose disjunction is identically $\top$.
 4. **22/22 cube refutations verified:**
-   - 18 cubes verified in `session_3/out/results.jsonl` (`h2_5_7_4_n36_bundle_cnc_c00..c06`, `c07_s1..s3`, `c08..c15`), exact literal and metric match to `RESEARCH_REPORT.md` lines 70–91.
+   - 18 cubes verified in `session_3/out/results.jsonl` (`h2_5_7_4_n36_bundle_cnc_c00..c06`, `c07_s1..s3`, `c08..c15`), exact literal and metric match to `RESEARCH_REPORT.pdf` lines 70–91.
    - 4 remaining cubes verified in `session_4` (`drat.log` = `s VERIFIED`, `solver.log` = `s UNSATISFIABLE` / `c exit 20`, matching clause counts `235,165 + |cube|`):
      - `c07_s0_t0`: `5,849,740` conflicts, `1002.58 s` CPU, `686,213,059` proof bytes (`cee6b2ecf7fc`)
      - `c07_s0_t1`: `2,040,473` conflicts, `316.82 s` CPU, `238,697,016` proof bytes (`0139754e54a3`)
@@ -110,6 +110,6 @@ Across all **78** records in `out/results.jsonl`:
 1. **J1 girth-6 `mc_encoder_p2.py` qualification:** Keep the exact wording *"second encoder family in the variant `mc_encoder_p2.py` (two-step girth clauses), audited as sound for girth 5 and 6"* (noting the shared two-step closed-walk idea at girth 6 and bounded `r <= 2, n <= 20` exhaustive equivalence domain per `session_3/audit/AUDIT.md` §5.2/§5.6).
 
 ### Minor Non-Blocking Editorial Polish Items
-2. **Missing `(Option A)` tag on J8 `(8,9,4)` n=50:** `REPORT.md` line 24 and `RESEARCH_REPORT.md` line 138 write `primary` without `(Option A)`, whereas `(5,7,4)` n=36 on the preceding line specifies `encoder.py (Option A)`.
-3. **Backfill/queue disclosure asymmetry:** `RESEARCH_REPORT.md` line 11 properly discloses `src/fill_cpu_from_logs.py` (backfilling `solver_cpu_sec` verbatim from `solver.log`) and dynamic `src/queue.jsonl` appends; `REPORT.md` omits that two-sentence note.
-4. **Minor grammar typo:** `REPORT.md` line 59 and `RESEARCH_REPORT.md` line 147 read ``(`1` UNKNOWN runs`` (singular/plural mismatch).
+2. **Missing `(Option A)` tag on J8 `(8,9,4)` n=50:** `REPORT.pdf` line 24 and `RESEARCH_REPORT.pdf` line 138 write `primary` without `(Option A)`, whereas `(5,7,4)` n=36 on the preceding line specifies `encoder.py (Option A)`.
+3. **Backfill/queue disclosure asymmetry:** `RESEARCH_REPORT.pdf` line 11 properly discloses `src/fill_cpu_from_logs.py` (backfilling `solver_cpu_sec` verbatim from `solver.log`) and dynamic `src/queue.jsonl` appends; `REPORT.pdf` omits that two-sentence note.
+4. **Minor grammar typo:** `REPORT.pdf` line 59 and `RESEARCH_REPORT.pdf` line 147 read ``(`1` UNKNOWN runs`` (singular/plural mismatch).

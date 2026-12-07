@@ -19,7 +19,7 @@ root = sys.argv[1]
 expected_files = {
     "CHECKSUMS.sha256",
     "LICENSE",
-    "PAPER.md",
+    "PAPER.pdf",
     "README.md",
     "verify.sh",
     "src/verify_leaf_path_additive.py",
@@ -111,7 +111,7 @@ if has_git:
             "user": {"name", "email"},
         }
         section = None
-        with open(cfg_path, "r", encoding="utf-8") as fh:
+        with open(cfg_path, "r", encoding="latin-1" if str(cfg_path).endswith(".pdf") else "utf-8") as fh:
             for lineno, raw in enumerate(fh, 1):
                 line = raw.strip()
                 if not line or line.startswith("#") or line.startswith(";"):
@@ -239,7 +239,7 @@ if has_git:
 manifest_path = os.path.join(root, "CHECKSUMS.sha256")
 expected_manifest_targets = sorted(expected_files - {"CHECKSUMS.sha256"})
 manifest_targets = []
-with open(manifest_path, "r", encoding="utf-8") as fh:
+with open(manifest_path, "r", encoding="latin-1" if str(manifest_path).endswith(".pdf") else "utf-8") as fh:
     for lineno, raw in enumerate(fh, 1):
         line = raw.rstrip("\n")
         m = re.fullmatch(r"([0-9a-f]{64})  (.+)", line)
@@ -263,7 +263,7 @@ import ast
 import sys
 
 path = sys.argv[1]
-with open(path, "r", encoding="utf-8") as fh:
+with open(path, "r", encoding="latin-1" if str(path).endswith(".pdf") else "utf-8") as fh:
     src = fh.read()
 tree = ast.parse(src, filename=path)
 

@@ -8,7 +8,7 @@ Combined with Chen, Cheng, Miao, and Ng (*Appl. Math. Lett.* 22, 2009, 1875–18
 
 ## Contents
 
-- `PAPER.md` — Complete, purely combinatorial, self-contained proofs of Theorems 1–3 and all supporting structural lemmas (Lemmas 2.1–2.5).
+- `PAPER.pdf` — Complete, purely combinatorial, self-contained proofs of Theorems 1–3 and all supporting structural lemmas (Lemmas 2.1–2.5).
 - `verify.sh` — One-command independent verification script (runs in ~2 seconds; requires `g++` with C++17 and `Python 3.10+`).
 - `src/verify_bipartite_c8.cpp` — Exhaustive C++17 verifier for Lemma 2.4 (Bipartite $C_8$ Lemma on $(4, 10)$) across the full domain ($414{,}929$ $S_{10}$-equivalence classes with all $|B_i| \ge 5$), all $2{,}699{,}004$ unordered triples of $5$-subsets of $[10]$ (with $B_0$ fixed), and all $10{,}009{,}125$ unordered $4$-tuples of complements of independent sets of $C_{10}$.
 - `src/verify_all.py` — Independent Python verifier for lower-bound constructions ($2K_9, 2K_{10}, 2K_{11}$), finite small-graph path lemmas (Lemma 2.3(1) for $m = 5, \dots, 9$, Lemma 2.3(2), (4), (5), plus the tightness witness for Lemma 2.3(3)), observation (O1) of Lemma 2.5, $D_{10}$/$D_8$ König matching orbits, and verbatim edge/distinctness validation of the $79$ explicit chord, bridge, and small-component witnesses in Lemmas 2.3(4)–(5) and Sections 3–5.

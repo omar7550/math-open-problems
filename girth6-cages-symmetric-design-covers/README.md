@@ -7,10 +7,10 @@ What this work establishes instead:
 1. **$(40,13,4)$, target 320 vertices (< 336).** For all 28 symmetric $2$-$(40,13,4)$ designs tested—the point-plane design of $\mathrm{PG}(3,3)$ and $A + I$ for the 28 strongly regular graphs $\mathrm{srg}(40,12,2,4)$ (one of which reproduces $\mathrm{PG}(3,3)$)—there is no elliptic semiplane $160_{13}$ over the design: no regular cover over $\mathbb{Z}_4$ or $\mathbb{Z}_2 \times \mathbb{Z}_2$ and no cover with arbitrary permutation voltages in $S_4$. All regular and general exclusions carry `drat-trim`-verified proofs in the encoding without implied block-pair clauses, with solver cross-checks detailed below.
 2. **$(36,15,6)$, target 432 vertices (< 462).** None of the 32,728 incidence matrices obtained from strongly regular graphs—$A$ for the 32,548 graphs $\mathrm{srg}(36,15,6,6)$ and $A + I$ for the 180 graphs $\mathrm{srg}(36,14,4,6)$, forming 31,451 pairwise non-isomorphic designs—has a balanced signing over $\mathbb{Z}_2$, hence none has a regular cover over $\mathbb{Z}_6$ or $S_3$. Each exclusion has an explicit parity certificate over $\mathrm{GF}(2)$, and a separately written checker ([`second-check/check_parity_certs.py`](second-check/check_parity_certs.py)) accepts all 32,728 of them ([`second-check/REPLAY.md`](second-check/REPLAY.md)). Covers with general $S_6$ voltages were not tested.
 3. **$(25,16,10)$, target 500 vertices (< 504).** This row was only partly decided here; it is settled completely across all 78 symmetric $2$-$(25,16,10)$ designs in the separate repository [`omar7550/balanced-weighing-matrices-25-16-10`](https://github.com/omar7550/balanced-weighing-matrices-25-16-10).
-4. **By-products (balanced weighing matrices).** The sweep produced two explicit balanced weighing matrices checked in exact integers ($M M^{\top} = M^{\top} M = k I$ with support equal to the stated symmetric design): a $W(40,13)$ on $\mathrm{PG}(3,3)$ ([`data/d40_signed0.jsonl`](data/d40_signed0.jsonl), [`out/cms_d40.jsonl`](out/cms_d40.jsonl)) and a $W(31,16)$ on the complement of $\mathrm{PG}(4,2)$ ([`data/d31_signed0.jsonl`](data/d31_signed0.jsonl)). The $(31,16,8)$ matrix is known since 1995 (Arasu, Dillon, Jungnickel, and Pott 1995). For $(40,13,4)$, a $\mathrm{BW}(40,13,4)$ was announced by R. Mathon (private communication, cited by de Caen, Gregory, and Pritikin 1993); to our knowledge no explicit matrix has been published ([`paper/literature_search.md`](paper/literature_search.md)). We claim neither matrix as novel.
+4. **By-products (balanced weighing matrices).** The sweep produced two explicit balanced weighing matrices checked in exact integers ($M M^{\top} = M^{\top} M = k I$ with support equal to the stated symmetric design): a $W(40,13)$ on $\mathrm{PG}(3,3)$ ([`data/d40_signed0.jsonl`](data/d40_signed0.jsonl), [`out/cms_d40.jsonl`](out/cms_d40.jsonl)) and a $W(31,16)$ on the complement of $\mathrm{PG}(4,2)$ ([`data/d31_signed0.jsonl`](data/d31_signed0.jsonl)). The $(31,16,8)$ matrix is known since 1995 (Arasu, Dillon, Jungnickel, and Pott 1995). For $(40,13,4)$, a $\mathrm{BW}(40,13,4)$ was announced by R. Mathon (private communication, cited by de Caen, Gregory, and Pritikin 1993); to our knowledge no explicit matrix has been published ([`paper/literature_search.pdf`](paper/literature_search.pdf)). We claim neither matrix as novel.
 5. **Controls.** Baker's elliptic semiplane $45_7$ on 45 points is recovered as a $\mathbb{Z}_3$ cover of $\mathrm{PG}(3,2)$ ([`out/witness/PG32.reg_Z3.edges`](out/witness/PG32.reg_Z3.edges)), and an elliptic semiplane $135_{12}$ with Mathon's parameters is recovered as a $\mathbb{Z}_3$ cover of the point-imprimitive flag-transitive $(45,12,3)$ design ([`data/praeger45.jsonl`](data/praeger45.jsonl), [`out/witness/praeger45_imprimitive.reg_Z3.edges`](out/witness/praeger45_imprimitive.reg_Z3.edges); built from Alavi, Bayat, and Daneshkhah, [arXiv:2002.04948](https://arxiv.org/abs/2002.04948), Example 2.4), not of any adjacency design of $\mathrm{srg}(45,12,3,3)$.
 
-Full mathematical write-up: [`paper/note.md`](paper/note.md). Literature search on the balanced weighing matrices: [`paper/literature_search.md`](paper/literature_search.md).
+Full mathematical write-up: [`paper/note.pdf`](paper/note.pdf). Literature search on the balanced weighing matrices: [`paper/literature_search.pdf`](paper/literature_search.pdf).
 
 ---
 
@@ -29,7 +29,7 @@ This repository is the companion of [`omar7550/elliptic-semiplanes-k11`](https:/
 
 ## How it was checked
 
-Every statement in [`paper/note.md`](paper/note.md) is categorised below by its basis and evidence (matching Sections 4, 9, and 10 of [`paper/note.md`](paper/note.md)):
+Every statement in [`paper/note.pdf`](paper/note.pdf) is categorised below by its basis and evidence (matching Sections 4, 9, and 10 of [`paper/note.pdf`](paper/note.pdf)):
 
 | # | Statement | Basis | Evidence |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Every statement in [`paper/note.md`](paper/note.md) is categorised below by its 
 | 7 | Explicit balanced weighing matrices $W(40,13)$ on $\mathrm{PG}(3,3)$ and $W(31,16)$ on the complement of $\mathrm{PG}(4,2)$ | Exact integer arithmetic | Checked by [`src/verify_signing.py`](src/verify_signing.py) and the separately written checker [`second-check/check_bw.py`](second-check/check_bw.py): $M M^{\top} = M^{\top} M = k I$ and support equals the stated symmetric design ([`data/d40_signed0.jsonl`](data/d40_signed0.jsonl), [`out/cms_d40.jsonl`](out/cms_d40.jsonl), [`data/d31_signed0.jsonl`](data/d31_signed0.jsonl); second $\mathrm{PG}(3,3)$ signing from `kissat` in [`out/witness/PG33.bal_Z2.json`](out/witness/PG33.bal_Z2.json)) |
 | 8 | Controls: Baker's $45_7$, $135_{12}$ over the point-imprimitive flag-transitive $(45,12,3)$ design, and non-existence of $S_3$ covers of the 78 $\mathrm{srg}(45,12,3,3)$ adjacency designs | SAT + independent graph verifier ([`src/verify_cover.py`](src/verify_cover.py)) | Positive witnesses pass [`src/verify_cover.py`](src/verify_cover.py) ([`out/witness/`](out/witness/)); negative controls UNSAT with `kissat` and `CaDiCaL`, DRAT verified (86 for $\mathbb{Z}_3$, 78 for $S_3$ without implied clauses; [`out/controls.jsonl`](out/controls.jsonl), [`out/controls_proofs.jsonl`](out/controls_proofs.jsonl)) |
 
-CNF and DRAT files were deleted after checking (the $\mathrm{PG}(3,3)$ $\mathbb{Z}_2 \times \mathbb{Z}_2$ proof is 182 MB and the $\mathrm{PG}(3,3)$ $S_4$ proof is 727 MB). Every proof line in the result files stores the SHA-256 hash of its CNF, and [`src/cover_encode.py`](src/cover_encode.py) regenerates every CNF deterministically. A DRAT check certifies unsatisfiability of a CNF file; correspondence between the CNF and the geometric problem rests on the encoding specification in [`paper/note.md`](paper/note.md) and the positive and negative controls in [`out/controls.jsonl`](out/controls.jsonl).
+CNF and DRAT files were deleted after checking (the $\mathrm{PG}(3,3)$ $\mathbb{Z}_2 \times \mathbb{Z}_2$ proof is 182 MB and the $\mathrm{PG}(3,3)$ $S_4$ proof is 727 MB). Every proof line in the result files stores the SHA-256 hash of its CNF, and [`src/cover_encode.py`](src/cover_encode.py) regenerates every CNF deterministically. A DRAT check certifies unsatisfiability of a CNF file; correspondence between the CNF and the geometric problem rests on the encoding specification in [`paper/note.pdf`](paper/note.pdf) and the positive and negative controls in [`out/controls.jsonl`](out/controls.jsonl).
 
 ---
 
@@ -70,8 +70,8 @@ At the end, `verify.sh` prints commands for optional checks that require externa
 
 ## File Layout
 
-- [`paper/note.md`](paper/note.md) — Complete mathematical write-up, solver and encoding tables, evidence summary, and open cases
-- [`paper/literature_search.md`](paper/literature_search.md) — Literature search on the $(31,16,8)$ and $(40,13,4)$ balanced weighing matrices and de Launey (1992)
+- [`paper/note.pdf`](paper/note.pdf) — Complete mathematical write-up, solver and encoding tables, evidence summary, and open cases
+- [`paper/literature_search.pdf`](paper/literature_search.pdf) — Literature search on the $(31,16,8)$ and $(40,13,4)$ balanced weighing matrices and de Launey (1992)
 - [`verify.sh`](verify.sh) — One-command verification script (Linux, Python 3.10+ stdlib only)
 - [`CHECKSUMS.sha256`](CHECKSUMS.sha256) — SHA-256 checksums for every file in the tree except itself
 - [`second-check/`](second-check/) — Separately written checkers ([`second-check/check_parity_certs.py`](second-check/check_parity_certs.py), [`second-check/check_bw.py`](second-check/check_bw.py)) and their report ([`second-check/REPLAY.md`](second-check/REPLAY.md))
@@ -95,7 +95,7 @@ At the end, `verify.sh` prints commands for optional checks that require externa
 
 ## Status
 
-This work is **computer-assisted**, is **not formalised** in a proof assistant, and has **not been peer reviewed**. No smaller graph of girth 6 was found for degrees 13, 15, 16, or 19, and the known upper bounds of 336, 462, 504, and 720 vertices stand. For the two balanced weighing matrices included here, $(31,16,8)$ is known (Arasu, Dillon, Jungnickel, and Pott 1995), and $(40,13,4)$ was announced by R. Mathon (private communication, cited by de Caen, Gregory, and Pritikin 1993) with no published explicit matrix found in our search ([`paper/literature_search.md`](paper/literature_search.md)).
+This work is **computer-assisted**, is **not formalised** in a proof assistant, and has **not been peer reviewed**. No smaller graph of girth 6 was found for degrees 13, 15, 16, or 19, and the known upper bounds of 336, 462, 504, and 720 vertices stand. For the two balanced weighing matrices included here, $(31,16,8)$ is known (Arasu, Dillon, Jungnickel, and Pott 1995), and $(40,13,4)$ was announced by R. Mathon (private communication, cited by de Caen, Gregory, and Pritikin 1993) with no published explicit matrix found in our search ([`paper/literature_search.pdf`](paper/literature_search.pdf)).
 
 ---
 

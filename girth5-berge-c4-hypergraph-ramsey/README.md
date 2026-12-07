@@ -1,6 +1,6 @@
 # Exact Asymptotics for Multicolor Girth-5 and Linear Berge-$C_4$ 3-Uniform Hypergraph Ramsey Numbers
 
-This repository contains the proof (`PAPER.md`) and standalone zero-float verification suite (`src/verify_girth5_berge_ramsey.py`) resolving the multicolor girth-$5$ $3$-uniform hypergraph Ramsey problem posed by DeStefano, Mahon, Simutis, and Tait (*Electron. J. Combin.* **29**(4), 2022, #P4.26, Section 5; cited in Radziszowski's Dynamic Survey DS1 rev. #18, §7.3(f)).
+This repository contains the proof (`PAPER.pdf`) and standalone zero-float verification suite (`src/verify_girth5_berge_ramsey.py`) resolving the multicolor girth-$5$ $3$-uniform hypergraph Ramsey problem posed by DeStefano, Mahon, Simutis, and Tait (*Electron. J. Combin.* **29**(4), 2022, #P4.26, Section 5; cited in Radziszowski's Dynamic Survey DS1 rev. #18, §7.3(f)).
 
 ## Main Results
 

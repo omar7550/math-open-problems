@@ -2,7 +2,7 @@
 
 Self-contained manuscript and exact rational/combinatorial verification suite establishing the first uniformity-independent linear upper bounds for multicolor Ramsey numbers of $r$-uniform loose cycles $C_\ell^r$ and loose paths $P_\ell^r$ for all lengths $\ell \ge 4$ across all uniformities $r \ge 3$ (and tightening the $\ell = 3$ uniformity-independent constant to $29k$ for both $C_3^r$ and $P_3^r$).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 Let $t := \lfloor (\ell - 1)/2 \rfloor$.
 
@@ -20,11 +20,11 @@ Let $t := \lfloor (\ell - 1)/2 \rfloor$.
 sha256sum -c --strict CHECKSUMS.sha256
 ```
 
-`src/verify_loose_paths_cycles.py` uses Python 3 standard library only, with exact integer and `fractions.Fraction` arithmetic (no floating-point arithmetic, no `assert` statements, no `/` true-division). It verifies full minimality over $r \ge 6$ and satisfaction of the Master Inequality (M), the monotonicity polynomial, explicit rational witnesses $(D_\alpha, D_\beta)$ (both midpoint and Proposition 5.1's $(1 + \delta)$ construction) against all original conditions `(E1)–(E4)`, analytic reduction steps for $A_{\mathrm{closed}}(\ell)$ across $506$ lengths up to $10^{18}$, finite-hypergraph builds of Lemma 2.1's edge-subdivision construction, and exhaustive transversal/backtracking $F$-freeness checks of Proposition 1.1's star-coloring on small instances. The infinite asymptotic theorems themselves are proved in `PAPER.md`.
+`src/verify_loose_paths_cycles.py` uses Python 3 standard library only, with exact integer and `fractions.Fraction` arithmetic (no floating-point arithmetic, no `assert` statements, no `/` true-division). It verifies full minimality over $r \ge 6$ and satisfaction of the Master Inequality (M), the monotonicity polynomial, explicit rational witnesses $(D_\alpha, D_\beta)$ (both midpoint and Proposition 5.1's $(1 + \delta)$ construction) against all original conditions `(E1)–(E4)`, analytic reduction steps for $A_{\mathrm{closed}}(\ell)$ across $506$ lengths up to $10^{18}$, finite-hypergraph builds of Lemma 2.1's edge-subdivision construction, and exhaustive transversal/backtracking $F$-freeness checks of Proposition 1.1's star-coloring on small instances. The infinite asymptotic theorems themselves are proved in `PAPER.pdf`.
 
 ## Files
 
-- `PAPER.md` — Complete manuscript and proofs.
+- `PAPER.pdf` — Complete manuscript and proofs.
 - `src/verify_loose_paths_cycles.py` — Exact rational and finite-hypergraph verifier.
 - `verify.sh` — Reproducible verification runner (`python3 -I -B` and `python3 -I -B -O`).
 - `CHECKSUMS.sha256` — SHA-256 checksums of all package files.

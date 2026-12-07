@@ -2,7 +2,7 @@
 
 We give a computer-assisted proof that no $19 \times 19$ Butson Hadamard matrix over the 15th roots of unity exists: $\mathrm{BH}(19, 15) = \emptyset$. The proof is backed by exact arithmetic recomputations, linear dual certificates over $\mathbb{F}_5$, verified DRAT proofs, two separately written implementations, and a `nauty`-free orbit-stabiliser double-counting validation.
 
-Full mathematical write-up: [`paper/note.md`](paper/note.md).
+Full mathematical write-up: [`paper/note.pdf`](paper/note.pdf).
 
 ---
 
@@ -16,11 +16,11 @@ The method used here is that of W. Bruzda, D. Czifra, I. Nagy and F. Szöllősi 
 
 ## Proof Outline
 
-Writing a normal-form $H \in \mathrm{BH}(19, 15)$ as $H = \overline{A} \circ B$ with cube-root projection $A = H^{\circ 5} \in \Omega_3^{19\times 19}$ and fifth-root factor $B = H^{\circ 6} \in \Omega_5^{19\times 19}$, the nonexistence proof proceeds in four steps (detailed in [`paper/note.md`](paper/note.md)):
+Writing a normal-form $H \in \mathrm{BH}(19, 15)$ as $H = \overline{A} \circ B$ with cube-root projection $A = H^{\circ 5} \in \Omega_3^{19\times 19}$ and fifth-root factor $B = H^{\circ 6} \in \Omega_5^{19\times 19}$, the nonexistence proof proceeds in four steps (detailed in [`paper/note.pdf`](paper/note.pdf)):
 
 1. **Admissible Gram graphs (19 graphs).** Orthogonality of any two rows of $H$ uniquely decomposes into three $3$-cycles and two $5$-cycles ($19 = 3 \cdot 3 + 5 \cdot 2$), forcing $A A^* = 24 I_{19} - 5 J_{19} + 15 M$ for a simple 19-vertex graph $M$ whose edges mark row pairs with inner product $+10$. Using eight exact negative-determinant forbidden induced subgraphs and a cograph/cotree characterisation, exact integer and rational arithmetic shows that out of 127 candidates with $\alpha(M) \le 4$, 43 are positive semidefinite and **19** also satisfy the Eisenstein norm determinant condition—all block-diagonal $K_a + K_b + K_c$ with $\alpha(M) \le 3$ and largest block $a \ge 8$.
 2. **No 14 rows with pairwise inner product $+10$.** Exhaustive extension with isomorph rejection classifies all $+10$-cliques of sizes $k = 1, \dots, 14$ (1,220 classes up to monomial equivalence across $k = 1, \dots, 13$) and finds **0** cliques of size $14$ ($a_{\max} = 13$). This eliminates the 6 admissible Gram graphs with $a \ge 14$.
-3. **Complete classification of cube-root projections (12 classes, 6 up to conjugation).** Exhaustive clique search in the compatibility graph $\Gamma_-(S)$ across all 415 seeds of sizes $a \in \{8, 9, 10, 11, 12, 13\}$ finds 660,240 completions and **12** projection classes up to monomial equivalence—**6** up to monomial equivalence and conjugation ([`out/n19_projections.txt`](out/n19_projections.txt)): **3** of Gram type `(11, 8)` and **3** of Gram type `(10, 9)`, and **0** for all other 17 admissible Gram graphs. Every equivalence used lifts to a normal-form Butson matrix (Lemma 4.1 and Corollary 4.2 of [`paper/note.md`](paper/note.md)), so testing one representative per class suffices.
+3. **Complete classification of cube-root projections (12 classes, 6 up to conjugation).** Exhaustive clique search in the compatibility graph $\Gamma_-(S)$ across all 415 seeds of sizes $a \in \{8, 9, 10, 11, 12, 13\}$ finds 660,240 completions and **12** projection classes up to monomial equivalence—**6** up to monomial equivalence and conjugation ([`out/n19_projections.txt`](out/n19_projections.txt)): **3** of Gram type `(11, 8)` and **3** of Gram type `(10, 9)`, and **0** for all other 17 admissible Gram graphs. Every equivalence used lifts to a normal-form Butson matrix (Lemma 4.1 and Corollary 4.2 of [`paper/note.pdf`](paper/note.pdf)), so testing one representative per class suffices.
 4. **$\mathbb{F}_5$ lifting obstruction (5 linear certificates + 1 refuted 45-variable system).** Every normal-form lift $B$ satisfies a homogeneous $531 \times 342$ linear system over $\mathbb{F}_5$.
    - **Classes 1–5** (ranks 318, 338, 326, 330, 330) are excluded directly by exact $\mathbb{F}_5$ dual certificates ([`certs/step4_gf5_dual_certs.json`](certs/step4_gf5_dual_certs.json)): on a $+10$ row pair, 7 (Class 1) or all 13 (Classes 2–5) coordinates of $I(i,j,0)$ are forced to zero difference, leaving fewer than the mandatory 8 non-zeros.
    - **Class 6** (type `(10, 9)`, rank 304, nullity 38) reduces via 50 forced-zero and 25 linear-relation dual certificates ([`certs/class6_gf5_dual_certs.json`](certs/class6_gf5_dual_certs.json)) to a **45-variable** problem in a 20-dimensional subspace of $\mathbb{F}_5^{45}$ where every row and pairwise difference has exact multiset $\{0^1, 1^2, 2^2, 3^2, 4^2\}$. This system has **0** solutions, established by direct exhaustive search over the 20D subspace ([`second-implementation/step4_audit.py`](second-implementation/step4_audit.py)) and by SAT refutations (Kissat 4.0.4 and CaDiCaL 3.1.0) of two independent CNF encodings with DRAT proofs verified by `drat-trim` ([`certs/class6_rows1to5.drat.bin`](certs/class6_rows1to5.drat.bin) and [`second-implementation/sat/audit_class6.kissat.drat`](second-implementation/sat/audit_class6.kissat.drat)).
@@ -29,8 +29,8 @@ Writing a normal-form $H \in \mathrm{BH}(19, 15)$ as $H = \overline{A} \circ B$ 
 
 ## How it was checked
 
-- **Two separately written implementations:** Every computational stage for $n = 19$ (Step 2 Gram enumeration, Step 3 classification and completions, Step 4 $\mathbb{F}_5$ ranks, dual-certificate checks, Class 6 exhaustive search, and Class 6 SAT/DRAT refutation) was implemented twice in separate codebases ([`src/`](src/) and [`second-implementation/`](second-implementation/)) and produced identical numbers at every stage. See [`second-implementation/REPORT.md`](second-implementation/REPORT.md).
-- **Exact double counting without `nauty`:** Although the classification programs use `nauty` 2.9.3 for isomorph rejection (with two different graph encodings), completeness and irredundancy of all 1,220 seed classes ($k = 1, \dots, 13$), nonexistence at $k = 14$, and completeness and irredundancy of all 12 final projection classes are validated in [`validation/`](validation/) by exact rational orbit-stabiliser double counting, direct backtracking irredundancy tests, and a separate `nauty`-free completion recount across all 415 seeds (`1/1760` for $a \in \{11, 8\}$, `1/432` for $a \in \{10, 9\}$, `0` for $a \in \{12, 13\}$). See [`validation/REPORT.md`](validation/REPORT.md).
+- **Two separately written implementations:** Every computational stage for $n = 19$ (Step 2 Gram enumeration, Step 3 classification and completions, Step 4 $\mathbb{F}_5$ ranks, dual-certificate checks, Class 6 exhaustive search, and Class 6 SAT/DRAT refutation) was implemented twice in separate codebases ([`src/`](src/) and [`second-implementation/`](second-implementation/)) and produced identical numbers at every stage. See [`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf).
+- **Exact double counting without `nauty`:** Although the classification programs use `nauty` 2.9.3 for isomorph rejection (with two different graph encodings), completeness and irredundancy of all 1,220 seed classes ($k = 1, \dots, 13$), nonexistence at $k = 14$, and completeness and irredundancy of all 12 final projection classes are validated in [`validation/`](validation/) by exact rational orbit-stabiliser double counting, direct backtracking irredundancy tests, and a separate `nauty`-free completion recount across all 415 seeds (`1/1760` for $a \in \{11, 8\}$, `1/432` for $a \in \{10, 9\}$, `0` for $a \in \{12, 13\}$). See [`validation/REPORT.pdf`](validation/REPORT.pdf).
 - **Order-16 control:** Before running $n = 19$, we reproduced the $n = 16$ computation of Bruzda–Czifra–Nagy–Szöllősi ([`src/step1_control_n16.cpp`](src/step1_control_n16.cpp), [`out/step1_control_n16.txt`](out/step1_control_n16.txt)), matching Lemma 2.4 (9 Gram types), Table 1, Proposition 2.6 (14 matrices / 1 class of type `(8, 7, 1)`), and Proposition 2.8 ($\mathbb{F}_5$ rank 240/240).
 
 ---
@@ -57,23 +57,23 @@ At the end, `verify.sh` also prints exact commands for optional checks requiring
 
 ## File Layout
 
-- [`paper/note.md`](paper/note.md) — Complete mathematical write-up, lemmas, tables, and trusted-computing-base accounting
-- [`paper/literature_search_2026-11-30.md`](paper/literature_search_2026-11-30.md) — Literature search performed on 2026-11-30
+- [`paper/note.pdf`](paper/note.pdf) — Complete mathematical write-up, lemmas, tables, and trusted-computing-base accounting
+- [`paper/literature_search_2026-11-30.pdf`](paper/literature_search_2026-11-30.pdf) — Literature search performed on 2026-11-30
 - [`verify.sh`](verify.sh) — One-command verification script (Python 3.10+ stdlib and `gcc`)
 - [`CHECKSUMS.sha256`](CHECKSUMS.sha256) — SHA-256 checksums for all files in the tree
 - [`src/`](src/) — Programs of the primary implementation (Steps 1–4 and certificate checker)
 - [`out/`](out/) — Stored outputs of the primary implementation, including [`out/n19_projections.txt`](out/n19_projections.txt) and [`out/step2_admissible_M.json`](out/step2_admissible_M.json)
 - [`certs/`](certs/) — $\mathbb{F}_5$ dual certificates ([`certs/step4_gf5_dual_certs.json`](certs/step4_gf5_dual_certs.json), [`certs/class6_gf5_dual_certs.json`](certs/class6_gf5_dual_certs.json)), Class 6 CNF ([`certs/class6_rows1to5.cnf`](certs/class6_rows1to5.cnf)), and Kissat binary DRAT proof ([`certs/class6_rows1to5.drat.bin`](certs/class6_rows1to5.drat.bin))
 - [`logs/`](logs/) — Solver and `drat-trim` verification logs for [`certs/class6_rows1to5.cnf`](certs/class6_rows1to5.cnf)
-- [`second-implementation/`](second-implementation/) — Separately written programs, outputs, second Class 6 CNF and Kissat DRAT proof ([`second-implementation/sat/audit_class6.kissat.drat`](second-implementation/sat/audit_class6.kissat.drat)), re-run logs ([`second-implementation/rerun/`](second-implementation/rerun/)), and report ([`second-implementation/REPORT.md`](second-implementation/REPORT.md))
-- [`validation/`](validation/) — `nauty`-free orbit-stabiliser double-counting programs, outputs, optional `pynauty` comparison, and report ([`validation/REPORT.md`](validation/REPORT.md))
+- [`second-implementation/`](second-implementation/) — Separately written programs, outputs, second Class 6 CNF and Kissat DRAT proof ([`second-implementation/sat/audit_class6.kissat.drat`](second-implementation/sat/audit_class6.kissat.drat)), re-run logs ([`second-implementation/rerun/`](second-implementation/rerun/)), and report ([`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf))
+- [`validation/`](validation/) — `nauty`-free orbit-stabiliser double-counting programs, outputs, optional `pynauty` comparison, and report ([`validation/REPORT.pdf`](validation/REPORT.pdf))
 - [`LICENSE`](LICENSE) — MIT licence
 
 ---
 
 ## Status
 
-This is a **computer-assisted proof**. It is **not formalised in a proof assistant** and has **not been peer reviewed**. A literature search on 2026-11-30 found no earlier proof or claim of this case (see [`paper/literature_search_2026-11-30.md`](paper/literature_search_2026-11-30.md)).
+This is a **computer-assisted proof**. It is **not formalised in a proof assistant** and has **not been peer reviewed**. A literature search on 2026-11-30 found no earlier proof or claim of this case (see [`paper/literature_search_2026-11-30.pdf`](paper/literature_search_2026-11-30.pdf)).
 
 ---
 

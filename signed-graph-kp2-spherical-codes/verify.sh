@@ -13,7 +13,7 @@ trap 'rm -f ${OUT1:+"$OUT1"} ${OUT2:+"$OUT2"} ${ERR1:+"$ERR1"} ${ERR2:+"$ERR2"}'
 python3 -I -B - "$PY_FILE" <<'PY'
 import ast, sys
 
-src = open(sys.argv[1], "r", encoding="utf-8").read()
+src = open(sys.argv[1], "r", encoding="latin-1" if str(sys.argv[1]).endswith(".pdf") else "utf-8").read()
 tree = ast.parse(src, filename=sys.argv[1])
 allowed_imports = {"itertools", "sys"}
 banned_names = {"float", "complex", "Decimal", "Fraction", "truediv", "pow", "round", "eval", "exec", "__import__"}
@@ -69,7 +69,7 @@ import os, sys
 root = sys.argv[1]
 expected_manifest = {
     "LICENSE",
-    "PAPER.md",
+    "PAPER.pdf",
     "README.md",
     "src/verify_kp2_e8.py",
     "verify.sh",
@@ -108,7 +108,7 @@ if actual_files != expected_files or actual_dirs != expected_dirs:
 
 manifest_path = os.path.join(root, "CHECKSUMS.sha256")
 seen = []
-with open(manifest_path, "r", encoding="utf-8") as fh:
+with open(manifest_path, "r", encoding="latin-1" if str(manifest_path).endswith(".pdf") else "utf-8") as fh:
     for lineno, raw in enumerate(fh, 1):
         line = raw.rstrip("\r\n")
         if not line:

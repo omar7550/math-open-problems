@@ -13,7 +13,7 @@ trap 'rm -f ${OUT1:+"$OUT1"} ${OUT2:+"$OUT2"} ${ERR1:+"$ERR1"} ${ERR2:+"$ERR2"}'
 python3 -I -B - "$PY_FILE" <<'PY'
 import ast, sys
 
-src = open(sys.argv[1], "r", encoding="utf-8").read()
+src = open(sys.argv[1], "r", encoding="latin-1" if str(sys.argv[1]).endswith(".pdf") else "utf-8").read()
 tree = ast.parse(src, filename=sys.argv[1])
 allowed_imports = {"itertools", "sys"}
 banned_names = {"float", "complex", "Decimal", "Fraction", "truediv", "pow", "round", "eval", "exec", "__import__"}
@@ -69,7 +69,7 @@ import configparser, os, re, shutil, subprocess, sys
 root = sys.argv[1]
 expected_manifest = {
     "LICENSE",
-    "PAPER.md",
+    "PAPER.pdf",
     "README.md",
     "src/verify_flash_rainbow.py",
     "verify.sh",
@@ -121,7 +121,7 @@ def is_valid_git_dir(git_dir):
     if not entries.issubset(allowed_git_entries):
         return False
     try:
-        head_txt = open(head_path, "r", encoding="utf-8").read().strip()
+        head_txt = open(head_path, "r", encoding="latin-1" if str(head_path).endswith(".pdf") else "utf-8").read().strip()
     except (OSError, UnicodeDecodeError):
         return False
     head_ok = bool(
@@ -132,7 +132,7 @@ def is_valid_git_dir(git_dir):
         return False
     cfg = configparser.ConfigParser(interpolation=None)
     try:
-        with open(config_path, "r", encoding="utf-8") as cfh:
+        with open(config_path, "r", encoding="latin-1" if str(config_path).endswith(".pdf") else "utf-8") as cfh:
             cfg.read_file(cfh)
         if cfg.defaults() or not cfg.has_section("core") or not cfg.has_option("core", "repositoryformatversion"):
             return False
@@ -184,7 +184,7 @@ if actual_files != expected_files or actual_dirs != expected_dirs:
 
 manifest_path = os.path.join(root, "CHECKSUMS.sha256")
 seen = []
-with open(manifest_path, "r", encoding="utf-8") as fh:
+with open(manifest_path, "r", encoding="latin-1" if str(manifest_path).endswith(".pdf") else "utf-8") as fh:
     for lineno, raw in enumerate(fh, 1):
         line = raw.rstrip("\r\n")
         if not line:

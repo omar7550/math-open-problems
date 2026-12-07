@@ -1,6 +1,6 @@
 # A Sub-$3k$ Upper Bound for the Multicolor Ramsey Number of the $3$-Uniform Loose Triangle
 
-This repository contains the complete proof manuscript (`PAPER.md`) and standalone exact integer/rational verification suite (`src/verify_loose_triangle_ramsey.py`) establishing the first general asymptotic upper bound strictly below $3k$ for the multicolor Ramsey number $R_k(C_3^3)$ of the $3$-uniform loose triangle $C_3^3$.
+This repository contains the complete proof manuscript (`PAPER.pdf`) and standalone exact integer/rational verification suite (`src/verify_loose_triangle_ramsey.py`) establishing the first general asymptotic upper bound strictly below $3k$ for the multicolor Ramsey number $R_k(C_3^3)$ of the $3$-uniform loose triangle $C_3^3$.
 
 ## Main Results
 
@@ -22,7 +22,7 @@ sha256sum -c --strict CHECKSUMS.sha256
 
 ## Files
 
-- `PAPER.md` — Complete self-contained proof manuscript and verified bibliography.
+- `PAPER.pdf` — Complete self-contained proof manuscript and verified bibliography.
 - `src/verify_loose_triangle_ramsey.py` — Exact integer/rational verification script.
 - `verify.sh` — One-command CWD-independent verification runner (`python3 -I -B` and `python3 -I -B -O`).
 - `CHECKSUMS.sha256` — SHA-256 manifest for all 5 content files.

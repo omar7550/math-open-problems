@@ -18,7 +18,7 @@ Vocabulary, as in the second audit: family **B** = the bundle's encoders (`encod
 `encoder_r1_high_g.py`); family **A** = the encoders written by the first two audits
 (`mc_encoder.py`, `mc_encoder_plus.py`, `mc_encoder_walk.py`). Sessions: 1 = `table-entries`,
 2 = `followup`, 3 = this bundle. "Refuted" always means: a SAT run that ended UNSAT and whose
-DRAT proof was accepted by drat-trim. RR = `RESEARCH_REPORT.md`, R = `REPORT.md`.
+DRAT proof was accepted by drat-trim. RR = `RESEARCH_REPORT.pdf`, R = `REPORT.pdf`.
 
 ## Short answer
 

@@ -16,7 +16,7 @@ Let $H$ be any graph of order $h \ge 2$, let $p \ge 3$, and let $\ell = r(K_p, H
 
 ## Repository Contents
 
-- `PAPER.md` — Complete, self-contained mathematical proof (including a self-contained proof of Haxell's independent transversal theorem).
+- `PAPER.pdf` — Complete, self-contained mathematical proof (including a self-contained proof of Haxell's independent transversal theorem).
 - `src/verify_fans.py` — Zero-float, zero-`assert` exact-integer verification suite covering Theorem 1 inequalities & monotonicity ($p \in [3, 5000]$), Theorem 2(a) inequalities & monotonicity ($p \in [3, 5000]$), Theorem 2(b) exact minimax $n^*(p)$ ($p \in [3, 100]$, plus $p = 7$ hand-proof check), lower-bound structure checks, and structured + random tests of the Lemma 2.1 Haxell augmentation algorithm.
 - `verify.sh` — Runs the full verification suite under standard Python and under `PYTHONOPTIMIZE=1`.
 - `CHECKSUMS.sha256` — SHA-256 digests of all release files.

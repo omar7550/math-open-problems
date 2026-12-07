@@ -1,6 +1,6 @@
 # Fixed-$k$ Asymptotics, Universal Bipartite Girth Bounds, and Infinite Polynomial Parity Oscillations for Erdős's Induced Maximum-Degree Problem
 
-This repository contains the manuscript (`PAPER.md`) and standalone exact-integer verification suite (`src/verify_erdos614.py`) for Erdős Problem #614 (Erdős, Reid, Schelp, and Staton, 1996): estimating the minimum number of edges $f(n, k)$ in an $n$-vertex simple graph whose every $(k + 2)$-vertex induced subgraph has maximum degree at least $k$.
+This repository contains the manuscript (`PAPER.pdf`) and standalone exact-integer verification suite (`src/verify_erdos614.py`) for Erdős Problem #614 (Erdős, Reid, Schelp, and Staton, 1996): estimating the minimum number of edges $f(n, k)$ in an $n$-vertex simple graph whose every $(k + 2)$-vertex induced subgraph has maximum degree at least $k$.
 
 ## Main Results
 
@@ -23,7 +23,7 @@ Run the self-contained verification script from the repository root (or from any
 2. Deterministic execution under both `python3 -I -B` and `python3 -I -B -O` with byte-identical stdout and empty stderr;
 3. Strict SHA-256 integrity of all tracked files via `CHECKSUMS.sha256`.
 
-The general proofs of Proposition 1 and Theorems 1–4 are established analytically in `PAPER.md`; the script independently certifies the finite checks (Proposition 1 for $3 \le n \le 6$, Theorem 1 witnesses $4 \le m \le 40$ and exhaustive $4 \le m \le 7$, selected integer inequalities from Theorem 2's LCA-recursion and layer-growth algebra for $4 \le m \le 60$, Füredi's bipartite $K_{2,3}$-free graph for $p \in \{3, 5, 7, 11, 13, 17\}$ and cubic bound $1 \le n \le 500$, Lemma 3.1 pair/triple overlap enumeration, Heawood $\square K_2$ $\mathcal{F}_7$-freeness, and the Theorem 4 LUW95 exponent-denominator comparisons for $3 \le \ell \le 300$, confirming $d = \ell - 1 < \ell$ beating the even benchmark in 199 cases and $d = \ell$ matching the even benchmark in 99 cases with the comparison for $f$ undecided).
+The general proofs of Proposition 1 and Theorems 1–4 are established analytically in `PAPER.pdf`; the script independently certifies the finite checks (Proposition 1 for $3 \le n \le 6$, Theorem 1 witnesses $4 \le m \le 40$ and exhaustive $4 \le m \le 7$, selected integer inequalities from Theorem 2's LCA-recursion and layer-growth algebra for $4 \le m \le 60$, Füredi's bipartite $K_{2,3}$-free graph for $p \in \{3, 5, 7, 11, 13, 17\}$ and cubic bound $1 \le n \le 500$, Lemma 3.1 pair/triple overlap enumeration, Heawood $\square K_2$ $\mathcal{F}_7$-freeness, and the Theorem 4 LUW95 exponent-denominator comparisons for $3 \le \ell \le 300$, confirming $d = \ell - 1 < \ell$ beating the even benchmark in 199 cases and $d = \ell$ matching the even benchmark in 99 cases with the comparison for $f$ undecided).
 
 ## License
 

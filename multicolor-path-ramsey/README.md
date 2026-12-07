@@ -2,7 +2,7 @@
 
 Self-contained mathematical paper and exact-integer verification suite addressing the multicolor path Ramsey conjectures of Omidi and Raeisi (*Electron. J. Combin.* 18(1), 2011, #P24; listed in Radziszowski's Dynamic Survey DS1 rev. #18, §6.4.2(e)).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (Complete Refutation for All $t \ge 4$, All $n \ge 2$).** Modifying the affine-plane blow-up construction of Bierbrauer and Gyárfás (1987) with a $4$-cap weighting of $AG(2,3)$ extended by star layers, we prove
    $$R_t(P_{2n}) \ge (t + 2)n - t + 2 \cdot \mathbf{1}_{n \equiv 2 \pmod 3}$$
@@ -25,11 +25,11 @@ chmod +x verify.sh
 sha256sum -c --strict CHECKSUMS.sha256
 ```
 
-The general theorems are proved analytically in `PAPER.md`. `src/verify_omidi_raeisi.py` performs finite witness, bijection, exhaustive small bipartite Ramsey, and threshold-comparison checks using exact integer arithmetic only (no floating-point arithmetic, no true division `/`, and no `assert` statements).
+The general theorems are proved analytically in `PAPER.pdf`. `src/verify_omidi_raeisi.py` performs finite witness, bijection, exhaustive small bipartite Ramsey, and threshold-comparison checks using exact integer arithmetic only (no floating-point arithmetic, no true division `/`, and no `assert` statements).
 
 ## Contents
 
-- `PAPER.md` — full mathematical proofs and references
+- `PAPER.pdf` — full mathematical proofs and references
 - `src/verify_omidi_raeisi.py` — exact-integer verification script
 - `verify.sh` — reproducible runner (`-I -B` and `-I -B -O`)
 - `CHECKSUMS.sha256` — SHA-256 checksums of all package files

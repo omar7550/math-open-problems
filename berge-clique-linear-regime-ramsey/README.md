@@ -1,6 +1,6 @@
 # Exact and Asymptotic Multicolor Berge-Clique Ramsey Numbers in the Linear Regime $c < r < 2c$
 
-This repository contains the proof (`PAPER.md`) and standalone zero-float verification suite (`src/verify_berge_clique_linear_ramsey.py`) establishing exact formulas, sharp asymptotics, and universal upper/lower-bound improvements for multicolor $r$-uniform Berge-clique Ramsey numbers $R(\mathcal{B}^r K_{n_1}, \dots, \mathcal{B}^r K_{n_c})$ across the linear regime $c < r < 2c$ (Gerbner–Methuku–Omidi–Vizer, *SIAM J. Discrete Math.* **34**(1), 2020; Gerbner, *Electron. J. Combin.* **27**(2), 2020; Radziszowski DS1 rev. #18, §7.3(e)).
+This repository contains the proof (`PAPER.pdf`) and standalone zero-float verification suite (`src/verify_berge_clique_linear_ramsey.py`) establishing exact formulas, sharp asymptotics, and universal upper/lower-bound improvements for multicolor $r$-uniform Berge-clique Ramsey numbers $R(\mathcal{B}^r K_{n_1}, \dots, \mathcal{B}^r K_{n_c})$ across the linear regime $c < r < 2c$ (Gerbner–Methuku–Omidi–Vizer, *SIAM J. Discrete Math.* **34**(1), 2020; Gerbner, *Electron. J. Combin.* **27**(2), 2020; Radziszowski DS1 rev. #18, §7.3(e)).
 
 ## Main Results
 

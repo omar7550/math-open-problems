@@ -1,6 +1,6 @@
 # Second Check of the Follow-Up Computation
 
-This directory holds the programs and stored outputs of a second check of the follow-up computation ([`../../paper/note_followup.md`](../../paper/note_followup.md), [`../../followup/`](../../followup/)), made on 2026-12-01 after that computation had ended. It changed nothing in `followup/`; the wording of the note was corrected afterwards to follow it.
+This directory holds the programs and stored outputs of a second check of the follow-up computation ([`../../paper/note_followup.pdf`](../../paper/note_followup.pdf), [`../../followup/`](../../followup/)), made on 2026-12-01 after that computation had ended. It changed nothing in `followup/`; the wording of the note was corrected afterwards to follow it.
 
 The solver and the proof checker were built separately for this check, on two machines that differ in processor, compiler, and operating system (x86-64 and arm64): `kissat` from tag `rel-4.0.4` (commit `8af8e56f174b778aef3aa45af9f739b2a5f492c2`, the commit printed in the solver logs of the computation) and `drat-trim` from commit `2e3b2dc0ecf938addbd779d42877b6ed69d9a985` (`drat-trim.c` SHA-256 `d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee`, compiled with `-O2 -std=gnu99`). The machine on which the computation itself had run was not used. Formulas and proofs were deleted after the check; `out/` holds hashes, tables, and logs.
 
@@ -65,7 +65,7 @@ Both the computation and this check come from the same group. This is a second, 
 
 "Two encoders" means two separately written programs that turn "there is an $(r,z,g)$-graph on $n$ vertices" into a formula. They are not independent in every respect: both fix the tree of Theorem 3.1 of the source paper and break its automorphisms, both formulas go to the same solver, and all proofs go to the same checker.
 
-**Corrections that this check led to in the write-up.** The first version of the note stated the four one-encoder values in two sentences without the qualifier, had no graph files for their upper bounds, presented order 44 of `(11,6,4)` as a closed gap without saying that the value is in print, counted 34 instead of 33 values with both encoder families, did not mention that the job driver had been changed and restarted during the computation, and gave time totals that mixed two clocks. None of this changed a number; all of it is corrected in [`../../paper/note_followup.md`](../../paper/note_followup.md).
+**Corrections that this check led to in the write-up.** The first version of the note stated the four one-encoder values in two sentences without the qualifier, had no graph files for their upper bounds, presented order 44 of `(11,6,4)` as a closed gap without saying that the value is in print, counted 34 instead of 33 values with both encoder families, did not mention that the job driver had been changed and restarted during the computation, and gave time totals that mixed two clocks. None of this changed a number; all of it is corrected in [`../../paper/note_followup.pdf`](../../paper/note_followup.pdf).
 
 ---
 

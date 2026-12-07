@@ -2,7 +2,7 @@
 
 Complete resolution of both open questions in Section 5 of Adam LaClair, Matthew Mastroeni, Jason McCullough, and Irena Peeva, *Koszul binomial edge ideals*, *Forum of Mathematics, Sigma* **14** (2026), e3, `doi:10.1017/fms.2025.10153`, `arXiv:2601.15243` (`[LMMP26]`), characterizing all claw-free strongly chordal graphs (equivalently, all graphs with Koszul binomial edge ideals) via disjoint-branch clique trees and classifying the maximal $r$-connected closed-subgraph equivalence across all $(k, r) \in \mathbb{Z}_{\ge 2} \times \mathbb{Z}_{\ge 1}$.
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (Disjoint-Branch Clique-Tree Characterization).** Building on classical chordal, strongly chordal, interval, proper-interval, and closed-graph theory (`[Dir61]`, `[FG65]`, `[Rob69]`, `[Far83]`, `[BP93]`, `[CR14]`), the earlier vertex-clique-partition orientation result of Confessore, Dell'Olmo, and Giordani `[CDG99]`, and Berit Grußien's clique-tree uniqueness and star/fork branching-clique classification for claw-free chordal graphs (`[Gru19, Lemmas 3.1–3.2, Corollary 3.6, Lemma 3.7]`), we give short self-contained proofs of Lemmas 1–2 (adjacent-separator incomparability as a consequence of `[Gru19, Lemmas 3.1–3.2]`, and clique-tree uniqueness `[Gru19, Corollary 3.6]`) and establish the complete if-and-only-if characterization directly inside all chordal graphs (without pre-assuming claw-freeness or clique-tree uniqueness): a connected graph $G$ is claw-free and strongly chordal (equivalently, its binomial edge ideal $J_G$ is Koszul by `[LMMP26, Theorem 1.2, Corollary 2.4]`) if and only if $G$ is chordal and admits a clique tree $T$ (necessarily unique) such that:
    - at every branching clique $C \in V(T)$ ($\deg_T(C) \ge 3$), the incident minimal separators $\{C \cap C' : C' \in N_T(C)\}$ are pairwise disjoint; and
@@ -39,7 +39,7 @@ Run the self-contained verification script from this directory (or from any work
 
 ## Repository Contents
 
-- `PAPER.md` — Self-contained mathematical paper with complete proofs of Lemmas 1–2 and Theorems 1–4.
+- `PAPER.pdf` — Self-contained mathematical paper with complete proofs of Lemmas 1–2 and Theorems 1–4.
 - `README.md` — Overview, main results, and verification instructions.
 - `src/verify_cfsc_structure.py` — Exact integer, zero-floating-point Python verification script.
 - `verify.sh` — Reproducible three-stage verification harness (inventory/symlink/`.git`/checksum gate, hardened AST gate, and dual `-B`/`-B -O` gate).

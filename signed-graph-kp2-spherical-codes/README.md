@@ -1,6 +1,6 @@
 # Complete Determination of $k_p(2)$ and Extremal Signed Graphs for Spherical Two-Distance Sets
 
-This repository contains the paper ([PAPER.md](PAPER.md)) and deterministic exact integer verification script ([src/verify_kp2_e8.py](src/verify_kp2_e8.py)) completely resolving **Problem 5.4** of Jiang and Polyanskii (`[JP25]`, *Forum of Mathematics, Sigma* **13** (2025), e163), determining the signed-graph eigenvalue parameter $k_p(2)$ for all $p \in \{3, 4, \dots, 29\}$ (and hence all $p \ge 3$), classifying all extremal connected signed graphs attaining $k_p(2)$, and settling the asymptotic maximum size $N_{\alpha,\beta}(d)$ of spherical two-distance sets along the entire $\lambda = 2$ line.
+This repository contains the paper ([PAPER.pdf](PAPER.pdf)) and deterministic exact integer verification script ([src/verify_kp2_e8.py](src/verify_kp2_e8.py)) completely resolving **Problem 5.4** of Jiang and Polyanskii (`[JP25]`, *Forum of Mathematics, Sigma* **13** (2025), e163), determining the signed-graph eigenvalue parameter $k_p(2)$ for all $p \in \{3, 4, \dots, 29\}$ (and hence all $p \ge 3$), classifying all extremal connected signed graphs attaining $k_p(2)$, and settling the asymptotic maximum size $N_{\alpha,\beta}(d)$ of spherical two-distance sets along the entire $\lambda = 2$ line.
 
 ## Prior Art and Context
 
@@ -36,7 +36,7 @@ Run the deterministic exact-integer verification suite (requires Python 3.10 or 
 
 ## Files
 
-- `PAPER.md` — Complete paper with all proofs and references.
+- `PAPER.pdf` — Complete paper with all proofs and references.
 - `README.md` — Overview, prior-art attribution, and reproduction instructions.
 - `src/verify_kp2_e8.py` — Pure exact integer verifier.
 - `verify.sh` — AST-gated, determinism-checked verification driver.

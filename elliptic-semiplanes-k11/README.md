@@ -2,7 +2,7 @@
 
 We give a computational proof that none of the 1,106 symmetric $2$-$(23,11,5)$ designs admits a 5-fold cover whose incidence graph has girth 6 for arbitrary permutation voltages in $S_5$, so no elliptic semiplane with $k = 11$ on 115 points exists. Combined with the published exclusions of the projective plane of order 10 (Lam, Thiel, and Swiercz 1989) and of symmetric configurations $112_{11}$ (Kaski and Östergård 2008), every elliptic semiplane with $k = 11$ has 120 or 121 points. The computation is backed by hand-proved reductions, two SAT solvers (`kissat` 4.0.4 and `CaDiCaL` 3.1.0), `drat-trim`-verified proofs for all 1,106 instances with logged CNF SHA-256 hashes ([`out/results_drat_full.jsonl`](out/results_drat_full.jsonl)), a second formulation on 267 designs, a separately written second implementation on 40 designs, and an exact-count control reproducing 864 solutions.
 
-Full mathematical write-up: [`paper/note.md`](paper/note.md).
+Full mathematical write-up: [`paper/note.pdf`](paper/note.pdf).
 
 ---
 
@@ -22,13 +22,13 @@ In an elliptic semiplane with line size $k = 11$ on $n$ points, each point is co
 
 ## How it was checked
 
-Every claim in [`paper/note.md`](paper/note.md) is categorised below by its basis and evidence (corresponding to rows 1 to 10 of the table in [`paper/note.md`](paper/note.md)):
+Every claim in [`paper/note.pdf`](paper/note.pdf) is categorised below by its basis and evidence (corresponding to rows 1 to 10 of the table in [`paper/note.pdf`](paper/note.pdf)):
 
 | # | Statement | Basis | Evidence |
 |---|---|---|---|
-| 1 | An elliptic semiplane with $k = 11$ on 115 points is equivalent to a 5-fold girth-6 cover of a symmetric $2$-$(23,11,5)$ design; voltages normalise to the identity on a spanning tree | Lemmas 1 and 2 of [`paper/note.md`](paper/note.md) | Proved by hand |
-| 2 | There are 1,106 isomorphism classes of symmetric $2$-$(23,11,5)$ designs (points and blocks distinguished) | Literature (Spence; 60 Hadamard matrices of order 24) | Rebuilt in [`data/designs_23_11_5.jsonl`](data/designs_23_11_5.jsonl) (58 self-dual, 524 dual pairs; 909 trivial and 197 non-trivial automorphism groups matching Spence's distribution); matched exactly to Spence's full catalogue in [`second-implementation/REPORT.md`](second-implementation/REPORT.md) |
-| 3 | None of the 1,106 designs has a girth-6 5-fold cover with $S_5$ voltages | SAT, encoder A ([`src/cover_sat.py`](src/cover_sat.py)) | `kissat` 4.0.4: 1,106 UNSAT. `CaDiCaL` 3.1.0, same CNF: 1,106 UNSAT. `kissat` + `drat-trim`: all 1,106 VERIFIED in [`out/results_drat_full.jsonl`](out/results_drat_full.jsonl) with logged CNF SHA-256 hashes (proof files, 9.3 GB total, were not kept; 213 designs had also been checked in an earlier pass). Second formulation, encoder B ([`src/cover_naive.py`](src/cover_naive.py)): 267 designs, all UNSAT. Separately written second implementation ([`second-implementation/REPORT.md`](second-implementation/REPORT.md)): 40 designs, all UNSAT |
+| 1 | An elliptic semiplane with $k = 11$ on 115 points is equivalent to a 5-fold girth-6 cover of a symmetric $2$-$(23,11,5)$ design; voltages normalise to the identity on a spanning tree | Lemmas 1 and 2 of [`paper/note.pdf`](paper/note.pdf) | Proved by hand |
+| 2 | There are 1,106 isomorphism classes of symmetric $2$-$(23,11,5)$ designs (points and blocks distinguished) | Literature (Spence; 60 Hadamard matrices of order 24) | Rebuilt in [`data/designs_23_11_5.jsonl`](data/designs_23_11_5.jsonl) (58 self-dual, 524 dual pairs; 909 trivial and 197 non-trivial automorphism groups matching Spence's distribution); matched exactly to Spence's full catalogue in [`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf) |
+| 3 | None of the 1,106 designs has a girth-6 5-fold cover with $S_5$ voltages | SAT, encoder A ([`src/cover_sat.py`](src/cover_sat.py)) | `kissat` 4.0.4: 1,106 UNSAT. `CaDiCaL` 3.1.0, same CNF: 1,106 UNSAT. `kissat` + `drat-trim`: all 1,106 VERIFIED in [`out/results_drat_full.jsonl`](out/results_drat_full.jsonl) with logged CNF SHA-256 hashes (proof files, 9.3 GB total, were not kept; 213 designs had also been checked in an earlier pass). Second formulation, encoder B ([`src/cover_naive.py`](src/cover_naive.py)): 267 designs, all UNSAT. Separately written second implementation ([`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf)): 40 designs, all UNSAT |
 | 4 | None of the 1,106 designs has a $\mathbb{Z}_5$ voltage lift of girth 6 | Implied by row 3; also run separately | `kissat`: 1,106 UNSAT; `drat-trim` VERIFIED for all 1,106 ([`out/results_drat.jsonl`](out/results_drat.jsonl)) |
 | 5 | On $J_5$ with fibres of size 5, in the modes and normalisations tested, encoders A and B return the exact known number of solutions | Exact count ([`src/validate_encoders.py`](src/validate_encoders.py)) | 864 solutions = brute-force count without SAT = theoretical count from the uniqueness of the plane of order 5 ([`out/validate_encoders.json`](out/validate_encoders.json), [`out/naive_controls.jsonl`](out/naive_controls.jsonl), [`out/second_controls.jsonl`](out/second_controls.jsonl)) |
 | 6 | **Control (known result):** none of the five $(56,11,2)$ biplanes has a $\mathbb{Z}_2$ signing satisfying the pair equations, reproducing Kaski and Östergård (2008) that no $112_{11}$ exists | Linear algebra over $\mathrm{GF}(2)$ ([`src/biplane_gf2.py`](src/biplane_gf2.py)) | Five explicit inconsistency certificates (27, 29, 17, 17, and 9 point pairs summing to $0 = 1$) in [`cert/biplanes/`](cert/biplanes/), re-checked by the second implementation; negative control only, not a claimed result |
@@ -37,7 +37,7 @@ Every claim in [`paper/note.md`](paper/note.md) is categorised below by its basi
 | 9 | No $115_{11}$ has an automorphism of order 23 | Semiregularity + counting filter (7 orbit matrices, [`src/orbit_matrices.py`](src/orbit_matrices.py)) + SAT | 49 cubes, each UNSAT with `kissat` (`drat-trim` VERIFIED) and `CaDiCaL` ([`out/cc115_z23.jsonl`](out/cc115_z23.jsonl), [`out/cc115_z23_cadical.jsonl`](out/cc115_z23_cadical.jsonl)) |
 | 10 | **Open:** automorphism of order 11 of a $115_{11}$ | Lemma 4 reduces the case to one SAT instance ([`src/zp_fixed.py`](src/zp_fixed.py)) | **UNKNOWN** (see [What is open](#what-is-open) below) |
 
-A DRAT check certifies unsatisfiability of a CNF file; correspondence between the CNF and the geometric problem rests on the hand-proved reductions, the exact-count and positive controls (Baker's $45_7$ on $\mathrm{PG}(3,2)$ and 864 on $J_5$), the prefix-relaxation probe ([`out/relaxation_probe.jsonl`](out/relaxation_probe.jsonl)), encoder B, and the separately written second implementation ([`second-implementation/REPORT.md`](second-implementation/REPORT.md)).
+A DRAT check certifies unsatisfiability of a CNF file; correspondence between the CNF and the geometric problem rests on the hand-proved reductions, the exact-count and positive controls (Baker's $45_7$ on $\mathrm{PG}(3,2)$ and 864 on $J_5$), the prefix-relaxation probe ([`out/relaxation_probe.jsonl`](out/relaxation_probe.jsonl)), encoder B, and the separately written second implementation ([`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf)).
 
 ---
 
@@ -64,7 +64,7 @@ At the end, `verify.sh` prints commands for optional checks requiring external t
 
 ## File Layout
 
-- [`paper/note.md`](paper/note.md) — Complete mathematical write-up, proofs of Lemmas 1–4, evidence tables, caveats, and summary of what was not done
+- [`paper/note.pdf`](paper/note.pdf) — Complete mathematical write-up, proofs of Lemmas 1–4, evidence tables, caveats, and summary of what was not done
 - [`verify.sh`](verify.sh) — One-command verification script (Linux, Python 3.10+ stdlib only)
 - [`CHECKSUMS.sha256`](CHECKSUMS.sha256) — SHA-256 checksums for all files in the tree
 - [`data/`](data/) — The 1,106 symmetric $2$-$(23,11,5)$ designs ([`data/designs_23_11_5.jsonl`](data/designs_23_11_5.jsonl)), control designs ([`data/controls.jsonl`](data/controls.jsonl), [`data/j5.jsonl`](data/j5.jsonl)), and sample design-id lists
@@ -74,7 +74,7 @@ At the end, `verify.sh` prints commands for optional checks requiring external t
 - [`cert/`](cert/) — Self-contained GF(2) inconsistency certificates for the biplane negative control ([`cert/biplanes/`](cert/biplanes/))
 - [`witness/`](witness/) — Verified control witnesses (Baker's $45_7$, $48_7$, and $120_{11}$ on 240 vertices)
 - [`logs/`](logs/) — Run log of the full 1,106-design certified DRAT sweep ([`logs/sweep_sm_free_drat_full.log`](logs/sweep_sm_free_drat_full.log))
-- [`second-implementation/`](second-implementation/) — Report of the separately written second implementation and verification ([`second-implementation/REPORT.md`](second-implementation/REPORT.md))
+- [`second-implementation/`](second-implementation/) — Report of the separately written second implementation and verification ([`second-implementation/REPORT.pdf`](second-implementation/REPORT.pdf))
 - [`LICENSE`](LICENSE) — MIT licence
 
 ---
@@ -87,8 +87,8 @@ Two literature searches in November 2026 found no earlier decision on the existe
 
 ## What is open
 
-- **Automorphism of order 11 of a $115_{11}$:** Lemma 4 in [`paper/note.md`](paper/note.md) reduces this to one SAT instance of 116,080 variables and 352,969 clauses ([`src/zp_fixed.py`](src/zp_fixed.py)). Neither `kissat` (4.3 minutes) nor `CaDiCaL` (18.3 minutes) returned a verdict, and 4 cubes timed out at 100 s each ([`out/zpfixed/`](out/zpfixed/)). Splitting on the 504 normal-form base lines of $\Lambda_1$, a sizing run ([`sizing/sizing_driver.py`](sizing/sizing_driver.py), [`out/zpfixed/order11_sizing.cubes.jsonl`](out/zpfixed/order11_sizing.cubes.jsonl)) solved 8 sample cubes (indices 50, 113, 176, 239, 302, 365, 428, 491) with `kissat`: all 8 were UNSAT in 450 to 869 s each (mean 681 s, no proofs produced), projecting about 95 core-hours for all 504 cubes. The other 496 cubes were not run, so the case remains open.
-- **Semiregular $\mathbb{Z}_5$ action on $115_{11}$ with orbit-matrix entries equal to 2:** not searched (see the structural condition in [`paper/note.md`](paper/note.md)).
+- **Automorphism of order 11 of a $115_{11}$:** Lemma 4 in [`paper/note.pdf`](paper/note.pdf) reduces this to one SAT instance of 116,080 variables and 352,969 clauses ([`src/zp_fixed.py`](src/zp_fixed.py)). Neither `kissat` (4.3 minutes) nor `CaDiCaL` (18.3 minutes) returned a verdict, and 4 cubes timed out at 100 s each ([`out/zpfixed/`](out/zpfixed/)). Splitting on the 504 normal-form base lines of $\Lambda_1$, a sizing run ([`sizing/sizing_driver.py`](sizing/sizing_driver.py), [`out/zpfixed/order11_sizing.cubes.jsonl`](out/zpfixed/order11_sizing.cubes.jsonl)) solved 8 sample cubes (indices 50, 113, 176, 239, 302, 365, 428, 491) with `kissat`: all 8 were UNSAT in 450 to 869 s each (mean 681 s, no proofs produced), projecting about 95 core-hours for all 504 cubes. The other 496 cubes were not run, so the case remains open.
+- **Semiregular $\mathbb{Z}_5$ action on $115_{11}$ with orbit-matrix entries equal to 2:** not searched (see the structural condition in [`paper/note.pdf`](paper/note.pdf)).
 - **Symmetric configurations $115_{11}$ that are not elliptic semiplanes, and the orders 114, 116, 118 and 119:** not treated here.
 
 ---

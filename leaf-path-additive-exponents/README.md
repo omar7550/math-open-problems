@@ -14,7 +14,7 @@ Self-contained mathematical paper and exact-integer verification suite addressin
 
 ## Repository Layout
 
-- `PAPER.md` — Complete mathematical proofs of Lemmas 1–4 and Theorems 1–4.
+- `PAPER.pdf` — Complete mathematical proofs of Lemmas 1–4 and Theorems 1–4.
 - `src/verify_leaf_path_additive.py` — Pure-Python exact-integer verifier (zero imports, zero floating-point operations, zero true-division (`/`), zero `assert` statements) covering all six verification suites.
 - `verify.sh` — Three-stage deterministic verification harness performing file-inventory/manifest/SHA-256 integrity checks (including read-only clean-checkout `.git` hygiene), exact-arithmetic AST lint on the verifier, and dual `python3 -I -B` / `python3 -I -B -O` reproducibility checks.
 - `CHECKSUMS.sha256` — Strict SHA-256 manifest of the five release files.

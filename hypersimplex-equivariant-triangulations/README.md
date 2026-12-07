@@ -11,7 +11,7 @@ Self-contained mathematical paper and exact-integer verification suite resolving
 
 ## Repository Layout
 
-- `PAPER.md` — Complete mathematical proofs of Theorems 1–4 and Lemmas 1–2.
+- `PAPER.pdf` — Complete mathematical proofs of Theorems 1–4 and Lemmas 1–2.
 - `src/verify_hypersimplex_equivariant.py` — Pure-Python exact-integer verifier (`itertools.{combinations, permutations, product}` only; zero floating-point operations or assertions) covering all six verification suites.
 - `verify.sh` — Three-stage deterministic verification harness performing file-inventory/manifest/SHA-256 integrity checks (including read-only clean-checkout `.git` hygiene), exact-arithmetic AST lint on the verifier, and dual `python3 -I -B` / `python3 -I -B -O` reproducibility checks.
 - `CHECKSUMS.sha256` — Strict SHA-256 manifest of the five release files.

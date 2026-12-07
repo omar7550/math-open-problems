@@ -2,7 +2,7 @@
 
 This repository contains self-contained combinatorial proofs and an exact-integer verification script for four theorems advancing **Grossman's 1979 Unicyclic Ramsey Conjecture** ($R(G, G) = 2|V(G)| - 1$ for every connected unicyclic graph $G$ of odd girth on $n \ge 4$ vertices; Radziszowski Dynamic Survey DS1, rev. 18, §5.11).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (General Hairy Odd Cycles):** For every odd $g = 2k + 1 \ge 5$ and every hairy odd cycle $G = C_g(a_1, \dots, a_g)$ with $m = \sum_{i=1}^g a_i$ pendant leaves,
    $$R(G, G) = 2(g + m) - 1$$
@@ -15,7 +15,7 @@ This repository contains self-contained combinatorial proofs and an exact-intege
 
 ## Verification
 
-All proofs in [`PAPER.md`](PAPER.md) are human-readable combinatorial proofs. The standalone exact-integer script [`src/verify_grossman.py`](src/verify_grossman.py) (Python 3 standard library only, zero floats, zero `assert` statements) independently checks the lower-bound colorings, all finite parameter reductions and arithmetic inequalities in Theorems 1–3, the $K_{11, 9, 12}$ embedding of $S_{11}$, and all Theorem 4 / Corollary 4.1 cases up to $n \le 200$.
+All proofs in [`PAPER.pdf`](PAPER.pdf) are human-readable combinatorial proofs. The standalone exact-integer script [`src/verify_grossman.py`](src/verify_grossman.py) (Python 3 standard library only, zero floats, zero `assert` statements) independently checks the lower-bound colorings, all finite parameter reductions and arithmetic inequalities in Theorems 1–3, the $K_{11, 9, 12}$ embedding of $S_{11}$, and all Theorem 4 / Corollary 4.1 cases up to $n \le 200$.
 
 ```bash
 chmod +x verify.sh
@@ -24,7 +24,7 @@ chmod +x verify.sh
 
 ## Files
 
-- [`PAPER.md`](PAPER.md) — Complete paper with all proofs and references
+- [`PAPER.pdf`](PAPER.pdf) — Complete paper with all proofs and references
 - [`src/verify_grossman.py`](src/verify_grossman.py) — Standalone exact-integer verification script
 - [`verify.sh`](verify.sh) — One-command checksum and verification runner
 - [`CHECKSUMS.sha256`](CHECKSUMS.sha256) — SHA-256 manifest for all files except itself

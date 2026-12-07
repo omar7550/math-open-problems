@@ -10,7 +10,7 @@ Following [AACNS17], [Cam22], and [BCDD24, Definitions 1.1–1.3 and Proposition
 - In [BCDD24, Question 11.1], they asked whether $\operatorname{diam}(D(G))$ can exceed $6$ when $Z(G) = 1$ and $D(G)$ is connected—a threshold already exceeded by the sporadic simple Mathieu group $M_{11}$ of order $7920$, whose twin-reduced difference graph on $385 = 165 + 220$ vertices with diameter $10$ and girth $10$ appears in [BCDD24, Section 10.5] (without being linked there to Question 11.1).
 - By contrast, for the commuting graph $\operatorname{Com}(G)$, connected diameter is unbounded when $Z(G) \ne 1$ ([GP13, Theorem 1.1 and Lemma 2.2], finite special $2$-groups), yet bounded when $Z(G) = 1$: at most $10$ on every connected component in general ([MP13, Theorem 1.1]) and at most $8$ for finite soluble groups with connected $\operatorname{Com}(G)$ ([Par13, Theorem 1.1]).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Affine-Incidence Framework (Theorem 1).** For any odd prime $p$, finite-dimensional $\mathbb{F}_p$-vector spaces $V, W$ ($\dim_{\mathbb{F}_p} V \ge 1$), and nonzero subspace $\mathcal{T} \le \operatorname{Hom}_{\mathbb{F}_p}(V, W)$ with $\bigcap_{T \in \mathcal{T}} \ker(T) = \{0\}$, the finite metabelian $\{2, p\}$-group $G(\mathcal{T}) = \big((V \oplus W) \rtimes \mathcal{T}\big) \rtimes \langle \tau \rangle$ ($\tau(v, w, T) = (v, -w, -T)$) has order $2|V||W||\mathcal{T}|$, exponent $2p$, and trivial center $Z(G(\mathcal{T})) = 1$. Its difference graph $D(G(\mathcal{T}))$ is bipartite and twin-reduces to the affine point–flat incidence graph $\mathcal{I}(\mathcal{T}, \mathcal{K})$ of $\mathcal{T}$ against cosets of $K_v = \{S \in \mathcal{T} : S(v) = 0\}$ ($v \in V \setminus \{0\}$). Moreover, $D(G(\mathcal{T}))$ is connected iff $\Sigma = \{S \in \mathcal{T} \setminus \{0\} : \ker(S) \ne \{0\}\}$ generates $(\mathcal{T}, +)$, with an exact diameter formula in terms of $\operatorname{Cay}(\mathcal{T}, \Sigma)$.
 2. **Unbounded Diameter for Trivial-Center Groups (Theorem 2 and Corollary 2.1).** For every integer $d \ge 2$, every odd prime power $q = p^k \ge d$, and every subfield $\mathbb{F}_r \subseteq \mathbb{F}_q$, choosing $d$ pairwise distinct scalars $\lambda_1, \dots, \lambda_d \in \mathbb{F}_q$ defines a finite metabelian $\{2, p\}$-group $G_{q, r, d}$ of order $2 q^{d+2} r^d$, Fitting length $2$, derived length $2$, exponent $2p$, and $Z(G_{q, r, d}) = 1$ such that:
@@ -34,11 +34,11 @@ Run the self-contained exact verification suite (requires only `bash`, `python3`
 
 ## Repository Contents
 
-- `PAPER.md` — Full proofs of Theorems 1–3, Lemma 1.1, and Corollary 2.1.
+- `PAPER.pdf` — Full proofs of Theorems 1–3, Lemma 1.1, and Corollary 2.1.
 - `README.md` — Summary, prior-art context, and verification instructions.
 - `src/verify_diffgraph_diam.py` — Exact integer verifier for concrete raw-group witnesses ($G_{3,3,2}$, $G_{3,3,3}$, $M_{3,13}$, $M_{3,37}$, $M_{5,41}$, $G_{10}$) and higher-diameter affine-incidence quotients ($\mathcal{I}_{5,4}$, $\mathcal{I}_{5,5}$, $\mathcal{I}_{3,4}$, $\mathcal{I}_{3,5}$, $\mathcal{I}_{3,6}$ up to diameter $14$).
 - `verify.sh` — Reproducible verification and integrity gate.
-- `CHECKSUMS.sha256` — SHA-256 checksums for the five other release files (`LICENSE`, `PAPER.md`, `README.md`, `src/verify_diffgraph_diam.py`, `verify.sh`).
+- `CHECKSUMS.sha256` — SHA-256 checksums for the five other release files (`LICENSE`, `PAPER.pdf`, `README.md`, `src/verify_diffgraph_diam.py`, `verify.sh`).
 - `LICENSE` — MIT License.
 
 ## References

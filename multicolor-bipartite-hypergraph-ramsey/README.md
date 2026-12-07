@@ -2,7 +2,7 @@
 
 Tightened upper and lower bounds for multicolor Ramsey numbers of complete bipartite graphs $K_{2, t+1}$ and complete $r$-partite $r$-uniform hypergraphs $H^{(r)}(2, t+1)$, improving Theorems 1 and 2 of Lazebnik and Mubayi (*Adv. Appl. Math.* 28, 2002) and the bounds listed in Sections 6.6(b) and 7.5(k) of Radziszowski's Dynamic Survey DS1 (rev. #18, April 2026).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (Graph Upper Bound):** For all $k \ge 2$ and $t \ge 1$,
    $$

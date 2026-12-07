@@ -10,7 +10,7 @@ This release proves uniformity-independent linear multicolor Ramsey upper bounds
 
 ## Files
 
-- `PAPER.md` — Complete proofs of all lemmas, propositions, and theorems (self-contained for large uniformities; Theorem 1.4 invokes the external hypergraph Turán bounds of Füredi 2014 and Kostochka–Mubayi–Verstraëte 2017, Theorem 1.1, for small uniformities $3 \le r \le A - 1$).
+- `PAPER.pdf` — Complete proofs of all lemmas, propositions, and theorems (self-contained for large uniformities; Theorem 1.4 invokes the external hypergraph Turán bounds of Füredi 2014 and Kostochka–Mubayi–Verstraëte 2017, Theorem 1.1, for small uniformities $3 \le r \le A - 1$).
 - `src/verify_linear_trees_ramsey.py` — Standalone zero-float Python verifier (`sys`-only, zero `/`, zero `assert`).
 - `verify.sh` — Reproducible verification driver (runs under both `python3 -I -B` and `python3 -I -B -O` and checks byte-identical stdout, empty stderr, and SHA-256 checksums).
 - `CHECKSUMS.sha256` — SHA-256 manifest of the five payload files (excluding itself).
@@ -26,4 +26,4 @@ Run from the repository root or from any other working directory via `/path/to/v
 /path/to/verify.sh
 ```
 
-The general proofs of Proposition 1.2, Theorems 1.3–1.4, Lemma 2.1, and Proposition 4.2 are established analytically in `PAPER.md`; `src/verify_linear_trees_ramsey.py` independently certifies the finite checks (invariants of the 9 flagship forests, exact polynomial monotonicity checks, Table 1 and Table 2 minimality and 45 parameter tuples checked via two witness constructions against **(E1)–(E4)**, the 199 finite $(\ell, \Delta)$ pairs for $A_{\mathrm{closed}}$, the 7 fullness embeddings, and the finite exhaustive backtracking colorings—4 full colorings plus the $D_{2,2}^{(4)}$ residual color at $N = 16$—and barrier check).
+The general proofs of Proposition 1.2, Theorems 1.3–1.4, Lemma 2.1, and Proposition 4.2 are established analytically in `PAPER.pdf`; `src/verify_linear_trees_ramsey.py` independently certifies the finite checks (invariants of the 9 flagship forests, exact polynomial monotonicity checks, Table 1 and Table 2 minimality and 45 parameter tuples checked via two witness constructions against **(E1)–(E4)**, the 199 finite $(\ell, \Delta)$ pairs for $A_{\mathrm{closed}}$, the 7 fullness embeddings, and the finite exhaustive backtracking colorings—4 full colorings plus the $D_{2,2}^{(4)}$ residual color at $N = 16$—and barrier check).

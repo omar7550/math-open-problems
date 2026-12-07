@@ -17,7 +17,7 @@ import configparser, os, re, shutil, subprocess, sys
 root = sys.argv[1]
 expected_manifest = {
     "LICENSE",
-    "PAPER.md",
+    "PAPER.pdf",
     "README.md",
     "src/verify_grid_cut_complex.py",
     "verify.sh",
@@ -74,7 +74,7 @@ allowed_git_core_keys = {
 
 def is_valid_ref_content(path):
     try:
-        txt = open(path, "r", encoding="utf-8").read().strip()
+        txt = open(path, "r", encoding="latin-1" if str(path).endswith(".pdf") else "utf-8").read().strip()
     except (OSError, UnicodeDecodeError):
         return False
     return bool(
@@ -116,7 +116,7 @@ def is_valid_git_dir(git_dir):
         return False
     cfg = configparser.ConfigParser(interpolation=None)
     try:
-        with open(config_path, "r", encoding="utf-8") as cfh:
+        with open(config_path, "r", encoding="latin-1" if str(config_path).endswith(".pdf") else "utf-8") as cfh:
             cfg.read_file(cfh)
         if cfg.defaults() or not cfg.has_section("core") or not cfg.has_option("core", "repositoryformatversion"):
             return False
@@ -311,7 +311,7 @@ if actual_files != expected_files or actual_dirs != expected_dirs:
 
 manifest_path = os.path.join(root, "CHECKSUMS.sha256")
 seen = []
-with open(manifest_path, "r", encoding="utf-8") as fh:
+with open(manifest_path, "r", encoding="latin-1" if str(manifest_path).endswith(".pdf") else "utf-8") as fh:
     for lineno, raw in enumerate(fh, 1):
         line = raw.rstrip("\r\n")
         if not line:
@@ -336,7 +336,7 @@ PY
 python3 -I -B - "$PY_FILE" <<'PY'
 import ast, sys
 
-src = open(sys.argv[1], "r", encoding="utf-8").read()
+src = open(sys.argv[1], "r", encoding="latin-1" if str(sys.argv[1]).endswith(".pdf") else "utf-8").read()
 tree = ast.parse(src, filename=sys.argv[1])
 allowed_imports = {"itertools"}
 allowed_itertools_attrs = {"combinations"}

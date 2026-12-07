@@ -2,7 +2,7 @@
 
 Self-contained mathematical paper and exact rational/integer verification suite establishing uniformity-independent linear upper bounds for the $k$-color Ramsey number $R_k(C_3^r)$ of $r$-uniform loose triangles (extending Gyárfás–Raeisi, *Electron. J. Combin.* 19(2), 2012, #P30; Radziszowski's Dynamic Survey DS1 rev. #18, §7.2.2(a)).
 
-## Main Results (`PAPER.md`)
+## Main Results (`PAPER.pdf`)
 
 1. **Theorem 1 (Uniform Bound Across All Uniformities).** For every integer $r \ge 3$, there exists $k_0(r)$ such that for every integer $k \ge k_0(r)$,
    $$R_k(C_3^r) \le 30k.$$
@@ -31,11 +31,11 @@ chmod +x verify.sh
 sha256sum -c --strict CHECKSUMS.sha256
 ```
 
-The general theorems are proved analytically in `PAPER.md`. `src/verify_loose_triangles.py` verifies all rational parameter certificates and one-step ratio inequalities at $r_0$ (with monotonicity of those ratios proved analytically in Lemma 5.1), finite sharpness witnesses for Lemma 2.1, lower-bound colorings, and algebraic inequalities using exact `int` and `fractions.Fraction` arithmetic only (zero floating-point arithmetic, zero true division `/`, and zero `assert` statements).
+The general theorems are proved analytically in `PAPER.pdf`. `src/verify_loose_triangles.py` verifies all rational parameter certificates and one-step ratio inequalities at $r_0$ (with monotonicity of those ratios proved analytically in Lemma 5.1), finite sharpness witnesses for Lemma 2.1, lower-bound colorings, and algebraic inequalities using exact `int` and `fractions.Fraction` arithmetic only (zero floating-point arithmetic, zero true division `/`, and zero `assert` statements).
 
 ## Contents
 
-- `PAPER.md` — full mathematical proofs and references
+- `PAPER.pdf` — full mathematical proofs and references
 - `src/verify_loose_triangles.py` — exact rational/integer verification script
 - `verify.sh` — reproducible runner (`-I -B` and `-I -B -O`)
 - `CHECKSUMS.sha256` — SHA-256 checksums of all package files

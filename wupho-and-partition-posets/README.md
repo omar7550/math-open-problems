@@ -15,7 +15,7 @@ This release resolves **Problem 9.2** in the negative and establishes a complete
 
 ## Repository Contents
 
-- `PAPER.md` — Complete self-contained mathematical paper with full proofs of Theorems 1–4.
+- `PAPER.pdf` — Complete self-contained mathematical paper with full proofs of Theorems 1–4.
 - `src/verify_wupho_partition_posets.py` — Standalone zero-float exact integer verifier (using only `itertools` and `sys`) running all 7 checks.
 - `verify.sh` — Verification harness enforcing the AST gate, dual `python3 -I -B` / `python3 -I -B -O` byte-identical stdout and empty-stderr execution, strict 6-file inventory and `.git` validation, manifest structure, and `sha256sum -c --strict CHECKSUMS.sha256`.
 - `CHECKSUMS.sha256` — SHA-256 manifest of the five release files.
@@ -41,7 +41,7 @@ Or from any other working directory:
 `verify.sh` runs seven exact integer checks in under one second:
 1. **Check 1 (Theorem 1):** Coordinate-product wupho poset verification on all $40$ monotone $3 \times 3$ matrices ($\overline{r}_{1,0}, \overline{r}_{2,0} \le 4$), four $4 \times 4$/$5 \times 5$ TN and non-TN matrices, and the compact $13$-element unrooted realization of $\overline{R}_{\min}$.
 2. **Check 2 (Theorem 2):** Rooted and ranked cyclic-window realizations for all $175$ TN row-decreasing $3 \times 3$ matrices ($1 \le a, c \le 5$), exhaustive ruling out of all $243$ rooted candidates for $\overline{R}_{\min}$, nonnegativity of all $3431$ minors of $\overline{R}_{\min}^{(\infty)}[0..6, 0..6]$, and planar-network $\Gamma_6(\lambda)$ certification of all $204$ parameter tuples with $a, c \in \{2, 3, 4\}$ and $m \in \{2, 3, 4, 5\}$.
-3. **Check 3 (Theorem 3):** Finite prefix realizations ($N = 1..4$), $2 \times 2$ minor check (`det = -1` on rows `(1, 2)` and columns `(0, 1)`), and finite ratio identities $\overline{r}_{n,0} = (n+1)\overline{r}_{n,1}$ ($1 \le n \le 4$) computed directly from the generated $N = 4$ matrix of the $N = \infty$ non-TN witness (asymptotic unboundedness is proved in `PAPER.md`, Section 4).
+3. **Check 3 (Theorem 3):** Finite prefix realizations ($N = 1..4$), $2 \times 2$ minor check (`det = -1` on rows `(1, 2)` and columns `(0, 1)`), and finite ratio identities $\overline{r}_{n,0} = (n+1)\overline{r}_{n,1}$ ($1 \le n \le 4$) computed directly from the generated $N = 4$ matrix of the $N = \infty$ non-TN witness (asymptotic unboundedness is proved in `PAPER.pdf`, Section 4).
 4. **Check 4 (Theorem 4(1)):** Full set-partition construction and axiom/C-shelling/$h$-vector verification of $Q(G; M)$ for $(K_2 \sqcup K_1, M=2)$, $(C_4, M=1)$, and $(K_{2,3}, M=1)$.
 5. **Check 5 (Theorem 4(2)):** Two independent computations of the full $14$-entry $h$-vector of $Q(K_{7,7}; 1)$ ($h_2 = -11249/725594112$), exhaustive check of all $11025$ $2 \times 2$ minors and all $207025$ $3 \times 3$ minors of $R(\widehat{Q(K_{7,7}; 1)})$, and negative $c_2$ across ranks $13..30$.
 6. **Check 6 (Theorem 4(3)):** All $48$ sharpness inequalities ($N \le 13$ and unbalanced $N = 14$) and exact $3$-coloring counts for $K_{7,7}$, $K_{7,7} - e$, $K_{7,7} - 2K_2$, $K_{7,7} - P_3$, and $K_{7,7} - 3K_2$.

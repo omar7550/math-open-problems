@@ -8,7 +8,7 @@ Combined with the odd-$\ell$ and small even-$\ell$ cases of Zhu–Sun–Wu–Zha
 
 ## Contents
 
-- `PAPER.md` — Complete self-contained proof (upper bound for all $\ell \ge 7$ via Euler's formula and Kuratowski's theorem; lower bound for all even $\ell \ge 14$ via an explicit two-ring $\mathbb{Z}_\ell$-cyclic decomposition of $K_{2\ell + 2}$ into $\ell$ spanning subgraphs of exact girth $\ell + 2$).
+- `PAPER.pdf` — Complete self-contained proof (upper bound for all $\ell \ge 7$ via Euler's formula and Kuratowski's theorem; lower bound for all even $\ell \ge 14$ via an explicit two-ring $\mathbb{Z}_\ell$-cyclic decomposition of $K_{2\ell + 2}$ into $\ell$ spanning subgraphs of exact girth $\ell + 2$).
 - `src/verify_girth_ramsey.py` — Pure-Python, zero-float exact-arithmetic (`int` / `fractions.Fraction`) verification script.
 - `verify.sh` — Reproducible verification runner executing `src/verify_girth_ramsey.py` under both `python3 -I -B` and `python3 -I -B -O`.
 - `CHECKSUMS.sha256` — SHA-256 manifest of all repository files.
