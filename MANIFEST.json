@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 44,
+  "module_count": 45,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -326,6 +326,14 @@
       "folder": "tripartite-3uniform-ramsey",
       "previous_repo": "omar7550/tripartite-3uniform-ramsey",
       "imported_commit": "f00228f2ee1f8e367d84ddf5c68a98523cccfedd",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "weighted-irrationality-thresholds",
+      "previous_repo": null,
+      "imported_commit": null,
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true
