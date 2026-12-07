@@ -1,0 +1,9 @@
+{
+  "T8_K7_clique_property_verified": true,
+  "T12_K11_clique_property_verified": true,
+  "seidel7_normalized_total": 32768,
+  "seidel7_row0_valid": 1760,
+  "seidel7_all_offdiag_pm1": 0,
+  "verdict_T8": "IMPOSSIBLE",
+  "verdict_T12_via_m_4t_plus_3_theorem": "IMPOSSIBLE"
+}

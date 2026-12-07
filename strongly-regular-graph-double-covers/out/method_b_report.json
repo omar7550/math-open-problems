@@ -1,0 +1,102 @@
+{
+  "cnf_stats": {
+    "t8_33_notree": {
+      "vars": 2016,
+      "clauses": 14112
+    },
+    "t8_33_tree": {
+      "vars": 2016,
+      "clauses": 14139
+    },
+    "t8_51_tree": {
+      "vars": 2016,
+      "clauses": 14475
+    },
+    "comp_rook4_22_tree": {
+      "vars": 648,
+      "clauses": 4335
+    },
+    "clebsch_00_tree": {
+      "vars": 200,
+      "clauses": 815
+    },
+    "seidel11_k5_0": {
+      "vars": 405,
+      "clauses": 7373
+    },
+    "seidel11_k5_2": {
+      "vars": 405,
+      "clauses": 7441
+    },
+    "seidel11_k5_4": {
+      "vars": 405,
+      "clauses": 7786
+    },
+    "seidel11_k5_6": {
+      "vars": 405,
+      "clauses": 8407
+    },
+    "seidel11_k5_8": {
+      "vars": 405,
+      "clauses": 9304
+    },
+    "seidel11_k5_10": {
+      "vars": 405,
+      "clauses": 10478
+    }
+  },
+  "positive_all_solutions": {
+    "clebsch_00_tree": {
+      "solutions": 2,
+      "elapsed_sec": 0.0236
+    },
+    "comp_rook4_22_tree": {
+      "solutions": 82,
+      "elapsed_sec": 1.0559
+    },
+    "t8_51_tree": {
+      "solutions": 1,
+      "elapsed_sec": 0.0356
+    }
+  },
+  "t8_33_unsat": {
+    "t8_33_notree": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.3669,
+      "kissat_unsat": true,
+      "kissat_sec": 0.3047
+    },
+    "t8_33_tree": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0325,
+      "kissat_unsat": true,
+      "kissat_sec": 0.0478
+    }
+  },
+  "seidel11_unsat": {
+    "seidel11_k5_0": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0118
+    },
+    "seidel11_k5_2": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0157
+    },
+    "seidel11_k5_4": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0179
+    },
+    "seidel11_k5_6": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0245
+    },
+    "seidel11_k5_8": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0177
+    },
+    "seidel11_k5_10": {
+      "cadical_unsat": true,
+      "cadical_sec": 0.0237
+    }
+  }
+}

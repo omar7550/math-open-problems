@@ -1,0 +1,6 @@
+Mon Nov 30 14:00:12 EST 2026
+458bd9f9036694a0cb94cd61faf2a0e1aef73fb74cbff54aa98e2b13f0182979  lean/Seidel7Obstruction.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'no_seidel7_small_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env lean --root=$D -o $D/build/Seidel7Obstruction.olean   4.74s user 2.92s system 45% cpu 16.905 total
+compile exit: 0

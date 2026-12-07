@@ -1,0 +1,11 @@
+'.' is illegal - type 'h' for help
+1 orbit; grpsize=40320; 6 gens; 20 nodes; maxlev=5
+cpu time = 0.00 seconds
+ 0:111 (112);
+[fixing partition]
+5 orbits; grpsize=360; 5 gens; 15 nodes; maxlev=4
+cpu time = 0.00 seconds
+ 0; 1:7 20:23 35 36 40:45 47 51:54 64:75 80:84 87 88 95 105 (45); 8:19 24:28
+    31 32 39 49 57:63 76:79 91 92 96:101 103 107:110 (45); 29 30 33 34 37 38
+    46 48 50 55 85 86 89 90 93 94 102 104 106 111 (20); 56;
+dreadnaut < $f  0.00s user 0.00s system 75% cpu 0.005 total

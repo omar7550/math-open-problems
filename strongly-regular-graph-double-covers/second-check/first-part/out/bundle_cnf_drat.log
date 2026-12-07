@@ -1,0 +1,16 @@
+# bundle certs/t8_33_notree.cnf, sha256 5eaf00e884e06bff665aa8b3ef86e485024d7e4e2227731cc2840d8b4d81c6f0
+# kissat 4.0.4 --no-binary; cadical 3.1.0 --no-binary; drat-trim commit 2e3b2dc
+s UNSATISFIABLE
+kissat exit=20
+c 815 of 14112 clauses in core                            
+c 15716 of 28052 lemmas in core using 339011 resolution steps
+c 371 RAT lemmas in core; 2405 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.349 seconds
+s UNSATISFIABLE
+cadical exit=20
+c 637 of 14112 clauses in core                            
+c 14347 of 23747 lemmas in core using 277915 resolution steps
+c 0 RAT lemmas in core; 2667 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.260 seconds

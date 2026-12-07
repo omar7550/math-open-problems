@@ -1,0 +1,66 @@
+drat-trim git commit: 2e3b2dc0ecf938addbd779d42877b6ed69d9a985
+Source repository: https://github.com/marijnheule/drat-trim
+
+=== t8_33_notree ===
+c parsing input formula with 2016 variables and 14112 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 637 of 14112 clauses in core                            
+c 14347 of 23747 lemmas in core using 277915 resolution steps
+c 0 RAT lemmas in core; 2667 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.898 seconds
+=== seidel11_k5_0 ===
+c parsing input formula with 405 variables and 7373 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 550 of 7373 clauses in core                            
+c 123 of 476 lemmas in core using 6560 resolution steps
+c 0 RAT lemmas in core; 79 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.077 seconds
+=== seidel11_k5_2 ===
+c parsing input formula with 405 variables and 7441 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 1205 of 7441 clauses in core                            
+c 406 of 1670 lemmas in core using 14207 resolution steps
+c 0 RAT lemmas in core; 88 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.106 seconds
+=== seidel11_k5_4 ===
+c parsing input formula with 405 variables and 7786 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 1252 of 7786 clauses in core                            
+c 350 of 588 lemmas in core using 13268 resolution steps
+c 0 RAT lemmas in core; 120 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.092 seconds
+=== seidel11_k5_6 ===
+c parsing input formula with 405 variables and 8407 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 1645 of 8407 clauses in core                            
+c 820 of 2279 lemmas in core using 29801 resolution steps
+c 0 RAT lemmas in core; 213 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.110 seconds
+=== seidel11_k5_8 ===
+c parsing input formula with 405 variables and 9304 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 1753 of 9304 clauses in core                            
+c 856 of 1776 lemmas in core using 26432 resolution steps
+c 0 RAT lemmas in core; 150 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.103 seconds
+=== seidel11_k5_10 ===
+c parsing input formula with 405 variables and 10478 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 1460 of 10478 clauses in core                            
+c 986 of 2980 lemmas in core using 25106 resolution steps
+c 0 RAT lemmas in core; 192 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.147 seconds

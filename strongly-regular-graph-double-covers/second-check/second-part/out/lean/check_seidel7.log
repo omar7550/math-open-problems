@@ -1,0 +1,9 @@
+no_seidel7_small_square : ¬∃ M,
+    M.IsSymm ∧
+      (∀ (i : Fin 7), M i i = 0) ∧
+        (∀ (i j : Fin 7), i ≠ j → M i j = 1 ∨ M i j = -1) ∧ ∀ (i j : Fin 7), i ≠ j → (M * M) i j = 1 ∨ (M * M) i j = -1
+'no_seidel7_small_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_curried' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env bash -c   1.74s user 1.55s system 88% cpu 3.728 total
+audit file exit: 0
+Mon Nov 30 14:00:47 EST 2026

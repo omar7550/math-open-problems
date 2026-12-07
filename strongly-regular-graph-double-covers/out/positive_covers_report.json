@@ -1,0 +1,97 @@
+[
+  {
+    "file": "cover_36_20_10_12_5_5.json",
+    "name": "Comp(NO^-(6,2))",
+    "table": 1,
+    "srg": [
+      36,
+      20,
+      10,
+      12
+    ],
+    "lam1": 5,
+    "lam2": 5,
+    "aut_cover_order": 24,
+    "verified_exact": true
+  },
+  {
+    "file": "cover_40_27_18_18_12_6.json",
+    "name": "Comp(Q(4,3))",
+    "table": 2,
+    "srg": [
+      40,
+      27,
+      18,
+      18
+    ],
+    "lam1": 12,
+    "lam2": 6,
+    "aut_cover_order": 103680,
+    "verified_exact": true
+  },
+  {
+    "file": "cover_45_32_22_24_13_9.json",
+    "name": "Comp(H(3,4)) = Comp(GQ(4,2))",
+    "table": 2,
+    "srg": [
+      45,
+      32,
+      22,
+      24
+    ],
+    "lam1": 13,
+    "lam2": 9,
+    "aut_cover_order": 432,
+    "verified_exact": true
+  },
+  {
+    "file": "cover_56_45_36_36_18_18.json",
+    "name": "Comp(Gewirtz)",
+    "table": 1,
+    "srg": [
+      56,
+      45,
+      36,
+      36
+    ],
+    "lam1": 18,
+    "lam2": 18,
+    "aut_cover_order": 40320,
+    "verified_exact": true
+  },
+  {
+    "file": "cover_56_45_36_36_20_16.json",
+    "name": "Comp(Gewirtz)",
+    "table": 2,
+    "srg": [
+      56,
+      45,
+      36,
+      36
+    ],
+    "lam1": 20,
+    "lam2": 16,
+    "aut_cover_order": 161280,
+    "verified_exact": true
+  },
+  {
+    "file": "cover_64_27_10_12_8_2.json",
+    "name": "VO^-(6,2)",
+    "table": 2,
+    "srg": [
+      64,
+      27,
+      10,
+      12
+    ],
+    "lam1": 8,
+    "lam2": 2,
+    "aut_cover_order": 165888,
+    "verified_exact": true
+  },
+  {
+    "file": "comp_l2_6_ten_covers.json",
+    "count": 10,
+    "verified_exact": true
+  }
+]

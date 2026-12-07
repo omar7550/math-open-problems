@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Clebsch_16_5_0_2",
+    "srg": [
+      16,
+      5,
+      0,
+      2
+    ],
+    "lam1": 0,
+    "lam2": 0,
+    "consistent": true,
+    "parity_dim": 1,
+    "num_edges": 40,
+    "tree_size": 15,
+    "tree_normalized_solutions": 2,
+    "search_nodes": 3,
+    "elapsed_sec": 0.0017
+  },
+  {
+    "name": "Comp_Clebsch_16_10_6_6",
+    "srg": [
+      16,
+      10,
+      6,
+      6
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 80,
+    "tree_size": 15,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.001
+  },
+  {
+    "name": "Rook4_16_6_2_2",
+    "srg": [
+      16,
+      6,
+      2,
+      2
+    ],
+    "lam1": 1,
+    "lam2": 1,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 48,
+    "tree_size": 15,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0006
+  },
+  {
+    "name": "Shrikhande_16_6_2_2",
+    "srg": [
+      16,
+      6,
+      2,
+      2
+    ],
+    "lam1": 1,
+    "lam2": 1,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 48,
+    "tree_size": 15,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0007
+  },
+  {
+    "name": "Comp_Rook4_16_9_4_6",
+    "srg": [
+      16,
+      9,
+      4,
+      6
+    ],
+    "lam1": 2,
+    "lam2": 2,
+    "consistent": true,
+    "parity_dim": 14,
+    "num_edges": 72,
+    "tree_size": 15,
+    "tree_normalized_solutions": 82,
+    "search_nodes": 2419,
+    "elapsed_sec": 0.0549
+  },
+  {
+    "name": "Comp_Shrikhande_16_9_4_6",
+    "srg": [
+      16,
+      9,
+      4,
+      6
+    ],
+    "lam1": 2,
+    "lam2": 2,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 72,
+    "tree_size": 15,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0009
+  },
+  {
+    "name": "Comp_T8_28_15_6_10",
+    "srg": [
+      28,
+      15,
+      6,
+      10
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 210,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0038
+  },
+  {
+    "name": "Chang_1_4matching_28_12_6_4_33",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0034
+  },
+  {
+    "name": "Chang_1_4matching_28_12_6_4_51",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 5,
+    "lam2": 1,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0032
+  },
+  {
+    "name": "Chang_2_C8_28_12_6_4_33",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0033
+  },
+  {
+    "name": "Chang_2_C8_28_12_6_4_51",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 5,
+    "lam2": 1,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0034
+  },
+  {
+    "name": "Chang_3_C3_C5_28_12_6_4_33",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0032
+  },
+  {
+    "name": "Chang_3_C3_C5_28_12_6_4_51",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 5,
+    "lam2": 1,
+    "consistent": false,
+    "parity_dim": null,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 0,
+    "elapsed_sec": 0.0031
+  },
+  {
+    "name": "T8_28_12_6_4_51",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 5,
+    "lam2": 1,
+    "consistent": true,
+    "parity_dim": 35,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 1,
+    "search_nodes": 83,
+    "elapsed_sec": 0.0082
+  },
+  {
+    "name": "T8_28_12_6_4_33",
+    "srg": [
+      28,
+      12,
+      6,
+      4
+    ],
+    "lam1": 3,
+    "lam2": 3,
+    "consistent": true,
+    "parity_dim": 35,
+    "num_edges": 168,
+    "tree_size": 27,
+    "tree_normalized_solutions": 0,
+    "search_nodes": 3407,
+    "elapsed_sec": 0.0259
+  }
+]
