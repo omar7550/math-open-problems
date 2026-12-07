@@ -1,0 +1,155 @@
+== designs ==
+designs: 1106   trivial Aut: 909   non-trivial: 197
+|Aut| distribution: 1:909 2:110 3:35 4:17 5:10 6:14 11:1 12:4 55:2 60:2 253:1 660:1
+self-dual: 58   dual pairs: 524
+matched to the Spence file (197 designs with non-trivial Aut): 197
+
+== 5-fold covers of the 1106 designs (out/results_covers.jsonl, out/results_drat.jsonl, out/results_drat_full.jsonl, out/second_all.jsonl) ==
+second_bfs     kissat   records  267  distinct designs  267  verdicts {'UNSAT': 267}  proofs {'none': 267}
+               seconds: min 12.86  median 31.20  max 180.03  sum 11168   missing designs: 839
+               designs whose dual has a different verdict: 0
+sm_free        cadical  records 1106  distinct designs 1106  verdicts {'UNSAT': 1106}  proofs {'none': 1106}
+               seconds: min 0.47  median 2.78  max 246.71  sum 5095   missing designs: 0
+               designs whose dual has a different verdict: 0
+sm_free        kissat   records 1106  distinct designs 1106  verdicts {'UNSAT': 1106}  proofs {'none': 1106}
+               seconds: min 0.82  median 2.05  max 17.17  sum 2834   missing designs: 0
+               designs whose dual has a different verdict: 0
+sm_free_drat   kissat   records  211  distinct designs  211  verdicts {'UNSAT': 211}  proofs {'drat-verified': 211}
+               seconds: min 0.99  median 2.89  max 16.08  sum 812   missing designs: 895
+               proof MB: min 5.90  median 7.27  max 21.18  sum 1759   drat-trim seconds: min 4.66  median 39.62  max 112.93  sum 9008
+               designs whose dual has a different verdict: 0
+sm_free_drat_full kissat   records 1106  distinct designs 1106  verdicts {'UNSAT': 1106}  proofs {'drat-verified': 1106}
+               seconds: min 0.92  median 2.39  max 18.07  sum 3279   missing designs: 0
+               proof MB: min 5.87  median 7.31  max 36.03  sum 9289   drat-trim seconds: min 3.50  median 29.74  max 90.80  sum 34855
+               designs whose dual has a different verdict: 0
+zm             kissat   records 1106  distinct designs 1106  verdicts {'UNSAT': 1106}  proofs {'none': 1106}
+               seconds: min 0.10  median 0.28  max 1.19  sum 366   missing designs: 0
+               designs whose dual has a different verdict: 0
+zm_drat        kissat   records 1106  distinct designs 1106  verdicts {'UNSAT': 1106}  proofs {'drat-verified': 1106}
+               seconds: min 0.13  median 0.41  max 1.50  sum 519   missing designs: 0
+               proof MB: min 0.90  median 1.11  max 2.98  sum 1342   drat-trim seconds: min 0.30  median 1.34  max 4.57  sum 1589
+               designs whose dual has a different verdict: 0
+general covers: designs UNSAT with both kissat and CaDiCaL: 1106
+CaDiCaL verdicts within 60 s: 1105
+general covers: distinct designs with a drat-trim VERIFIED proof (including 3 pilot runs): 213
+               largest gap between consecutive certified designs in the list: 8
+Z_5 lifts: distinct designs with a drat-trim VERIFIED proof: 1106
+second formulation: distinct designs UNSAT: 267
+
+== prefix relaxation (out/relaxation_probe.jsonl) ==
+d0001: first UNSAT at t = 8; SAT models all valid: True; seconds [0.02, 0.04, 0.09, 0.15, 0.16, 0.18, 1.24]
+d0105: first UNSAT at t = 13; SAT models all valid: True; seconds [0.04, 0.05, 0.02, 0.2, 0.1, 0.08, 0.22, 0.18, 0.2, 0.33, 0.68, 2.12]
+d0290: first UNSAT at t = 8; SAT models all valid: True; seconds [0.03, 0.08, 0.06, 0.21, 0.25, 7.32, 52.56]
+d0650: first UNSAT at t = 8; SAT models all valid: True; seconds [0.06, 0.04, 0.07, 0.34, 0.09, 0.51, 21.18]
+d0923: first UNSAT at t = 8; SAT models all valid: True; seconds [0.04, 0.05, 0.12, 0.1, 0.12, 1.38, 104.59]
+d1106: first UNSAT at t = 8; SAT models all valid: True; seconds [0.02, 0.05, 0.06, 0.07, 0.09, 0.11, 4.16]
+d0112: first UNSAT at t = None; SAT models all valid: True; seconds [0.02, 0.04, 0.02, 0.27, 63.33, 2.75, 150.1]
+d0206: first UNSAT at t = 8; SAT models all valid: True; seconds [0.02, 0.01, 0.01, 0.07, 0.12, 0.97, 136.39]
+d0374: first UNSAT at t = 8; SAT models all valid: True; seconds [0.01, 0.06, 0.04, 0.06, 0.07, 0.07, 3.52]
+d0468: first UNSAT at t = None; SAT models all valid: True; seconds [0.01, 0.01, 0.02, 0.05, 134.97, 5.11, 150.05]
+d0563: first UNSAT at t = 8; SAT models all valid: True; seconds [1.22, 0.05, 0.49, 0.07, 0.16, 1.59, 25.73]
+d0741: first UNSAT at t = 9; SAT models all valid: True; seconds [0.03, 0.04, 0.1, 0.24, 0.57, 1.83, 0.92, 20.75]
+d0837: first UNSAT at t = 8; SAT models all valid: True; seconds [0.29, 1.11, 0.21, 0.26, 1.21, 0.1, 7.95]
+d1009: first UNSAT at t = 8; SAT models all valid: True; seconds [0.01, 0.05, 1.36, 1.34, 0.08, 1.08, 3.86]
+d0091: first UNSAT at t = 13; SAT models all valid: True; seconds [0.12, 0.33, 0.09, 0.07, 0.08, 0.84, 1.16, 1.08, 0.07, 0.16, 0.24, 3.67]
+d0117: first UNSAT at t = 9; SAT models all valid: True; seconds [0.03, 0.11, 0.08, 0.08, 0.13, 0.42, 0.74, 2.27]
+d0932: first UNSAT at t = 8; SAT models all valid: True; seconds [1.13, 1.27, 0.06, 0.55, 0.8, 1.8, 56.47]
+d1093: first UNSAT at t = 13; SAT models all valid: True; seconds [0.01, 0.01, 0.01, 0.27, 0.1, 0.16, 0.15, 0.7, 0.2, 0.22, 1.04, 4.41]
+
+== controls (out/controls.jsonl, out/naive_controls.jsonl, out/second_controls.jsonl, out/mathon.jsonl) ==
+PG32_15_7_3    ctl_zm                 m=3 kissat   SAT              0.01s ok: 90 vertices, 7-regular, bipartite, girth 6
+PG32_15_7_3    ctl_sm_free            m=3 kissat   SAT              0.01s ok: 90 vertices, 7-regular, bipartite, girth 6
+QR23_23_11_5   ctl_zm                 m=5 kissat   UNSAT            0.37s 
+QR11_11_5_2    ctl_zm                 m=2 kissat   UNSAT            0.00s 
+HLW_56_11_2    ctl_zm                 m=2 kissat   UNSAT            0.01s 
+GQ42_45_12_3   ctl_zm                 m=3 kissat   UNSAT            0.36s 
+GQ42_45_12_3   ctl_sm_free            m=3 kissat   UNSAT            1.64s 
+QR23_23_11_5   ctl_sm_even            m=5 kissat   UNSAT            2.27s 
+QR23_23_11_5   ctl_sm_free            m=5 kissat   UNSAT            7.78s 
+QR23_23_11_5   ctl_sign               m=5 kissat   CAPPED           8.96s nsol=200
+PG32_15_7_3    ctl_sm_free_nodual     m=3 kissat   SAT              1.05s ok: 90 vertices, 7-regular, bipartite, girth 6
+PG32_15_7_3    ctl_zm_nodual          m=3 kissat   SAT              0.01s ok: 90 vertices, 7-regular, bipartite, girth 6
+PG32_15_7_3    ctl_sm_free_nodual     m=3 cadical  SAT              0.03s ok: 90 vertices, 7-regular, bipartite, girth 6
+PG32_15_7_3    naive_ctl              m=3 kissat   SAT              0.18s 
+J5             naive_count            m=5 kissat   COUNT_COMPLETE 263.33s models=864 valid=True
+PG32_15_7_3    second_ctl             m=3 kissat   SAT              0.09s 
+J5             second_count           m=5 kissat   COUNT_COMPLETE 147.37s models=864 valid=True
+PG32_15_7_3    second_bfs_ctl         m=3 kissat   SAT              0.07s 
+J5             second_bfs_count       m=5 kissat   COUNT_COMPLETE 126.83s models=864 valid=True
+mathon_sm_free   designs 78 verdicts {'UNSAT': 78}  SAT: []
+mathon_zm        designs 78 verdicts {'UNSAT': 78}  SAT: []
+
+== encoder validation (out/validate_encoders.json) ==
+J_3 {"sharply_transitive_tuples": 2, "brute_sm": 2, "brute_zm": 2, "sat_sm_dual0": 2, "sat_sm_dual0_valid": true, "sm_expected_with_symbreak": 1, "sat_sm_symbreak_dual0": 1, "sat_sm_symbreak_dual0_valid": true, "sat_zm_dual0": 2, "sat_zm_dual0_valid": true, "sat_sm_dual1": 2, "sat_sm_dual1_valid": true, "sat_sm_symbreak_dual1": 1, "sat_sm_symbreak_dual1_valid": true, "sat_zm_dual1": 2, "sat_zm_dual1_valid": true, "agree": true}
+J_4 {"sharply_transitive_tuples": 24, "brute_sm": 12, "brute_zm": 0, "sat_sm_dual0": 12, "sat_sm_dual0_valid": true, "sm_expected_with_symbreak": 4, "sat_sm_symbreak_dual0": 4, "sat_sm_symbreak_dual0_valid": true, "sat_zm_dual0": 0, "sat_zm_dual0_valid": true, "sat_sm_dual1": 12, "sat_sm_dual1_valid": true, "sat_sm_symbreak_dual1": 4, "sat_sm_symbreak_dual1_valid": true, "sat_zm_dual1": 0, "sat_zm_dual1_valid": true, "agree": true}
+J_5 {"sharply_transitive_tuples": 1344, "brute_sm": 864, "brute_zm": 144, "sat_sm_dual0": 864, "sat_sm_dual0_valid": true, "sm_expected_with_symbreak": 36, "sat_sm_symbreak_dual0": 36, "sat_sm_symbreak_dual0_valid": true, "sat_zm_dual0": 144, "sat_zm_dual0_valid": true, "sat_sm_dual1": 864, "sat_sm_dual1_valid": true, "sat_sm_symbreak_dual1": 36, "sat_sm_symbreak_dual1_valid": true, "sat_zm_dual1": 144, "sat_zm_dual1_valid": true, "theory_sm": 864, "agree": true}
+
+== biplanes, GF(2) (out/biplane_gf2.jsonl) ==
+d11.5.2A     2-(11,5,2) |Aut| 660    INCONSISTENT certificate: 9 point pairs, re-check True
+d16.6.2A     2-(16,6,2) |Aut| 11520  INCONSISTENT certificate: 15 point pairs, re-check True
+d16.6.2B     2-(16,6,2) |Aut| 768    INCONSISTENT certificate: 15 point pairs, re-check True
+d16.6.2C     2-(16,6,2) |Aut| 384    INCONSISTENT certificate: 11 point pairs, re-check True
+d37.9.2A     2-(37,9,2) |Aut| 1512   INCONSISTENT certificate: 13 point pairs, re-check True
+d37.9.2B     2-(37,9,2) |Aut| 54     INCONSISTENT certificate: 31 point pairs, re-check True
+d37.9.2C     2-(37,9,2) |Aut| 333    INCONSISTENT certificate: 17 point pairs, re-check True
+d4.3.2A      2-(4,3,2) |Aut| 24     CONSISTENT   rank 5, 2^7 solutions, cover girth 6: True
+d56.11.2A    2-(56,11,2) |Aut| 80640  INCONSISTENT certificate: 27 point pairs, re-check True
+d56.11.2B    2-(56,11,2) |Aut| 288    INCONSISTENT certificate: 29 point pairs, re-check True
+d56.11.2C    2-(56,11,2) |Aut| 64     INCONSISTENT certificate: 17 point pairs, re-check True
+d56.11.2D    2-(56,11,2) |Aut| 144    INCONSISTENT certificate: 17 point pairs, re-check True
+d56.11.2E    2-(56,11,2) |Aut| 24     INCONSISTENT certificate: 9 point pairs, re-check True
+d7.4.2A      2-(7,4,2) |Aut| 168    CONSISTENT   rank 15, 2^13 solutions, cover girth 6: True
+d79.13.2A    2-(79,13,2) |Aut| 110    INCONSISTENT certificate: 11 point pairs, re-check True
+QR11_11_5_2  2-(11,5,2) |Aut| 660    INCONSISTENT certificate: 9 point pairs, re-check True
+HLW_56_11_2  2-(56,11,2) |Aut| 80640  INCONSISTENT certificate: 23 point pairs, re-check True
+
+== cube-and-conquer on S_00: 117-point semiregular actions, Z_23 on 115 points, calibrations ==
+cc117.jsonl        n117_F39_M2            kissat   cubes   20 verdicts {'UNSAT': 20} proofs {'none': 20} seconds: min 0.12  median 0.40  max 0.82  sum 9
+cc117.jsonl        n117_F39_M3            kissat   cubes   20 verdicts {'UNSAT': 20} proofs {'none': 20} seconds: min 3.55  median 4.92  max 9.77  sum 103
+cc117.jsonl        n117_Z39_M3            kissat   cubes  133 verdicts {'UNSAT': 133} proofs {'none': 133} seconds: min 0.21  median 4.07  max 9.65  sum 542
+cc117_drat.jsonl   n117_F39_M2            kissat   cubes   20 verdicts {'UNSAT': 20} proofs {'drat-verified': 20} seconds: min 0.14  median 0.33  max 0.76  sum 8
+cc117_drat.jsonl   n117_F39_M3            kissat   cubes   20 verdicts {'UNSAT': 20} proofs {'drat-verified': 20} seconds: min 3.38  median 5.30  max 9.25  sum 108
+cc117_drat.jsonl   n117_Z39_M3            kissat   cubes  133 verdicts {'UNSAT': 133} proofs {'drat-verified': 133} seconds: min 0.10  median 3.92  max 7.71  sum 500
+cc117_cadical.jsonl n117_F39_M2            cadical  cubes   20 verdicts {'UNSAT': 20} proofs {'none': 20} seconds: min 0.06  median 0.29  max 0.89  sum 8
+cc117_cadical.jsonl n117_F39_M3            cadical  cubes   20 verdicts {'UNSAT': 20} proofs {'none': 20} seconds: min 3.17  median 3.79  max 7.89  sum 86
+cc117_cadical.jsonl n117_Z39_M3            cadical  cubes  133 verdicts {'UNSAT': 133} proofs {'none': 133} seconds: min 0.13  median 3.08  max 6.88  sum 411
+cc115_z23.jsonl    n115_Z23_M0            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.03  median 0.30  max 1.05  sum 3
+cc115_z23.jsonl    n115_Z23_M1            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.04  median 0.58  max 0.71  sum 3
+cc115_z23.jsonl    n115_Z23_M2            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.04  median 1.35  max 1.92  sum 8
+cc115_z23.jsonl    n115_Z23_M3            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.05  median 0.78  max 2.38  sum 5
+cc115_z23.jsonl    n115_Z23_M4            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.04  median 3.14  max 4.84  sum 19
+cc115_z23.jsonl    n115_Z23_M5            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 0.04  median 0.33  max 1.01  sum 3
+cc115_z23.jsonl    n115_Z23_M6            kissat   cubes    7 verdicts {'UNSAT': 7} proofs {'drat-verified': 7} seconds: min 2.91  median 3.82  max 8.00  sum 34
+cc115_z23_cadical.jsonl n115_Z23_M0            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.04  median 0.18  max 0.39  sum 1
+cc115_z23_cadical.jsonl n115_Z23_M1            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.05  median 0.25  max 0.63  sum 2
+cc115_z23_cadical.jsonl n115_Z23_M2            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.07  median 1.00  max 1.25  sum 6
+cc115_z23_cadical.jsonl n115_Z23_M3            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.08  median 0.70  max 1.06  sum 4
+cc115_z23_cadical.jsonl n115_Z23_M4            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.06  median 2.06  max 2.60  sum 12
+cc115_z23_cadical.jsonl n115_Z23_M5            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 0.18  median 0.27  max 0.40  sum 2
+cc115_z23_cadical.jsonl n115_Z23_M6            cadical  cubes    7 verdicts {'UNSAT': 7} proofs {'none': 7} seconds: min 2.42  median 2.95  max 3.61  sum 21
+calib_eo.jsonl     c120_Z40_M5            kissat   cubes   10 verdicts {'UNSAT': 9, 'SAT': 1} proofs {'none': 10} seconds: min 0.22  median 42.37  max 112.27  sum 493
+calib_eo.jsonl     c45_Z15_M0             kissat   cubes    3 verdicts {'UNSAT': 3} proofs {'none': 3} seconds: min 0.03  median 0.03  max 0.03  sum 0
+calib_eo.jsonl     c45_Z15_M1             kissat   cubes    4 verdicts {'UNSAT': 3, 'SAT': 1} proofs {'none': 4} seconds: min 0.03  median 0.03  max 0.04  sum 0
+calib_eo.jsonl     c45_Z15_M1_nocube      kissat   cubes    1 verdicts {'SAT': 1} proofs {'none': 1} seconds: min 0.04  median 0.04  max 0.04  sum 0
+calib_eo.jsonl     n117_Z39_M0_nocube     kissat   cubes    1 verdicts {'UNSAT': 1} proofs {'none': 1} seconds: min 12.73  median 12.73  max 12.73  sum 13
+calib_eo.jsonl     n117_Z39_M2_cubes      kissat   cubes  133 verdicts {'UNSAT': 133} proofs {'none': 133} seconds: min 0.07  median 0.20  max 2.21  sum 36
+calib_eo_q8z3.jsonl c48_Q8xZ3_3443         kissat   cubes    6 verdicts {'UNSAT': 4, 'SAT': 2} proofs {'none': 6} seconds: min 0.01  median 0.09  max 0.20  sum 1
+calib_eo_q8z3.jsonl c48_Q8xZ3_4334         kissat   cubes    7 verdicts {'UNSAT': 5, 'SAT': 2} proofs {'none': 7} seconds: min 0.02  median 0.05  max 0.30  sum 1
+calib_eo_q8z3.jsonl c48_Q8xZ3_5225         kissat   cubes    1 verdicts {'SAT': 1} proofs {'none': 1} seconds: min 0.06  median 0.06  max 0.06  sum 0
+
+== non-semiregular cyclic action: Z_pm with orbits pm, pm, m (out/zpm/*.result.json) ==
+z21_p7.result.json           Z21_orbits_21_21_3     kissat   symbreak=True SAT      0.01s proof=none ok: 90 vertices, 7-regular, no cycle of length < 6
+z21_p7_cadical.result.json   Z21_orbits_21_21_3     cadical  symbreak=True SAT      0.05s proof=none ok: 90 vertices, 7-regular, no cycle of length < 6
+z55_p11.result.json          Z55_orbits_55_55_5     kissat   symbreak=True UNSAT    1.16s proof=none 
+z55_p11_cadical.result.json  Z55_orbits_55_55_5     cadical  symbreak=True UNSAT    1.72s proof=none 
+z55_p11_drat.result.json     Z55_orbits_55_55_5     kissat   symbreak=True UNSAT    2.11s proof=drat-verified 
+z55_p11_nosymbreak.result.json Z55_orbits_55_55_5     kissat   symbreak=False UNSAT   14.07s proof=none 
+
+== automorphism of order p with (p-1)/2 fixed points (out/zpfixed/) ==
+order11_fixed5.result.json           order11_fixed5_n115    kissat   sorted=True UNKNOWN    255.54s 
+order11_fixed5_cadical.result.json   order11_fixed5_n115    cadical  sorted=True UNKNOWN   1100.04s 
+order7_fixed3.result.json            order7_fixed3_n45      kissat   sorted=True SAT          0.05s ok: 90 vertices, 7-regular, no cycle of length < 6
+order7_fixed3_nosort.result.json     order7_fixed3_n45      kissat   sorted=False SAT          0.06s ok: 90 vertices, 7-regular, no cycle of length < 6
+order11_fixed5.cubes.jsonl           cubes run 4 verdicts {'UNKNOWN': 4} seconds: min 100.02  median 100.04  max 100.25  sum 400
+order11_sizing.cubes.jsonl           cubes run 8 verdicts {'UNSAT': 8} seconds: min 449.82  median 673.18  max 869.28  sum 5450
+order7_fixed3.cubes.jsonl            cubes run 20 verdicts {'UNSAT': 18, 'SAT': 2} seconds: min 0.03  median 0.22  max 0.74  sum 5

@@ -1,0 +1,1 @@
+{"instance": "Z55_orbits_55_55_5", "p": 11, "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.11, "vars": 12595, "clauses": 692350, "symbreak": true, "proof": "drat-verified", "proof_bytes": 7185886}

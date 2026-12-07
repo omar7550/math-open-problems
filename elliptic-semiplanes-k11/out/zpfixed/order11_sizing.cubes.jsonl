@@ -1,0 +1,8 @@
+{"instance": "order11_fixed5_n115", "cube": 239, "lam1": [0, 1, 2, 7, 8, 3, 4, 5, 9, 10], "solver": "kissat", "verdict": "UNSAT", "seconds": 449.82, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 113, "lam1": [0, 1, 2, 3, 6, 5, 7, 8, 9, 10], "solver": "kissat", "verdict": "UNSAT", "seconds": 542.5, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 50, "lam1": [0, 1, 6, 8, 10, 3, 4, 5, 7, 9], "solver": "kissat", "verdict": "UNSAT", "seconds": 620.49, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 176, "lam1": [0, 1, 2, 4, 8, 3, 6, 7, 9, 10], "solver": "kissat", "verdict": "UNSAT", "seconds": 657.5, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 302, "lam1": [0, 1, 3, 4, 6, 2, 5, 8, 9, 10], "solver": "kissat", "verdict": "UNSAT", "seconds": 688.87, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 365, "lam1": [0, 1, 3, 5, 10, 2, 4, 6, 7, 9], "solver": "kissat", "verdict": "UNSAT", "seconds": 775.15, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 428, "lam1": [0, 1, 4, 5, 6, 2, 3, 7, 8, 10], "solver": "kissat", "verdict": "UNSAT", "seconds": 869.28, "vars": 116080, "clauses": 352979, "proof": "none"}
+{"instance": "order11_fixed5_n115", "cube": 491, "lam1": [0, 1, 4, 7, 8, 2, 3, 5, 6, 9], "solver": "kissat", "verdict": "UNSAT", "seconds": 846.01, "vars": 116080, "clauses": 352979, "proof": "none"}

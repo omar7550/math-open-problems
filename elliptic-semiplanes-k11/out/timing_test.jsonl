@@ -1,0 +1,27 @@
+{"design": "d0468", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.46, "encode_s": 0.61, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0206", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.53, "encode_s": 0.61, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0374", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.19, "encode_s": 0.59, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0001", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.69, "encode_s": 0.55, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0112", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 4.21, "encode_s": 0.59, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0290", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 5.34, "encode_s": 0.59, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0837", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.19, "encode_s": 0.59, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0741", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.95, "encode_s": 0.53, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0563", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 4.91, "encode_s": 0.56, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d1009", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.83, "encode_s": 0.58, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0923", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 5.28, "encode_s": 0.56, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0650", "aut": 1, "stage": "t_sm_free_dual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 7.12, "encode_s": 0.54, "vars": 69575, "clauses": 1394273, "proof": "none"}
+{"design": "d0374", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 1.12, "encode_s": 0.29, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0468", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 1.11, "encode_s": 0.3, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0206", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 1.19, "encode_s": 0.29, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0112", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 1.42, "encode_s": 0.31, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0001", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.2, "encode_s": 0.28, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0837", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.07, "encode_s": 0.27, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0741", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.45, "encode_s": 0.28, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0290", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 4.32, "encode_s": 0.34, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0563", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.41, "encode_s": 0.3, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0650", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 4.62, "encode_s": 0.3, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d1009", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 2.33, "encode_s": 0.28, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0923", "aut": 1, "stage": "t_sm_free_nodual", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 6.01, "encode_s": 0.29, "vars": 37950, "clauses": 711173, "proof": "none"}
+{"design": "d0001", "aut": 1, "stage": "t_sm_free_nodual_drat", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 1.53, "encode_s": 0.21, "vars": 37950, "clauses": 711173, "proof": "drat-verified", "proof_bytes": 7235494, "drat_s": 19.06}
+{"design": "d0650", "aut": 1, "stage": "t_sm_free_nodual_drat", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 3.48, "encode_s": 0.21, "vars": 37950, "clauses": 711173, "proof": "drat-verified", "proof_bytes": 11245609, "drat_s": 24.2}
+{"design": "d0923", "aut": 1, "stage": "t_sm_free_nodual_drat", "m": 5, "solver": "kissat", "verdict": "UNSAT", "seconds": 4.99, "encode_s": 0.21, "vars": 37950, "clauses": 711173, "proof": "drat-verified", "proof_bytes": 13503409, "drat_s": 30.66}

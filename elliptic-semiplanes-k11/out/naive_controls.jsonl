@@ -1,0 +1,2 @@
+{"design": "PG32_15_7_3", "aut": null, "stage": "naive_ctl", "m": 3, "solver": "kissat", "vars": 945, "clauses": 28122, "proof": "none", "verdict": "SAT", "encode_s": 0.03, "model_valid": true, "seconds": 0.18}
+{"design": "J5", "aut": null, "stage": "naive_count", "m": 5, "solver": "kissat", "vars": 625, "clauses": 65295, "proof": "none", "verdict": "COUNT_COMPLETE", "models": 864, "all_models_valid": true, "seconds": 263.33}

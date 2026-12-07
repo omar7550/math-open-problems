@@ -1,0 +1,1 @@
+{"instance": "Z21_orbits_21_21_3", "p": 7, "m": 3, "solver": "kissat", "verdict": "SAT", "seconds": 0.01, "vars": 1911, "clauses": 41208, "symbreak": true, "proof": "none", "sets": {"S11": [0, 1, 5], "S12": [0, 2, 10], "S21": [0, 2, 10], "S22": [8, 13, 14, 17]}, "witness_ok": true, "witness_msg": "ok: 90 vertices, 7-regular, no cycle of length < 6", "verify_graph": "PASS"}

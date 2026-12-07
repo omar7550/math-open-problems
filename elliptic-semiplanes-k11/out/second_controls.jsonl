@@ -1,0 +1,4 @@
+{"design": "PG32_15_7_3", "aut": null, "stage": "second_ctl", "m": 3, "solver": "kissat", "vars": 3780, "clauses": 31902, "proof": "none", "verdict": "SAT", "encode_s": 0.04, "model_valid": true, "seconds": 0.09}
+{"design": "J5", "aut": null, "stage": "second_count", "m": 5, "solver": "kissat", "vars": 1875, "clauses": 24295, "proof": "none", "verdict": "COUNT_COMPLETE", "models": 864, "all_models_valid": true, "seconds": 147.37}
+{"design": "PG32_15_7_3", "aut": null, "stage": "second_bfs_ctl", "m": 3, "solver": "kissat", "vars": 3780, "clauses": 39462, "proof": "none", "verdict": "SAT", "encode_s": 0.06, "model_valid": true, "seconds": 0.07}
+{"design": "J5", "aut": null, "stage": "second_bfs_count", "m": 5, "solver": "kissat", "vars": 1875, "clauses": 29795, "proof": "none", "verdict": "COUNT_COMPLETE", "models": 864, "all_models_valid": true, "seconds": 126.83}

@@ -1,0 +1,1 @@
+{"instance": "order11_fixed5_n115", "p": 11, "m": 5, "solver": "kissat", "verdict": "UNKNOWN", "seconds": 255.54, "vars": 116080, "clauses": 352969, "symbreak": true, "proof": "none"}
