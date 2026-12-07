@@ -1,0 +1,358 @@
+{
+  "repository": "omar7550/math-open-problems",
+  "module_count": 44,
+  "modules": [
+    {
+      "folder": "balanced-weighing-matrices-25-16-10",
+      "previous_repo": "omar7550/balanced-weighing-matrices-25-16-10",
+      "imported_commit": "5cf4639ca7820a104d9daa4e4ee78d548402a713",
+      "file_count": 97,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "ball-packing-superlinear-chromatic",
+      "previous_repo": "omar7550/ball-packing-superlinear-chromatic",
+      "imported_commit": "d9830f0db8abb3b52308ecd2f989585eb79e9c33",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "berge-clique-linear-regime-ramsey",
+      "previous_repo": "omar7550/berge-clique-linear-regime-ramsey",
+      "imported_commit": "44d5e64fe6fb8af2ddf2e2f63a1e5b0ca2a04449",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "butson-bh-19-15-nonexistence",
+      "previous_repo": "omar7550/butson-bh-19-15-nonexistence",
+      "imported_commit": "131bbc03ee9813b9f83e09d50a7e6c14ab20ef54",
+      "file_count": 87,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "cfw-multicolor-book-size-ramsey",
+      "previous_repo": "omar7550/cfw-multicolor-book-size-ramsey",
+      "imported_commit": "3cfe435eef0cf969b646bec73ea56f6c834b3876",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "claw-free-strongly-chordal-structure",
+      "previous_repo": "omar7550/claw-free-strongly-chordal-structure",
+      "imported_commit": "e03a1c273ec7be92f8a475a39ce9705d52da28c9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "difference-graph-unbounded-diameter",
+      "previous_repo": "omar7550/difference-graph-unbounded-diameter",
+      "imported_commit": "eaedc6593054cb5587c6477d4b9654d0d6cece11",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "elliptic-semiplanes-k11",
+      "previous_repo": "omar7550/elliptic-semiplanes-k11",
+      "imported_commit": "8c8d88d48d4333a8f42eaaef428a8d1651f16a9f",
+      "file_count": 111,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "erdos-1182-triangle-ramsey-goodness-5n",
+      "previous_repo": "omar7550/erdos-1182-triangle-ramsey-goodness-5n",
+      "imported_commit": "236a176d5004f574f5fecbe72c8135195b0d0f47",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "erdos-614-induced-degree-turan",
+      "previous_repo": "omar7550/erdos-614-induced-degree-turan",
+      "imported_commit": "4a11078e911abecac8c837382c7288ba479ea770",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "erdos-811-balanced-rainbow-c4",
+      "previous_repo": "omar7550/erdos-811-balanced-rainbow-c4",
+      "imported_commit": "97eff35d7d7fa21dc4449c6bcb2633c6e07364a4",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "girth5-berge-c4-hypergraph-ramsey",
+      "previous_repo": "omar7550/girth5-berge-c4-hypergraph-ramsey",
+      "imported_commit": "1bf283f648da6a61539017853309a95aae47d13d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "girth6-cages-symmetric-design-covers",
+      "previous_repo": "omar7550/girth6-cages-symmetric-design-covers",
+      "imported_commit": "537a9f327429d9ddfa49f4a5069261e91157b60c",
+      "file_count": 172,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "grid-cut-complex-non-shellability",
+      "previous_repo": "omar7550/grid-cut-complex-non-shellability",
+      "imported_commit": "6f7acb2e9b5ad99fbe4fe03708ac79e099ee10d0",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "grossman-unicyclic-ramsey",
+      "previous_repo": "omar7550/grossman-unicyclic-ramsey",
+      "imported_commit": "59de463e6197a21a50b18d470b7a514756d909e0",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "hoffman-singleton-packings-k50",
+      "previous_repo": "omar7550/hoffman-singleton-packings-k50",
+      "imported_commit": "6c0ab0837dd0c9a3852c8704b085525def00f578",
+      "file_count": 51,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "hypergraph-loose-cycle-ramsey",
+      "previous_repo": "omar7550/hypergraph-loose-cycle-ramsey",
+      "imported_commit": "f133e8ecf8690fafeef060a1ee00f3f23771f540",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "hypersimplex-equivariant-triangulations",
+      "previous_repo": "omar7550/hypersimplex-equivariant-triangulations",
+      "imported_commit": "93a93bc40c6d682c1739164d5d68c45f5740464c",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "leaf-path-additive-exponents",
+      "previous_repo": "omar7550/leaf-path-additive-exponents",
+      "imported_commit": "873e1795d351b9b41834e5617945d13d28dc2652",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "linear-forests-trees-uniform-ramsey",
+      "previous_repo": "omar7550/linear-forests-trees-uniform-ramsey",
+      "imported_commit": "cf848e11fdc61f1973c38e5cdda9c098dc737a2e",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "loose-triangle-3uniform-ramsey-upper-bound",
+      "previous_repo": "omar7550/loose-triangle-3uniform-ramsey-upper-bound",
+      "imported_commit": "498be94a42d00082992bbbe5d59c950eee2dd0c1",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "mixed-cages-small-cases",
+      "previous_repo": "omar7550/mixed-cages-small-cases",
+      "imported_commit": "95f2c8128eb509258c98e6259901e6c359cc4b7e",
+      "file_count": 9420,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-bipartite-hypergraph-ramsey",
+      "previous_repo": "omar7550/multicolor-bipartite-hypergraph-ramsey",
+      "imported_commit": "4be56e079216fb89b7c570cf800ad7638c5c36f4",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-girth-ramsey-even",
+      "previous_repo": "omar7550/multicolor-girth-ramsey-even",
+      "imported_commit": "d8e0239fb1540644e41ea7d56f72de533df6ea62",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-loose-path-cycle-ramsey",
+      "previous_repo": "omar7550/multicolor-loose-path-cycle-ramsey",
+      "imported_commit": "db13a66ba7768f01c8a1420abac066dfb6a6a949",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-loose-triangle-ramsey",
+      "previous_repo": "omar7550/multicolor-loose-triangle-ramsey",
+      "imported_commit": "0d717cf4c412c05bd87df4c9792f6da322e21421",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-path-ramsey",
+      "previous_repo": "omar7550/multicolor-path-ramsey",
+      "imported_commit": "c3e36926dbb50c2a78bdd53a068aac25a5e107d8",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "multicolor-short-path-ramsey",
+      "previous_repo": "omar7550/multicolor-short-path-ramsey",
+      "imported_commit": "90c1776989ad91e9d421b25f88af067d3292e6d6",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "pasch-octahedron-multicolor-ramsey",
+      "previous_repo": "omar7550/pasch-octahedron-multicolor-ramsey",
+      "imported_commit": "f217f42400b75d354d7664d961cc5b751cbd6ff6",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "power-enhanced-commuting-rgb-embeddings",
+      "previous_repo": "omar7550/power-enhanced-commuting-rgb-embeddings",
+      "imported_commit": "e1778ffca86e6a289b20775e0bd70377e2936c3a",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "ramsey-goodness-fans-subquadratic",
+      "previous_repo": "omar7550/ramsey-goodness-fans-subquadratic",
+      "imported_commit": "27e8d9d676f1f2d6b7646500af9e5538eb1170d7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "ramsey-unsaturated-diameter4-trees",
+      "previous_repo": "omar7550/ramsey-unsaturated-diameter4-trees",
+      "imported_commit": "c9b0ecc2b31511492947fc7cdf115ede4579d80d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "sidorenko-triangle-ramsey",
+      "previous_repo": "omar7550/sidorenko-triangle-ramsey",
+      "imported_commit": "e80c0fe52f3c9833ad104b25a68ef99ba9b22ef2",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "signed-graph-kp2-spherical-codes",
+      "previous_repo": "omar7550/signed-graph-kp2-spherical-codes",
+      "imported_commit": "bd0c2fe4260a9ff592988aa4680983b195e430ad",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "strongly-regular-graph-double-covers",
+      "previous_repo": "omar7550/strongly-regular-graph-double-covers",
+      "imported_commit": "d8fb95d7e469a37f2185c14b11122fd3860183b6",
+      "file_count": 122,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "surahmat-odd-wheel-3k-ramsey",
+      "previous_repo": "omar7550/surahmat-odd-wheel-3k-ramsey",
+      "imported_commit": "34f23437ce893a94458c436d5bd31a0fee4642d4",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "surahmat-w11-ramsey",
+      "previous_repo": "omar7550/surahmat-w11-ramsey",
+      "imported_commit": "0c565da8d2ee91e992ea556bd7271c7d5ac8cdce",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "surahmat-w9-ramsey",
+      "previous_repo": "omar7550/surahmat-w9-ramsey",
+      "imported_commit": "1a76f22eb282637ea632756999777ae85fc81bfe",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "theta-rational-multicolor-ramsey",
+      "previous_repo": "omar7550/theta-rational-multicolor-ramsey",
+      "imported_commit": "7fd8277f48c7184009752534da69a5ca4e1bb94f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "tournament-flashes-rainbows-k3-random",
+      "previous_repo": "omar7550/tournament-flashes-rainbows-k3-random",
+      "imported_commit": "54a1cb5a7d886820f1e967062e54a7ab9a115668",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "tripartite-3uniform-ramsey",
+      "previous_repo": "omar7550/tripartite-3uniform-ramsey",
+      "imported_commit": "f00228f2ee1f8e367d84ddf5c68a98523cccfedd",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "wheel-clique-ramsey",
+      "previous_repo": "omar7550/wheel-clique-ramsey",
+      "imported_commit": "5a0164e5185fd6640b377ca33627c83e722514b4",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "wupho-and-partition-posets",
+      "previous_repo": "omar7550/wupho-and-partition-posets",
+      "imported_commit": "f0160f3fef0b159447c203e211df49375d63bd47",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "zerosum-mod-n2-rank3-caps",
+      "previous_repo": "omar7550/zerosum-mod-n2-rank3-caps",
+      "imported_commit": "47a928c9cf38979e4d01ddb9ab91fb000e4770ce",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    }
+  ]
+}
