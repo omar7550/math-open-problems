@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `48` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `49` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -28,6 +28,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`leaf-path-additive-exponents/`](./leaf-path-additive-exponents) | 6 | yes | `873e1795d3` | Breaking the 2/3 barrier to 3/4 and tightening sum-difference exponents (c' <= c* <= 0.824022) for leaf-to-leaf path lengths in 1-3 trees (Combinatorica 2026) |
 | [`linear-forests-trees-uniform-ramsey/`](./linear-forests-trees-uniform-ramsey) | 6 | yes | `cf848e11fd` | Uniformity-independent linear multicolor Ramsey bounds for expanded hypergraph trees and forests across all r >= 3 |
 | [`loose-triangle-3uniform-ramsey-upper-bound/`](./loose-triangle-3uniform-ramsey-upper-bound) | 6 | yes | `498be94a42` | A sub-3k asymptotic upper bound R_k(C_3^3) <= (c* + o(1))k (c* ~ 2.5405123) for the multicolor Ramsey number of the 3-uniform loose triangle, with exact integer/rational verification. |
+| [`marcinkiewicz-expected-signatures/`](./marcinkiewicz-expected-signatures) | 6 | yes | `native` | Unitary-coupled spectral obstructions for the Marcinkiewicz conjecture on expected signatures (arXiv:2612.06570v1): complete abelian-shift structure, explicit 2x2 benchmark refutation, step-2 elimination in top degree D >= 5, and unconditional resolutions through degree <= 6, top degree <= 8, and the step-2 PBW subspace |
 | [`mixed-cages-small-cases/`](./mixed-cages-small-cases) | 9420 | yes | `95f2c8128e` | Mixed cages: computer-assisted exact values and bounds for open entries of the mixed-cage tables of arXiv:2610.14110 (n(1,6,5) = 26, n(2,3,6) = 30, 34 further values, 27 raised lower bounds, 12 upper bounds), with certificates and a one-command check |
 | [`multicolor-bipartite-hypergraph-ramsey/`](./multicolor-bipartite-hypergraph-ramsey) | 6 | yes | `4be56e0792` | Improved upper and lower bounds for multicolor Ramsey numbers of K_{2,t+1} and complete r-partite hypergraphs H^{(r)}(2,t+1) |
 | [`multicolor-girth-ramsey-even/`](./multicolor-girth-ramsey-even) | 6 | yes | `d8e0239fb1` | Exact multicolor girth Ramsey numbers R_l(C_{<=l+1}) = 2l + 3 for all even l >= 14 |
