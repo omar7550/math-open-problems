@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `52` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `53` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -40,6 +40,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`nac-growth-minimally-rigid/`](./nac-growth-minimally-rigid) | 6 | yes | `native` | Strict sub-4^n upper bound (gamma < 3.8364), universal Matrix-Forest / spanning-tree bound, and (80+40*sqrt(3))^(1/5) > 2.72145 transfer-matrix lower bound for NAC-colourings of minimally rigid and sparse graphs (Clinch et al., J. Graph Theory 113(3) 2026, Section 6) |
 | [`pasch-octahedron-multicolor-ramsey/`](./pasch-octahedron-multicolor-ramsey) | 6 | yes | `f217f42400` | Proof and zero-float verification of quadratic multicolor Ramsey lower bounds for the Pasch configuration and even-parity octahedra |
 | [`power-enhanced-commuting-rgb-embeddings/`](./power-enhanced-commuting-rgb-embeddings) | 6 | yes | `e1778ffca8` | Complete characterization of 3-color and 4-color complete graph embeddings into Pow(G) <= EPow(G) <= Com(G) (Biswas-Cameron-Das-Dey JCTA 2024 Question 11.3) |
+| [`power-monoid-cardinality-preservation/`](./power-monoid-cardinality-preservation) | 6 | yes | `native` | Sharp order-5 commutative counterexample H_2 (Aut(P_{fin,1}(H_2)) ~= Z/2Z), order <= 4 sharpness, non-isomorphic order-6 pair, prime-group inflation unbounded distortion, universal cubic bound, and non-abelian infinite torsion cancellative extension (Tringali-Yan, Bull. London Math. Soc. 58, 2026, Section 3) |
 | [`ramsey-goodness-fans-subquadratic/`](./ramsey-goodness-fans-subquadratic) | 6 | yes | `27e8d9d676` | Subquadratic Ramsey goodness thresholds for generalized fans K_1 + nH and ordinary fans F_n versus complete graphs K_p |
 | [`ramsey-unsaturated-diameter4-trees/`](./ramsey-unsaturated-diameter4-trees) | 6 | yes | `c9b0ecc2b3` | Refuting the Balister-Lehel-Schelp bipartite-chord conjecture at diameter four and classifying bipartite chords of high-degree diameter-four trees |
 | [`sidorenko-triangle-ramsey/`](./sidorenko-triangle-ramsey) | 6 | yes | `e80c0fe52f` | Structural and extremal results toward Sidorenko's 1991 triangle-graph Ramsey conjecture R(K_3, G) <= n(G) + e(G) with exact zero-float verification |
