@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 55,
+  "module_count": 56,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -70,6 +70,14 @@
       "folder": "difference-graph-unbounded-diameter",
       "previous_repo": "omar7550/difference-graph-unbounded-diameter",
       "imported_commit": "eaedc6593054cb5587c6477d4b9654d0d6cece11",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "distance-charpoly-peak-block-graphs",
+      "previous_repo": null,
+      "imported_commit": null,
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true

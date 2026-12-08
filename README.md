@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `55` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `56` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -15,6 +15,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`convex-kn-3faces/`](./convex-kn-3faces) | 6 | yes | `native` | Exact Euler deficit, stretched moment-curve face vector (3/2 n^2 - 15/2 n + 10), Levi-Diagonal 7/6 n^2 generic lower bound, non-generic D_n^* improvement, and quartic f_3(Reg_n) = Theta(n^4) phase separation (Balko et al., European J. Combin. 130 (2025), Problem 3) |
 | [`cw-regular-local-h-roots/`](./cw-regular-local-h-roots) | 6 | yes | `native` | All-dimensions (n >= 6) non-real-rooted and gamma-non-log-concave local h-polynomials of barycentric subdivisions of CW-regular simplex subdivisions (79-cell witness Gamma_{6,5}) and sharp Eulerian interlacing dichotomy at n = 4, 5 (Athanasiadis, Combinatorica 45, 2025, Question 1.5; crediting Fang 2026) |
 | [`difference-graph-unbounded-diameter/`](./difference-graph-unbounded-diameter) | 6 | yes | `eaedc65930` | Unbounded diameter of the difference graph D(G) for finite groups with trivial center (Biswas-Cameron-Das-Dey JCTA 2024 Question 11.1) |
+| [`distance-charpoly-peak-block-graphs/`](./distance-charpoly-peak-block-graphs) | 6 | yes | `native` | Exact upper bounds ceil((1 - 1/sqrt(5))n) (trees, normalized), floor(n/2) (block graphs, unnormalized), ceil((1 - 1/sqrt(3))n) (trees, unnormalized) and universal linear lower bounds floor(n/2) - 2 and floor(n/3) - 2 for distance characteristic polynomial peaks via GTS and t-block-collapse resolvent monotonicity (Graham-Lovasz 1978, Collins 1989, Abiad et al. LAA 693, 2024) |
 | [`elliptic-semiplanes-k11/`](./elliptic-semiplanes-k11) | 111 | yes | `8c8d88d48d` | No elliptic semiplane with k = 11 on 115 points: none of the 1106 symmetric 2-(23,11,5) designs has a 5-fold girth-6 cover; DRAT-certified, with data and one-command verification |
 | [`erdos-1182-triangle-ramsey-goodness-5n/`](./erdos-1182-triangle-ramsey-goodness-5n) | 6 | yes | `236a176d50` | Proof and zero-float verification of F(n) <= 5n - 1 for triangle Ramsey goodness (Erdos Problem #1182) |
 | [`erdos-614-induced-degree-turan/`](./erdos-614-induced-degree-turan) | 6 | yes | `4a11078e91` | Infinite polynomial local minima, sharpened k=5 bounds, and self-contained finite-n proofs for Erdos Problem #614 |
