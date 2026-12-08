@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `56` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `57`
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -41,6 +41,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`multicolor-short-path-ramsey/`](./multicolor-short-path-ramsey) | 6 | yes | `90c1776989` | Exact multicolor Ramsey numbers of P_6 and general short paths P_t for large number of colors, with standalone exact integer verifier |
 | [`nac-growth-minimally-rigid/`](./nac-growth-minimally-rigid) | 6 | yes | `native` | Strict sub-4^n upper bound (gamma < 3.8364), universal Matrix-Forest / spanning-tree bound, and (80+40*sqrt(3))^(1/5) > 2.72145 transfer-matrix lower bound for NAC-colourings of minimally rigid and sparse graphs (Clinch et al., J. Graph Theory 113(3) 2026, Section 6) |
 | [`pasch-octahedron-multicolor-ramsey/`](./pasch-octahedron-multicolor-ramsey) | 6 | yes | `f217f42400` | Proof and zero-float verification of quadratic multicolor Ramsey lower bounds for the Pasch configuration and even-parity octahedra |
+| [`polymatroid-tutte-interpolating-locus/`](./polymatroid-tutte-interpolating-locus) | 6 | yes | `native` | Complete resolution of Guan-Yang-Jin's t < 1 interpolating problem for polymatroid Tutte polynomials J_P(x,t), J_P(t,y), and Cameron-Fink quotients L'_P (JCTA 201, 2024): exact degree-(n-1) rational obstruction, Galois-conjugate obstruction, matroid t <= 0 universal interpolation vs Q cap (0,1) failure, hypergraphical Q cap (-infty,1) failure, arbitrary-degree Eisenstein/Capelli/shifted-Legendre irrationals, and unbounded negative quadratic irrationals |
 | [`power-enhanced-commuting-rgb-embeddings/`](./power-enhanced-commuting-rgb-embeddings) | 6 | yes | `e1778ffca8` | Complete characterization of 3-color and 4-color complete graph embeddings into Pow(G) <= EPow(G) <= Com(G) (Biswas-Cameron-Das-Dey JCTA 2024 Question 11.3) |
 | [`power-monoid-cardinality-preservation/`](./power-monoid-cardinality-preservation) | 6 | yes | `native` | Sharp order-5 commutative counterexample H_2 (Aut(P_{fin,1}(H_2)) ~= Z/2Z), order <= 4 sharpness, non-isomorphic order-6 pair, prime-group inflation unbounded distortion, universal cubic bound, and non-abelian infinite torsion cancellative extension (Tringali-Yan, Bull. London Math. Soc. 58, 2026, Section 3) |
 | [`purely-non-free-surface-actions/`](./purely-non-free-surface-actions) | 6 | yes | `native` | Refutation of Conjecture 4.10 (mu(g) >= 4g+2 for all g >= 2), odd-genus AGL(1,2^k) and PSL(2,2^k) families achieving 8g at g=7,63 (refuting mu(g) < 8g and Hidalgo-Leyca Theorem 2(2)), Normal Centralizer Collapse, exact odd-genus maxima mu(2q+1) = (4p/(p-1))(2q+1), and infinitude of M_-^d (Baginski-Gromadzki-Hidalgo, J. Algebra 663, 2025) |

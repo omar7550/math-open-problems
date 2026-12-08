@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 56,
+  "module_count": 57,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -279,6 +279,14 @@
       "folder": "pasch-octahedron-multicolor-ramsey",
       "previous_repo": "omar7550/pasch-octahedron-multicolor-ramsey",
       "imported_commit": "f217f42400b75d354d7664d961cc5b751cbd6ff6",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "polymatroid-tutte-interpolating-locus",
+      "previous_repo": null,
+      "imported_commit": null,
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true

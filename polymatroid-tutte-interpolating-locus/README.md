@@ -1,0 +1,39 @@
+# Interpolating Behavior of the Polymatroid Tutte Polynomial for $t < 1$
+
+This module resolves the open problem posed by Xiaxia Guan, Weiling Yang, and Xian'an Jin (*On the polymatroid Tutte polynomial*, *Journal of Combinatorial Theory, Series A* **201** (2024), 105798, Section 5; `arXiv:2207.04421`): determining the interpolating behavior of the univariate specializations $\mathcal{J}_P(x,t)$ and $\mathcal{J}_P(t,y)$ of the Bernardi–Kálmán–Postnikov polymatroid Tutte polynomial for $t < 1$. We treat general integer polymatroids, hypergraphical polymatroids, matroids, and the Cameron–Fink quotient $\mathcal{L}'_P(x,y) = \mathcal{J}_P(x,y)/(x+y-1)$ (Bernardi, Kálmán, and Postnikov, *Adv. Math.* **402** (2022), 108355, Theorem 13.2).
+
+## Main Results (`paper.pdf`)
+
+1. **Exact degree-$(n-1)$ coefficients and automatic rational obstruction (Theorem 1.1):** For every integer polymatroid $P = ([n], f)$ ($n \ge 1$) with translation-invariant margins $S(P) = \sum_{i=1}^n f(\{i\}) - f([n])$ and $S^*(P) = S(-P) = \sum_{i=1}^n f([n]\setminus\{i\}) - (n-1)f([n])$,
+   $$[x^{n-1}]\mathcal{J}_P(x,t) = n(t-1) + S(P), \qquad [y^{n-1}]\mathcal{J}_P(t,y) = n(t-1) + S^*(P)$$
+   (which follow in bivariate form from the top-degree structure of Bernardi, Kálmán, and Postnikov, *Adv. Math.* **402** (2022), 108355, Proposition 4.11(d), and the degree-$(n-1)$ bivariate formulas of Guan, Jin, and Kálmán, *Int. Math. Res. Not. IMRN* **2025** (2025), no. 19, rnaf302, Section 5.1, Lemma 5.3; we also give a self-contained direct activity proof extending Guan, Yang, and Jin, Section 4, from $t=1$ to all $t$), together with the companion formulas $[x^{n-2}]\mathcal{L}'_P(x,t) = (n-1)(t-1) + S(P)$ and $[y^{n-2}]\mathcal{L}'_P(t,y) = (n-1)(t-1) + S^*(P)$ for $n \ge 2$. Whenever $S(P) \ge 1$, divisibility by $x+t-1$ forces $\mathcal{J}_P(x, 1 - S(P)/n)$ to be non-interpolating (and dually for $S^*(P) \ge 1$).
+2. **Galois-conjugate obstruction and cofinite interpolation (Theorem 1.2):** For every polymatroid $P$, all four polynomials $\mathcal{J}_P(x,t)$, $\mathcal{J}_P(t,y)$, $\mathcal{L}'_P(x,t)$, and $\mathcal{L}'_P(t,y)$ are interpolating whenever $t \ge 1$, $t$ is transcendental over $\mathbb{Q}$, or $t$ is a real algebraic number possessing at least one real Galois conjugate in $(1,\infty)$ (such as $1 - \sqrt{2}$, $2 - \sqrt{3}$, or $-\sqrt{2}$). For any fixed $P$, non-interpolation occurs at only finitely many real algebraic numbers in $(-\infty,1)$.
+3. **Complete dichotomy for matroids (Theorem 1.3):** For every matroid $M$ of rank $r$ on $[n]$ with $l$ loops and $c$ coloops (using the matroid activity correspondence and substitution of Bernardi, Kálmán, and Postnikov, Lemma 5.1 and Theorem 5.2):
+   - Strengthening the weak bivariate alternating-sign property of Cameron and Fink (*J. Combin. Theory Ser. A* **188** (2022), 105584, Corollary 4.14), $\mathcal{J}_{P(M)}(x,t)$ and $\mathcal{L}'_{P(M)}(x,t)$ are universally interpolating for all $t \le 0$, with exact closed forms $\mathcal{J}_{P(M)}(x,0) = x^{n-r-l}(x-1)^{r+l}$ and $\mathcal{L}'_{P(M)}(x,0) = x^{n-r-l}(x-1)^{r+l-1}$ (dually $\mathcal{J}_{P(M)}(0,y) = y^{r-c}(y-1)^{n-r+c}$) and strictly alternating signs $(-1)^{n-k}[x^k]\mathcal{J}_{P(M)}(x,t) > 0$ across the exact contiguous support $[n-r-j_{\max}, n]$ (and $[n-r-j_{\max}, n-1]$ for $\mathcal{L}'$) for every $t < 0$.
+   - Every algebraic $t \in (0,1)$ having a real Galois conjugate outside $(0,1)$ (such as $(\sqrt{5}-1)/2$ or $\sqrt{2/3}$) is universally interpolating for all matroids.
+   - Every rational $t = p/q \in \mathbb{Q} \cap (0,1)$ fails on uniform matroids ($U_{p,q}$ and $U_{q-p,q}$ for $\mathcal{J}$, $U_{p+1,q+1}$ and $U_{q-p,q+1}$ for $\mathcal{L}'$) and on explicit simple $2$-edge-connected graphic matroids ($2qp+1$ vertices, $2q^2$ edges, for both $\mathcal{J}_{P(G)}(x,p/q)$ and $\mathcal{J}_{P(G)}(1-p/q,y)$). Thus $\mathcal{F}_x(\mathcal{M})\cap\mathbb{Q} = \mathcal{F}_y(\mathcal{M})\cap\mathbb{Q} = \mathcal{F}'_x(\mathcal{M})\cap\mathbb{Q} = \mathcal{F}'_y(\mathcal{M})\cap\mathbb{Q} = \mathbb{Q}\cap(0,1)$ for all matroids, and $\mathcal{F}_x(\mathcal{G}_{\mathrm{simp}})\cap\mathbb{Q} = \mathcal{F}_y(\mathcal{G}_{\mathrm{simp}})\cap\mathbb{Q} = \mathbb{Q}\cap(0,1)$ for simple connected graphic matroids.
+4. **Complete rational failure locus for general and hypergraphical polymatroids (Theorem 1.4):** Every rational $t \in \mathbb{Q} \cap (-\infty,1)$—including $t = 0$ and all negative rationals—fails for both $\mathcal{J}_{P_{\mathcal{H}}}(x,t)$ and $\mathcal{J}_{P_{\mathcal{H}}}(t,y)$ on explicit simple connected hypergraphs $\mathcal{H}_1, \mathcal{H}_2$ (pairwise distinct hyperedges of size $\ge 2$), and also fails for $\mathcal{L}'_{P_{\mathcal{H}}}$ on connected hypergraphs via the loop-extension identity $\mathcal{L}'_{P \oplus P_0}(x,y) = \mathcal{J}_P(x,y)$ (following from Bernardi, Kálmán, and Postnikov, Proposition 4.11(e)).
+5. **Irrational algebraic non-interpolating points of arbitrarily high degree (Theorem 1.5):**
+   - For simplex hypergraphical polymatroids $\Delta_{n,n-1}$ ($n \ge 3$; exact expansion in Proposition 6.1), $[x^1]\mathcal{J}_{\Delta_{n,n-1}}(x,y) = ny^{n-1} - (n-1)$ is irreducible over $\mathbb{Q}$ (via Capelli's theorem), realizing irrational algebraic non-interpolating points of every exact degree $k = n-1 \ge 2$ in $(0,1)$ (along with all rationals at degree $1$) and every even degree in $(-1,0)$.
+   - For $\Delta_{3,p}$ ($p \ge 5$ prime), $[x^1]\mathcal{J}_{\Delta_{3,p}}(x,y) = 3y^2 + 3(p-2)y + (p-1)(p-6)/2$ yields negative quadratic irrationals $t_p^- < -p/2 \to -\infty$, while $\Delta_{3,2}$ and $\Delta_{3,3}$ realize $\sqrt{2/3}$ and $(\sqrt{5}-1)/2$ (separating hypergraphical polymatroids from all matroids inside $(0,1)$).
+   - For uniform matroids $U_{r,p}$ ($p \ge 3$ prime, $1 \le r \le p-2$ odd; exact expansion in Proposition 6.2), $[x^{p-r}]\mathcal{J}_{P(U_{r,p})}(x,y) = \sum_{j=0}^r \binom{p}{j}(-1)^{r-j}y^j$ is irreducible over $\mathbb{Q}$ (Eisenstein at $p$ on its reciprocal) with a non-interpolating root in $(0,1)$ of exact odd degree $r$ (irrational for $r \ge 3$).
+   - For the graphic matroid $U_{1,2}^{\oplus m}$ ($m \ge 1$; cf. Bernardi, Kálmán, and Postnikov, Example 14.13), $[x^m]\mathcal{J}_{P(U_{1,2}^{\oplus m})}(x,y) = P_m(2y-1)$ is the shifted Legendre polynomial, so all $m$ shifted Legendre roots in $(0,1)$ are non-interpolating points of graphic matroids.
+6. **Cameron–Fink polynomial $\mathcal{L}'_P$ for $t \ge 1$ and $t < 1$ (Theorem 1.6):** Both $\mathcal{L}'_P(x,t)$ and $\mathcal{L}'_P(t,y)$ are interpolating for every polymatroid $P$ and every $t \ge 1$, satisfy the same proved sufficient interpolation regimes as $\mathcal{J}_P$ (transcendentals and Galois-conjugate exclusions for polymatroids and matroids, plus all $t \le 0$ for matroids), satisfy the loop-extension inclusions $\mathcal{F}_x(\mathcal{C}) \subseteq \mathcal{F}'_x(\mathcal{C})$ and $\mathcal{F}_y(\mathcal{C}) \subseteq \mathcal{F}'_y(\mathcal{C})$, and share the exact rational failure loci ($\mathbb{Q}\cap(-\infty,1)$ for $\mathcal{P}$ and connected hypergraphical polymatroids $\mathcal{H}_{\mathrm{conn}}$; $\mathbb{Q}\cap(0,1)$ for matroids $\mathcal{M}$).
+
+## Verification
+
+Run the standalone exact-arithmetic verifier (zero external imports, zero floating-point arithmetic, integrity-checked via SHA-256):
+
+```bash
+./verify.sh
+```
+
+See Section 7 of `paper.pdf` for the full summary of the six finite verification checks (Checks 1–6) implemented in `verify_polymatroid_tutte.py`.
+
+## Files
+
+- `paper.pdf` — Complete 17-page manuscript with self-contained proofs of Theorems 1.1–1.6 and Propositions 6.1–6.2.
+- `verify_polymatroid_tutte.py` — Standalone zero-import exact integer/rational Python verification suite.
+- `verify.sh` — Reproducible checksum and verification runner.
+- `CHECKSUMS.sha256` — SHA-256 digests for all module files.
+- `LICENSE` — MIT License.
