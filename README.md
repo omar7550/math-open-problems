@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `47` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `48` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -49,6 +49,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`theta-rational-multicolor-ramsey/`](./theta-rational-multicolor-ramsey) | 6 | yes | `7fd8277f48` | Diagonal multicolor Ramsey numbers of generalized theta graphs, rational exponents, and complete r-partite hypergraphs via symmetric polynomial fiber-colorings |
 | [`tournament-flashes-rainbows-k3-random/`](./tournament-flashes-rainbows-k3-random) | 6 | yes | `54a1cb5a7d` | Exact three-rainbow extremal number t(l,3) = l^2, strongly connected family S_l, and Hamming-ball transitive-number bounds for flashes and rainbows in tournaments |
 | [`tripartite-3uniform-ramsey/`](./tripartite-3uniform-ramsey) | 6 | yes | `f00228f2ee` | Exact two-color and multicolor Ramsey numbers for 3-uniform complete tripartite hypergraphs K_{1,1,c}^{(3)} |
+| [`volume-sampling-optimal-cssp/`](./volume-sampling-optimal-cssp) | 6 | yes | `native` | Complete equality dichotomy (k=1, k=n-1, spikes vs interior failure), constructive n/((k+1)(n-k)) spectral lower bound, MaxVol+1-swap universal separation and exact M(4,2)=3+sqrt(5) evaluation, and exact k-DPP variance/Frobenius identities (Simons Workshop arXiv:2602.05394v3, Section 4.2, Problem 4.7) |
 | [`weighted-irrationality-thresholds/`](./weighted-irrationality-thresholds) | 6 | yes | `native` | Suffix-maximum Lyapunov thresholds, universal sub-2 irrationality, sharp d=5 positivity, Hausdorff-dimension phase transitions, and exponential-numerator sharpness for weighted Erdos-Graham series (Barreto et al., Bull. Lond. Math. Soc. 58(8) 2026, Section 5) |
 | [`wheel-clique-ramsey/`](./wheel-clique-ramsey) | 6 | yes | `5a0164e518` | Refutation of Zhang-Chen Conjecture 1 on wheel-clique Ramsey numbers R(W_5, K_n) and R(W_7, K_n) with explicit Asymmetric LLL thresholds |
 | [`wupho-and-partition-posets/`](./wupho-and-partition-posets) | 6 | yes | `f0160f3fef` | Wupho poset realizability and negative h-vectors of C-shellable partition posets (Branden-Maia Leite, Adv. Math. 487 (2026), Problems 5.22 & 9.2) |
