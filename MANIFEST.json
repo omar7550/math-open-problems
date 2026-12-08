@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 54,
+  "module_count": 55,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -291,6 +291,15 @@
       "has_verify_sh": true,
       "has_checksums": true,
       "summary": "Sharp order-5 commutative counterexample H_2 (Aut(P_{fin,1}(H_2)) ~= Z/2Z), order <= 4 sharpness, non-isomorphic order-6 pair, prime-group inflation unbounded distortion, universal cubic bound, and non-abelian infinite torsion cancellative extension (Tringali-Yan, Bull. London Math. Soc. 58, 2026, Section 3)"
+    },
+    {
+      "folder": "purely-non-free-surface-actions",
+      "previous_repo": null,
+      "imported_commit": null,
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true,
+      "summary": "Refutation of Conjecture 4.10 (mu(g) >= 4g+2 for all g >= 2), odd-genus AGL(1,2^k) and PSL(2,2^k) families achieving 8g at g=7,63 (refuting mu(g) < 8g and Hidalgo-Leyca Theorem 2(2)), Normal Centralizer Collapse, exact odd-genus maxima mu(2q+1) = (4p/(p-1))(2q+1), and infinitude of M_-^d (Baginski-Gromadzki-Hidalgo, J. Algebra 663, 2025)"
     },
     {
       "folder": "ramsey-goodness-fans-subquadratic",
