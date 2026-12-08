@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `53` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `54` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -23,6 +23,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`girth6-cages-symmetric-design-covers/`](./girth6-cages-symmetric-design-covers) | 172 | yes | `537a9f3274` | Elliptic semiplanes as covers of symmetric designs: exclusions for the (40,13,4) and (36,15,6) designs with DRAT and GF(2) certificates; the girth-6 cage records stand |
 | [`grid-cut-complex-non-shellability/`](./grid-cut-complex-non-shellability) | 6 | yes | `6f7acb2e9b` | Refuting Bayer et al. Conjecture 5.9 on shellability of grid-graph cut complexes and determining the exact homotopy type at k = mn - 3 |
 | [`grossman-unicyclic-ramsey/`](./grossman-unicyclic-ramsey) | 6 | yes | `59de463e61` | Exact diagonal Ramsey numbers for hairy odd cycles, odd sun graphs, and odd-girth tadpoles (Grossman's 1979 conjecture) |
+| [`highly-transitive-subsets-sn/`](./highly-transitive-subsets-sn) | 6 | yes | `native` | Sharp (n-2)/(n-3) transitivity threshold, full partition-transitivity for arbitrary sign-twisted 1-dictators Y_A, complete classification and exact count 2n(2^n-n-2) of maximally partition-transitive subsets of S_n, spectral conjugation and doubly exponential sign-twisted junta families, and multi-block parity full partition-transitivity with uniform-sign sharpness and explicit n >= 54 vanishing-density cutoff (Fang-Xia, Bull. London Math. Soc. 58, 2026, Conjecture 4.2) |
 | [`hoffman-singleton-packings-k50/`](./hoffman-singleton-packings-k50) | 51 | yes | `6c0ab0837d` | Six pairwise edge-disjoint Hoffman-Singleton graphs in K_50: explicit packings, a Lean 4 certificate, and constraints on 7-copy decompositions (prior unpublished work by M. Macaj is credited; no priority claim) |
 | [`hypergraph-loose-cycle-ramsey/`](./hypergraph-loose-cycle-ramsey) | 6 | yes | `f133e8ecf8` | Off-diagonal Ramsey numbers of k-uniform hypergraph loose cycles across all uniformities k >= 4 (Omidi-Shahsiah conjecture) |
 | [`hypersimplex-equivariant-triangulations/`](./hypersimplex-equivariant-triangulations) | 6 | yes | `93a93bc40c` | Dihedral symmetry, invariant unimodular triangulations, and equivariant H*-polynomials of hypersimplices (Clarke-Kolbl FMS 2025 Conjecture 6.3 & Question 6.4) |

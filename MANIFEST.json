@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 53,
+  "module_count": 54,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -137,6 +137,15 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true
+    },
+    {
+      "folder": "highly-transitive-subsets-sn",
+      "previous_repo": null,
+      "imported_commit": null,
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true,
+      "summary": "Sharp (n-2)/(n-3) transitivity threshold, full partition-transitivity for arbitrary sign-twisted 1-dictators Y_A, complete classification and exact count 2n(2^n-n-2) of maximally partition-transitive subsets of S_n, spectral conjugation and doubly exponential sign-twisted junta families, and multi-block parity full partition-transitivity with uniform-sign sharpness and explicit n >= 54 vanishing-density cutoff (Fang-Xia, Bull. London Math. Soc. 58, 2026, Conjecture 4.2)"
     },
     {
       "folder": "hoffman-singleton-packings-k50",
