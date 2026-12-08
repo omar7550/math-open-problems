@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `50` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `51` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -48,6 +48,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`surahmat-w11-ramsey/`](./surahmat-w11-ramsey) | 7 | yes | `0c565da8d2` | Cycle-odd-wheel Ramsey numbers for W_11 = K_1 + C_10: R(C_12, W_11) = 23 and R(C_13, W_11) = 25 |
 | [`surahmat-w9-ramsey/`](./surahmat-w9-ramsey) | 7 | yes | `1a76f22eb2` | Combinatorial proofs and verification for R(C_12, W_9)=23, R(C_11, W_9)=21, R(C_10, W_9)=19 (R(C_n, W_9)=2n-1 for all n > 9) |
 | [`theta-rational-multicolor-ramsey/`](./theta-rational-multicolor-ramsey) | 6 | yes | `7fd8277f48` | Diagonal multicolor Ramsey numbers of generalized theta graphs, rational exponents, and complete r-partite hypergraphs via symmetric polynomial fiber-colorings |
+| [`total-dominating-sets-forests/`](./total-dominating-sets-forests) | 6 | yes | `native` | Refutation of Questions 4.1 and 4.2 of Petr-Portier-Versteegen (J. Graph Theory 106(4), 2024): exact supremum lambda(G(5,28,6)) ~ 1.00101068 on F', unique 19-vertex minimum-order counterexample D(2,3;1), 28-vertex computer-free refutation D(4,4;1), hub-to-hub chains C_N(3,1) -> 1.010378, and 4-ary P4-block trees > 1.01049 |
 | [`tournament-flashes-rainbows-k3-random/`](./tournament-flashes-rainbows-k3-random) | 6 | yes | `54a1cb5a7d` | Exact three-rainbow extremal number t(l,3) = l^2, strongly connected family S_l, and Hamming-ball transitive-number bounds for flashes and rainbows in tournaments |
 | [`tripartite-3uniform-ramsey/`](./tripartite-3uniform-ramsey) | 6 | yes | `f00228f2ee` | Exact two-color and multicolor Ramsey numbers for 3-uniform complete tripartite hypergraphs K_{1,1,c}^{(3)} |
 | [`volume-sampling-optimal-cssp/`](./volume-sampling-optimal-cssp) | 6 | yes | `native` | Complete equality dichotomy (k=1, k=n-1, spikes vs interior failure), constructive n/((k+1)(n-k)) spectral lower bound, MaxVol+1-swap universal separation and exact M(4,2)=3+sqrt(5) evaluation, and exact k-DPP variance/Frobenius identities (Simons Workshop arXiv:2602.05394v3, Section 4.2, Problem 4.7) |
