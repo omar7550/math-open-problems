@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone proofs, explicit counterexamples, and deterministic zero-float / Lean 4 verification artifacts addressing published open problems across combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256` (where present), and standalone `./verify.sh`.
 
-**Total modules:** `49` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total modules:** `50` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -54,6 +54,7 @@ Consolidated repository of standalone proofs, explicit counterexamples, and dete
 | [`weighted-irrationality-thresholds/`](./weighted-irrationality-thresholds) | 6 | yes | `native` | Suffix-maximum Lyapunov thresholds, universal sub-2 irrationality, sharp d=5 positivity, Hausdorff-dimension phase transitions, and exponential-numerator sharpness for weighted Erdos-Graham series (Barreto et al., Bull. Lond. Math. Soc. 58(8) 2026, Section 5) |
 | [`wheel-clique-ramsey/`](./wheel-clique-ramsey) | 6 | yes | `5a0164e518` | Refutation of Zhang-Chen Conjecture 1 on wheel-clique Ramsey numbers R(W_5, K_n) and R(W_7, K_n) with explicit Asymmetric LLL thresholds |
 | [`wupho-and-partition-posets/`](./wupho-and-partition-posets) | 6 | yes | `f0160f3fef` | Wupho poset realizability and negative h-vectors of C-shellable partition posets (Branden-Maia Leite, Adv. Math. 487 (2026), Problems 5.22 & 9.2) |
+| [`wupho-poset-realizability/`](./wupho-poset-realizability) | 6 | yes | `native` | Complete resolution of Branden-Saud Maia Leite Problem 5.22 (Adv. Math. 487, 2026) including the unrestricted infinite TN regime via nonlinear three-step level-growth bounds, strictly row-monotone TN family A(b), sharp 2-minimal-element witnesses, and overlapping block products |
 | [`zerosum-mod-n2-rank3-caps/`](./zerosum-mod-n2-rank3-caps) | 6 | yes | `47a928c9cf` | Exact rank-three zero-sum constants modulo n^2, prime-modulus EGZ separation, affine caps breaking Nill's polytope ceiling, and coprime constants |
 
 ## Quick Integrity Check

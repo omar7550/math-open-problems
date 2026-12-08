@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/math-open-problems",
-  "module_count": 49,
+  "module_count": 50,
   "modules": [
     {
       "folder": "balanced-weighing-matrices-25-16-10",
@@ -382,6 +382,14 @@
       "folder": "wupho-and-partition-posets",
       "previous_repo": "omar7550/wupho-and-partition-posets",
       "imported_commit": "f0160f3fef0b159447c203e211df49375d63bd47",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": true
+    },
+    {
+      "folder": "wupho-poset-realizability",
+      "previous_repo": null,
+      "imported_commit": null,
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": true
